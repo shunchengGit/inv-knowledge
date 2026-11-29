@@ -594,6 +594,7 @@
 
 ## 行业研究-美国互联网
 - [2026-10-20-Morgan Stanley-Internet Where Are We Trading Now AI Revenue and Funding F...-125054047.pdf](行业研究-美国互联网/2026-10-20-Morgan Stanley-Internet Where Are We Trading Now AI Revenue and Funding F...-125054047.pdf)
+- [2026-11-24-Morgan Stanley-Internet Where Are We Trading Now Through the Volatility-125771100.pdf](行业研究-美国互联网/2026-11-24-Morgan Stanley-Internet Where Are We Trading Now Through the Volatility-125771100.pdf)
 
 ## 行业研究-美妆
 - [2026-05-29-Morgan Stanley-China Beauty 6.18 Pre-sale Rankings Proya No.1, Giant Biog...-122285043.undefined.pdf](行业研究-美妆/2026-05-29-Morgan Stanley-China Beauty 6.18 Pre-sale Rankings Proya No.1, Giant Biog...-122285043.undefined.pdf)
