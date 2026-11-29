@@ -585,6 +585,7 @@
 
 ## 行业研究-科技
 - [2026-08-25-JPMorgan-Asia Tech Tour Key takeaways-124030130.pdf](行业研究-科技/2026-08-25-JPMorgan-Asia Tech Tour Key takeaways-124030130.pdf)
+- [2026-11-26-JPMorgan-Key Takeaways APAC Tech, Innovation  Growth Conference-125811784.pdf](行业研究-科技/2026-11-26-JPMorgan-Key Takeaways APAC Tech, Innovation  Growth Conference-125811784.pdf)
 
 ## 行业研究-科技硬件
 - [2026-05-26-Morgan Stanley-IT Hardware What Lenovos Results Mean for US Enterprise Ha...-122233036.undefined.pdf](行业研究-科技硬件/2026-05-26-Morgan Stanley-IT Hardware What Lenovos Results Mean for US Enterprise Ha...-122233036.undefined.pdf)
