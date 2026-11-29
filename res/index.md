@@ -577,6 +577,7 @@
 ## 行业研究-消费
 - [2026-09-01-JPMorgan-APAC Consumer The Compass The Consumer Is More Selective; W...-124171120.pdf](行业研究-消费/2026-09-01-JPMorgan-APAC Consumer The Compass The Consumer Is More Selective; W...-124171120.pdf)
 - [2026-11-24-BofA Global Research-China Consumer In 3 hrs BofA China Tax Watch teach-in (onl...-125772928.pdf](行业研究-消费/2026-11-24-BofA Global Research-China Consumer In 3 hrs BofA China Tax Watch teach-in (onl...-125772928.pdf)
+- [2026-11-26-JPMorgan-China Home Appliances US Appliance Expert Takeaway Housing ...-125815921.pdf](行业研究-消费/2026-11-26-JPMorgan-China Home Appliances US Appliance Expert Takeaway Housing ...-125815921.pdf)
 
 ## 行业研究-电力设备
 - [2026-08-19-JPMorgan-Asia Power Equipment Key Learnings from Global Electrical Co...-123950557.pdf](行业研究-电力设备/2026-08-19-JPMorgan-Asia Power Equipment Key Learnings from Global Electrical Co...-123950557.pdf)
