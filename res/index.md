@@ -591,6 +591,7 @@
 - [2026-08-03-Morgan Stanley-US Technology Global Cloud Capex Tracker Spending Accelera...-123578596.pdf](行业研究-科技硬件/2026-08-03-Morgan Stanley-US Technology Global Cloud Capex Tracker Spending Accelera...-123578596.pdf)
 - [2026-08-20-Morgan Stanley-IT Hardware Monthly Data Tracker C3Q App Store Weakness; M...-123955081.pdf](行业研究-科技硬件/2026-08-20-Morgan Stanley-IT Hardware Monthly Data Tracker C3Q App Store Weakness; M...-123955081.pdf)
 - [2026-09-02-Morgan Stanley-Greater China Technology Hardware SEMICON Taiwan 2026 Takea...-124187218.pdf](行业研究-科技硬件/2026-09-02-Morgan Stanley-Greater China Technology Hardware SEMICON Taiwan 2026 Takea...-124187218.pdf)
+- [2026-11-25-JPMorgan-Asia Technology Key Takeaways from the J.P. Morgan TIG confe...-125799057.pdf](行业研究-科技硬件/2026-11-25-JPMorgan-Asia Technology Key Takeaways from the J.P. Morgan TIG confe...-125799057.pdf)
 
 ## 行业研究-美国互联网
 - [2026-10-20-Morgan Stanley-Internet Where Are We Trading Now AI Revenue and Funding F...-125054047.pdf](行业研究-美国互联网/2026-10-20-Morgan Stanley-Internet Where Are We Trading Now AI Revenue and Funding F...-125054047.pdf)
