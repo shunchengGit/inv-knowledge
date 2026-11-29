@@ -462,6 +462,7 @@
 
 ## 行业研究-AI数据中心
 - [2026-10-19-HSBC Global Investme-US Technology AI Data Center Reality Check – key takeaways f...-125027017.pdf](行业研究-AI数据中心/2026-10-19-HSBC Global Investme-US Technology AI Data Center Reality Check – key takeaways f...-125027017.pdf)
+- [2026-11-26-Morgan Stanley-China Industrials US AIDC Power Expert Call Takeaways Dema...-125807098.pdf](行业研究-AI数据中心/2026-11-26-Morgan Stanley-China Industrials US AIDC Power Expert Call Takeaways Dema...-125807098.pdf)
 
 ## 行业研究-中国互联网
 - [2026-10-19-Morgan Stanley-Investor Presentation China Internet and Other Services Ch...-125007744.pdf](行业研究-中国互联网/2026-10-19-Morgan Stanley-Investor Presentation China Internet and Other Services Ch...-125007744.pdf)
