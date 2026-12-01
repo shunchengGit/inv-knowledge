@@ -10,9 +10,13 @@
 - [ServiceNow美银三季报前瞻：AI采用支撑溢价，目标价升至180美元](entries/servicenow-bofa-q326-preview-20261023.md) — Analysis
 - [ServiceNow麦格理三季报：订阅增长放缓更明显，120美元目标价源于同业重估](entries/servicenow-macquarie-q326-deceleration-20261029.md) — Analysis
 - [大摩微软大会前瞻：办公智能体、数据平台与算力效率的验证点](entries/msft-ms-ignite-preview-20261112.md) — Analysis
+- [大摩微软大会复盘：保留算力配置弹性，非编程用量仍早期](entries/msft-ms-ignite-takeaways-20261119.md) — Analysis
 - [微软FQ4 2026全栈AI变现提速与资本纪律重建](entries/MSFT-FQ4-26-BNP-全栈AI变现与资本纪律.md) — Analysis
 - [微软FQ4 2026双引擎AI变现与云资本回报率验证](entries/MSFT-FQ4-26-HSBC-双引擎AI变现与回报率.md) — Analysis
 - [微软FQ4’26财报后分析：Azure超预期与资本开支上限逐步清晰](entries/微软FQ4-26财报后分析-Azure超预期与资本开支上限-BNP-Paribas.md) — Analysis
 - [微软FQ4’26财报后分析：Azure预测上修与利润率韧性构成制胜公式](entries/微软FQ4-26财报后分析-Azure上修与利润率韧性-UBS.md) — Analysis
 - [汇丰美国软件Q2综述：企业AI商业化指标增多，估值仍低于历史常态](entries/msft-hsbc-us-tech-q2-software-20260923.md) — Analysis
+- [法巴微软伦敦巡展纪要：企业部署扩大，用量计费仍需控费](entries/msft-bnp-frontier-tour-20261026.md) — Analysis
+- [法巴微软大会首日反馈：办公协作、自研模型和外部数据接入](entries/msft-bnp-ignite-investor-20261118.md) — Analysis
+- [瑞银微软大会纪要：算力回报排序与云客户集中度](entries/msft-ubs-ignite-cfo-20261118.md) — Analysis
 - [腾讯发布并开源Hy4 preview：770B MoE与1M上下文进入国产开源第一梯队](entries/腾讯发布并开源Hy4-preview-770B-MoE与1M上下文进入国产开源第一梯队.md) — Reference

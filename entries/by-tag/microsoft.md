@@ -11,6 +11,7 @@
 - [MSFT：Anthropic合作有望成为Azure 430亿美元年化增量机会 (HSBC 5/26)](entries/MSFT-Anthropic合作有望成为Azure-30亿年化增量机会-HSBC-5-26.md) — Analysis
 - [云计算经济性基准显示微软云兼具回报韧性与估值吸引力](entries/云计算经济性基准显示微软云兼具回报韧性与估值吸引力.md) — Analysis
 - [大摩微软大会前瞻：办公智能体、数据平台与算力效率的验证点](entries/msft-ms-ignite-preview-20261112.md) — Analysis
+- [大摩微软大会复盘：保留算力配置弹性，非编程用量仍早期](entries/msft-ms-ignite-takeaways-20261119.md) — Analysis
 - [太空探索技术公司扩产揭示二〇二七年图形处理器短缺与新云机会](entries/太空探索技术公司扩产揭示二〇二七年图形处理器短缺与新云机会.md) — Analysis
 - [微软4Q/FY26财报前瞻：Azure增长强劲，Capex预期上修，M365商业云加速（UBS 7/26）](entries/msft-4qfy26-azure-capex-m365-ubs-update.md) — Analysis
 - [微软4QFY26业绩前瞻与Copilot商业化NYC NDR反馈](entries/microsoft-4qfy26-preview-and-copilot-nyc-ndr-feedback.md) — Synthesis
@@ -25,4 +26,8 @@
 - [微软第一财季云增长加速与资本开支挤压现金流](entries/msft-bnp-fq127-postview-20261029.md) — Analysis
 - [微软第一财季企业智能飞轮与经营杠杆验证](entries/msft-ms-fq127-results-20261029.md) — Analysis
 - [微软管理层Contact Feedback：GPU租赁定价上行，OpenAI收入分成cap确认存在](entries/msft-bnp-corporate-contact-feedback-20260921.md) — Analysis
+- [汇丰微软首财季快评：Azure增速超指引，次季利润指引低于汇丰预期](entries/msft-hsbc-equity-snap-fq127-20261029.md) — Analysis
 - [汇丰美国软件Q2综述：企业AI商业化指标增多，估值仍低于历史常态](entries/msft-hsbc-us-tech-q2-software-20260923.md) — Analysis
+- [法巴微软伦敦巡展纪要：企业部署扩大，用量计费仍需控费](entries/msft-bnp-frontier-tour-20261026.md) — Analysis
+- [法巴微软大会首日反馈：办公协作、自研模型和外部数据接入](entries/msft-bnp-ignite-investor-20261118.md) — Analysis
+- [瑞银微软大会纪要：算力回报排序与云客户集中度](entries/msft-ubs-ignite-cfo-20261118.md) — Analysis

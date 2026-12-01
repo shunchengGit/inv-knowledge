@@ -58,3 +58,12 @@
 - [招商银行三季报：美银关注压降票据的取舍，维持A股买入、H股跑输大市](entries/cmb-125294157-bofa-cmb-3q26.md) — 125294157.pdf。
 - [招商银行三季报：瑞银看好拨备前利润，但零售信贷仍待验证](entries/cmb-125291763-ubs-cmb-3q26.md) — 125291763.pdf。
 - [招商银行三季报：汇丰看重财富管理与资本缓冲，维持A股和H股买入](entries/cmb-125292855-hsbc-cmb-3q26.md) — 125292855.pdf。
+
+
+## 2026-12-02 微软研报本地归档
+
+- [法巴微软伦敦巡展纪要：企业部署扩大，用量计费仍需控费](entries/msft-bnp-frontier-tour-20261026.md) — 125161316.pdf。
+- [汇丰微软首财季快评：Azure增速超指引，次季利润指引低于汇丰预期](entries/msft-hsbc-equity-snap-fq127-20261029.md) — 125256004.pdf。
+- [法巴微软大会首日反馈：办公协作、自研模型和外部数据接入](entries/msft-bnp-ignite-investor-20261118.md) — 125667805.pdf。
+- [瑞银微软大会纪要：算力回报排序与云客户集中度](entries/msft-ubs-ignite-cfo-20261118.md) — 125683807.pdf。
+- [大摩微软大会复盘：保留算力配置弹性，非编程用量仍早期](entries/msft-ms-ignite-takeaways-20261119.md) — 125684074.pdf。

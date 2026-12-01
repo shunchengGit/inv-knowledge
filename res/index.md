@@ -272,11 +272,16 @@
 - [2026-09-04-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Microsoft Read Through From APAC Chinese LLM...-124236048.pdf](微软/2026-09-04-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Microsoft Read Through From APAC Chinese LLM...-124236048.pdf)
 - [2026-09-21-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Corporate Contact Feedback Pricing upside s...-124456780.pdf](微软/2026-09-21-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Corporate Contact Feedback Pricing upside s...-124456780.pdf)
 - [2026-09-23-SAPG.DE-HSBC Global Investme-US Technology Q2 takeaways Enterprise software returns-124511739.pdf](微软/2026-09-23-SAPG.DE-HSBC Global Investme-US Technology Q2 takeaways Enterprise software returns-124511739.pdf)
+- [2026-10-26-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Company Contact Microsoft Frontier Tour Fee...-125161316.pdf](微软/2026-10-26-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Company Contact Microsoft Frontier Tour Fee...-125161316.pdf)
 - [2026-10-29-MSFT.OQ-BNP Paribas-MICROSOFT (+)  FQ1’27 postview Azure  M365 accelerating. ...-125244789.pdf](微软/2026-10-29-MSFT.OQ-BNP Paribas-MICROSOFT (+)  FQ1’27 postview Azure  M365 accelerating. ...-125244789.pdf)
+- [2026-10-29-MSFT.OQ-HSBC Global Investme-Equity Snap Microsoft (MSFT US) 1QFY27 results ahead of exp...-125256004.pdf](微软/2026-10-29-MSFT.OQ-HSBC Global Investme-Equity Snap Microsoft (MSFT US) 1QFY27 results ahead of exp...-125256004.pdf)
 - [2026-10-29-MSFT.OQ-Morgan Stanley-Microsoft 1Q27 Results – Strong Start to the Year-125244688.pdf](微软/2026-10-29-MSFT.OQ-Morgan Stanley-Microsoft 1Q27 Results – Strong Start to the Year-125244688.pdf)
 - [2026-10-29-MSFT.OQ-UBS Equities-Microsoft Corp. _AzureOpenAI Drives the Upside_ (Buy) Keirs...-125252629.pdf](微软/2026-10-29-MSFT.OQ-UBS Equities-Microsoft Corp. _AzureOpenAI Drives the Upside_ (Buy) Keirs...-125252629.pdf)
 - [2026-10-30-MSFT.OQ-HSBC Global Investme-Microsoft (MSFT US) Buy Azure boldly defies the law of larg...-125272740.pdf](微软/2026-10-30-MSFT.OQ-HSBC Global Investme-Microsoft (MSFT US) Buy Azure boldly defies the law of larg...-125272740.pdf)
 - [2026-11-12-MSFT.OQ-Morgan Stanley-Microsoft Ignite 2026 Preview Will the Enterprise AI Flywh...-125557649.pdf](微软/2026-11-12-MSFT.OQ-Morgan Stanley-Microsoft Ignite 2026 Preview Will the Enterprise AI Flywh...-125557649.pdf)
+- [2026-11-18-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Microsoft Ignite  Investor Session Feedback-125667805.pdf](微软/2026-11-18-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Microsoft Ignite  Investor Session Feedback-125667805.pdf)
+- [2026-11-18-MSFT.OQ-UBS Equities-Microsoft Corp. _Key Takes from IgniteCFO Meeting_ (Buy) Ke...-125683807.pdf](微软/2026-11-18-MSFT.OQ-UBS Equities-Microsoft Corp. _Key Takes from IgniteCFO Meeting_ (Buy) Ke...-125683807.pdf)
+- [2026-11-19-MSFT.OQ-Morgan Stanley-Microsoft Ignite Takeaways Building for Broader Enterprise...-125684074.pdf](微软/2026-11-19-MSFT.OQ-Morgan Stanley-Microsoft Ignite Takeaways Building for Broader Enterprise...-125684074.pdf)
 - [microsoft-fy2026-sec-10k.pdf](微软/microsoft-fy2026-sec-10k.pdf)
 
 ## 恒瑞医药
