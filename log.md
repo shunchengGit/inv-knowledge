@@ -67,3 +67,7 @@
 - [法巴微软大会首日反馈：办公协作、自研模型和外部数据接入](entries/msft-bnp-ignite-investor-20261118.md) — 125667805.pdf。
 - [瑞银微软大会纪要：算力回报排序与云客户集中度](entries/msft-ubs-ignite-cfo-20261118.md) — 125683807.pdf。
 - [大摩微软大会复盘：保留算力配置弹性，非编程用量仍早期](entries/msft-ms-ignite-takeaways-20261119.md) — 125684074.pdf。
+
+## 2026-12-04
+- [大摩谷歌 Gemini Tasks：分发与算力效率占优，商业增量仍待验证](entries/大摩谷歌-Gemini-Tasks-分发与算力效率占优-商业增量仍待验证.md) — Analysis (pdf)
+
