@@ -675,6 +675,7 @@
 - [2026-10-29-GOOGL.OQ-Morgan Stanley-Alphabet Inc. Searching for Growth-125244400.pdf](谷歌/2026-10-29-GOOGL.OQ-Morgan Stanley-Alphabet Inc. Searching for Growth-125244400.pdf)
 - [2026-10-29-GOOGL.OQ-UBS Equities-Alphabet Inc. - Class A _More Questions than Answers_ (Neutr...-125245516.pdf](谷歌/2026-10-29-GOOGL.OQ-UBS Equities-Alphabet Inc. - Class A _More Questions than Answers_ (Neutr...-125245516.pdf)
 - [2026-11-13-GOOGL.OQ-BofA Global Research-Alphabet AI Wars Google stable, ChatGPT mixed and steady M...-125591732.pdf](谷歌/2026-11-13-GOOGL.OQ-BofA Global Research-Alphabet AI Wars Google stable, ChatGPT mixed and steady M...-125591732.pdf)
+- [2026-11-18-GOOGL.OQ-Morgan Stanley-Alphabet Inc. Geminis Agent Now On _Task_-125664353.pdf](谷歌/2026-11-18-GOOGL.OQ-Morgan Stanley-Alphabet Inc. Geminis Agent Now On _Task_-125664353.pdf)
 - [Alphabet-2023-Annual-Report-10K.pdf](谷歌/Alphabet-2023-Annual-Report-10K.pdf)
 - [Alphabet-2024-Annual-Report-10K.pdf](谷歌/Alphabet-2024-Annual-Report-10K.pdf)
 - [Alphabet-2025-Annual-Report-10K.pdf](谷歌/Alphabet-2025-Annual-Report-10K.pdf)
