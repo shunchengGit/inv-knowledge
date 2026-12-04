@@ -89,6 +89,7 @@
 - [大摩福耀三季报快评：盈利同比降10%，销量恢复但ASP增速放缓，剔汇兑经营利润三年来首降](entries/fuyao-ms-3q26-missed-asp-slowed-20261020.md) — Article
 - [大摩福耀三季报电话会：维持6—7%长期ASP复合增速，高附加值占比59.95%，美国工厂三季度利润率约15%](entries/fuyao-ms-3q26-earnings-call-20261021.md) — Article
 - [大摩福耀风险回报更新：汇兑与美国爬坡推动盈利下修，维持等权](entries/fuyao-ms-risk-reward-20260830.md) — Article
+- [大摩谷歌 Gemini Tasks：分发与算力效率占优，商业增量仍待验证](entries/大摩谷歌-Gemini-Tasks-分发与算力效率占优-商业增量仍待验证.md) — Analysis
 - [大摩谷歌增长再审视：搜索创新比芯片外售更决定估值](entries/googl-ms-searching-growth-20261029.md) — Analysis
 - [宁波银行2023年官方年报：营收增长6.40%，归母净利润增长10.66%](entries/bank-of-ningbo-2023-annual-official-report.md) — Reference
 - [宁波银行2024年官方年报：营收增长8.19%，归母净利润增长6.23%](entries/bank-of-ningbo-2024-annual-official-report.md) — Reference

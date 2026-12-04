@@ -11,6 +11,7 @@
 - [WWDC 2026：Apple新Siri由Gemini驱动(UBS)](entries/WWDC-Apple-Siri-Gemini-UBS-20260608.md) — Analysis
 - [大摩Alphabet TPU商业化上修：2027至2028年一方销售收入合计近2000亿美元](entries/google-tpu-200bn-revenue-ms-2026-08.md) — Analysis
 - [大摩北美互联网估值周报：AI动能积聚下的估值折价，SBC现金化对EV/EBITDA真实倍数重估](entries/ms-north-america-internet-valuation-update-2026-08.md) — Analysis
+- [大摩谷歌 Gemini Tasks：分发与算力效率占优，商业增量仍待验证](entries/大摩谷歌-Gemini-Tasks-分发与算力效率占优-商业增量仍待验证.md) — Analysis
 - [大摩谷歌增长再审视：搜索创新比芯片外售更决定估值](entries/googl-ms-searching-growth-20261029.md) — Analysis
 - [德银谷歌2Q26点评：聚焦“I”带来买入良机，云业务爆发与TPU外售开启第三增长曲线](entries/google-2q26-db-focus-on-i-buying-opportunity.md) — Analysis
 - [德银谷歌三季报：查询参与度领先变现，云产能扩张仍受成本约束](entries/googl-db-monetization-20261029.md) — Analysis
