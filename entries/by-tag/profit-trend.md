@@ -113,6 +113,7 @@
 - [德银中国银行三季度前瞻：息差企稳支撑利润，拨备与零售风险仍制约修复](entries/db-china-banks-3q26-preview-20261029.md) — Article
 - [德银人形机器人比较：宇树2025毛利率60%，模型投入使高盈利承压](entries/Deutsche-Bank-Humanoid-Robot-Comparing-Unitree-UBTECH-DEEP-Dobot-and-Others.md) — Analysis
 - [德银腾讯2Q26业绩分析：AI战略清晰化与Capex激增176%，游戏与广告基本面强劲](entries/tencent-2q26-db-ai-strategy-and-capex-surge.md) — Analysis
+- [德银腾讯3Q26：AI投入拖累利润率，下调2027年调整后净利预测12%](entries/tencent-deutsche-bank-3q26-margin-dilution-20261119.md) — Article
 - [德银谷歌三季报：查询参与度领先变现，云产能扩张仍受成本约束](entries/googl-db-monetization-20261029.md) — Analysis
 - [恒立液压601100.SH价值成长QARP深度分析](entries/hengli-hydraulic-qarp-analysis-2026-07.md) — Analysis
 - [招商银行三季报：瑞银看好拨备前利润，但零售信贷仍待验证](entries/cmb-125291763-ubs-cmb-3q26.md) — Analysis
@@ -126,6 +127,7 @@
 - [毛戈平JPM Global China Summit纪要：2026增长可见性高，管理层承诺6个月内不减持](entries/毛戈平JPM-增长可见性高-管理层承诺不减持.md) — Analysis
 - [汇丰微软首财季快评：Azure增速超指引，次季利润指引低于汇丰预期](entries/msft-hsbc-equity-snap-fq127-20261029.md) — Analysis
 - [汇丰腾讯2Q26：AI成本担忧或被高估，WorkBuddy开始变现](entries/tencent-hsbc-2q26-better-ai-outlook.md) — Analysis
+- [汇丰腾讯3Q26：云收入增长35%，AI投入与核心业务放缓压低利润预期](entries/tencent-hsbc-3q26-ai-monetization-20261119.md) — Article
 - [汇丰腾讯AI投入前瞻：2027年盈利与自由现金流承压，目标价降至600港元](entries/tencent-hsbc-ai-commitment-20261016.md) — Article
 - [汇丰谷歌三季度点评：云收入翻倍难抵服务利润率失速](entries/googl-hsbc-q326-results-20261029.md) — Analysis
 - [汇川技术二季度通用自动化强劲，美银上调盈利但下调目标价](entries/汇川技术-美银-二季度通用自动化增长与估值下调-20260831.md) — Analysis
