@@ -435,6 +435,7 @@
 - [2026-11-05-0700.HK-HSBC Global Investme-Equity Snap Tencent Holdings (700 HK) Highlight of Hy4 laun...-125418850.pdf](腾讯控股/2026-11-05-0700.HK-HSBC Global Investme-Equity Snap Tencent Holdings (700 HK) Highlight of Hy4 laun...-125418850.pdf)
 - [2026-11-18-0700.HK-Deutsche Bank-Tencent Near-term margin dilution; long-term growth potenti...-125681398.pdf](腾讯控股/2026-11-18-0700.HK-Deutsche Bank-Tencent Near-term margin dilution; long-term growth potenti...-125681398.pdf)
 - [2026-11-18-0700.HK-JPMorgan-Tencent (0700) First Take 3Q26 - a growing core, a widening...-125679253.pdf](腾讯控股/2026-11-18-0700.HK-JPMorgan-Tencent (0700) First Take 3Q26 - a growing core, a widening...-125679253.pdf)
+- [2026-11-18-0700.HK-Nomura-Tencent Holdings (700 HK) (Buy) - AI momentum builds, but in...-125681305.pdf](腾讯控股/2026-11-18-0700.HK-Nomura-Tencent Holdings (700 HK) (Buy) - AI momentum builds, but in...-125681305.pdf)
 - [2026-11-18-0700.HK-UBS Equities-First Read Tencent Holdings _3Q26 quick take Slight miss o...-125671260.pdf](腾讯控股/2026-11-18-0700.HK-UBS Equities-First Read Tencent Holdings _3Q26 quick take Slight miss o...-125671260.pdf)
 - [2026-11-18-Tencent-3Q26-Results-CN.pdf](腾讯控股/2026-11-18-Tencent-3Q26-Results-CN.pdf)
 - [2026-11-19-0700.HK-HSBC Global Investme-Tencent Holdings (700 HK) Buy Solid AI monetization but tou...-125681562.pdf](腾讯控股/2026-11-19-0700.HK-HSBC Global Investme-Tencent Holdings (700 HK) Buy Solid AI monetization but tou...-125681562.pdf)
