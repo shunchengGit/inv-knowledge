@@ -438,6 +438,7 @@
 - [2026-11-18-0700.HK-UBS Equities-First Read Tencent Holdings _3Q26 quick take Slight miss o...-125671260.pdf](腾讯控股/2026-11-18-0700.HK-UBS Equities-First Read Tencent Holdings _3Q26 quick take Slight miss o...-125671260.pdf)
 - [2026-11-18-Tencent-3Q26-Results-CN.pdf](腾讯控股/2026-11-18-Tencent-3Q26-Results-CN.pdf)
 - [2026-11-19-0700.HK-HSBC Global Investme-Tencent Holdings (700 HK) Buy Solid AI monetization but tou...-125681562.pdf](腾讯控股/2026-11-19-0700.HK-HSBC Global Investme-Tencent Holdings (700 HK) Buy Solid AI monetization but tou...-125681562.pdf)
+- [2026-11-19-0700.HK-UBS Equities-First Read Tencent Holdings _3Q26 miss; AI progress impress...-125680754.pdf](腾讯控股/2026-11-19-0700.HK-UBS Equities-First Read Tencent Holdings _3Q26 miss; AI progress impress...-125680754.pdf)
 - [20260313-申万宏源-腾讯控股-0700.HK-AI时代核心受益者，超级入口与生态壁垒的再进化（腾讯控股深度之三）.pdf](腾讯控股/20260313-申万宏源-腾讯控股-0700.HK-AI时代核心受益者，超级入口与生态壁垒的再进化（腾讯控股深度之三）.pdf)
 - [20260410-华泰证券-腾讯控股-0700.HK-AI布局和云业务迎来拐点.pdf](腾讯控股/20260410-华泰证券-腾讯控股-0700.HK-AI布局和云业务迎来拐点.pdf)
 - [Tencent-2023-Annual-Report-ZH.pdf](腾讯控股/Tencent-2023-Annual-Report-ZH.pdf)
