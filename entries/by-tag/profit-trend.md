@@ -140,9 +140,11 @@
 - [法巴台积电三季度点评：营收支撑扩产，资本开支指引仍为600亿至640亿美元](entries/tsmc-bnp-q326-capex-review-20261015.md) — Analysis
 - [法巴福耀三季报分析：海外收入增2.0%，下调2026及2027年EPS预测9%及8%，A及H股目标价76](entries/fuyao-bnp-3q26-bottoming-20261021.md) — Analysis
 - [法巴福耀二季报：销量与汇兑压低盈利预测，经营韧性支撑双市场评级](entries/fuyao-bnp-2q26-resilience-20260820.md) — Article
+- [法巴福耀玻璃2026三季报初评：毛利率38%，会前维持A及H股目标价81](entries/法巴福耀玻璃2026三季报初评-毛利率38-会前维持A及H股目标价81.md) — Analysis
 - [泡泡玛特2026前瞻：Labubu退潮与平台价值之争——DB Sell vs HSBC/国信Buy](entries/泡泡玛特多空观点-增长放缓与平台价值之争.md) — Analysis
 - [瑞银台积电三季度点评：扩产提速，2027年资本开支预测900亿美元](entries/tsmc-ubs-q326-capacity-expansion-20261015.md) — Analysis
 - [瑞银台积电十月营收快评：月增近一成半，第四季进度符合模型](entries/tsmc-ubs-october-sales-20261110.md) — Analysis
+- [瑞银福耀玻璃2026三季报：均价上涨但成本承压，A及H股目标价降至75.20](entries/瑞银福耀玻璃2026三季报-均价上涨但成本承压-A及H股目标价降至75-20.md) — Analysis
 - [瑞银腾讯2Q26：短期盈利受AI投入压制，长期价值需耐心兑现](entries/tencent-ubs-2q26-patience-for-ai-upside.md) — Analysis
 - [瑞银腾讯3Q26勘误版：变现进展领先利润兑现，目标价下调至660港元](entries/tencent-ubs-3q26-ai-erratum-20261119.md) — Article
 - [瑞银腾讯3Q26快评：核心经营杠杆减弱，AI投入预计继续上升](entries/tencent-ubs-3q26-first-take-20261118.md) — Article
