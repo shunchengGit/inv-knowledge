@@ -51,3 +51,4 @@
 - [野村2026年8月应用跟踪：字节时长份额扩大，流量规模与使用深度分化](entries/nomura-china-internet-app-tracker-august-2026.md) — Analysis
 - [野村AI办公智能体专家访谈：企业上下文与协同平台成为竞争焦点](entries/nomura-ai-office-agent-enterprise-context-20261001.md) — Analysis
 - [野村中国互联网：WorkBuddy连接企业应用，字节与阿里分别领先整体及大模型服务市场](entries/nomura-workbuddy-cross-product-maas-20261102.md) — Article
+- [野村中国互联网：远程算力限制冲击云供给，国产芯片与大型平台或相对受益](entries/nomura-china-internet-ai-chip-curbs-20261117.md) — Article

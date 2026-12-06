@@ -93,6 +93,7 @@
 - [迈瑞医疗瑞银A股会议反馈：去库存与长期价格压力并存，AI软件收入尚小](entries/mindray-ubs-conference-20260902.md) — Analysis
 - [迈瑞医疗瑞银三季报首读：归母23.87亿元超自家预期，毛利率61.4%](entries/mindray-ubs-q326-first-read-20261029.md) — Analysis
 - [迈瑞医疗瑞银会后上调目标价至225元：IVD与海外增长增强，毛利率仍承压](entries/mindray-ubs-ivd-overseas-pt-20261030.md) — Analysis
+- [野村中国互联网：远程算力限制冲击云供给，国产芯片与大型平台或相对受益](entries/nomura-china-internet-ai-chip-curbs-20261117.md) — Article
 - [野村中国电商9月点评：线上商品销售近乎停滞，渗透率同比下降](entries/nomura-china-ecommerce-september-stagnation-20261019.md) — Analysis
 - [野村腾讯三季度前瞻：AI投入压低经营利润，目标价降至659港元](entries/tencent-nomura-q326-preview-20261018.md) — Analysis
 - [鱼跃医疗2025年一季报官方全文与现金流基准](entries/鱼跃医疗-官方-2025Q1-完整财报.md) — Reference
