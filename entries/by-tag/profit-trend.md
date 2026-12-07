@@ -85,6 +85,7 @@
 - [大摩中国GenAI全产业链专题：算力资本开支、模型分层与消费及企业智能体变现](entries/ms-china-internet-genai-marketing-deck-20261111.md) — Article
 - [大摩台积电三季度点评：需求强劲但利润率承压，下调盈利并上调资本开支](entries/tsmc-ms-q326-review-20261015.md) — Analysis
 - [大摩宁波银行三季度点评：净息差回升支撑增长，目标价50.70元](entries/ningbo-bank-ms-q326-results-20261029.md) — Analysis
+- [大摩宁波银行风险回报更新：息差上修、手续费下修，目标价维持50.70元](entries/大摩宁波银行风险回报更新-息差上修-手续费下修-目标价维持50-70元.md) — Analysis
 - [大摩福耀2026年三季度前瞻：量弱价升延续，汇兑收窄或推动盈利转正](entries/fuyao-ms-q326-preview-20261012.md) — Article
 - [大摩福耀三季报快评：盈利同比降10%，销量恢复但ASP增速放缓，剔汇兑经营利润三年来首降](entries/fuyao-ms-3q26-missed-asp-slowed-20261020.md) — Article
 - [大摩福耀三季报电话会：维持6—7%长期ASP复合增速，高附加值占比59.95%，美国工厂三季度利润率约15%](entries/fuyao-ms-3q26-earnings-call-20261021.md) — Article
