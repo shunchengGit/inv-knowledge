@@ -661,6 +661,7 @@
 - [2026-11-09-UBS Equities-Greater China Banks Daily _China FX Reserves Stay Above US$3...-125479187.pdf](行业研究-银行/2026-11-09-UBS Equities-Greater China Banks Daily _China FX Reserves Stay Above US$3...-125479187.pdf)
 - [2026-11-10-UBS Equities-Greater China Banks Daily _China Oct CPI rose 0.7 YoY, PPI ...-125505123.pdf](行业研究-银行/2026-11-10-UBS Equities-Greater China Banks Daily _China Oct CPI rose 0.7 YoY, PPI ...-125505123.pdf)
 - [2026-11-11-Morgan Stanley-China Financials Discussion of government bond taxation ma...-125553337.pdf](行业研究-银行/2026-11-11-Morgan Stanley-China Financials Discussion of government bond taxation ma...-125553337.pdf)
+- [2026-11-23-BofA Global Research-Banks - China (HA) 2027 Year Ahead How safe is the ‘safe ...-125747971.pdf](行业研究-银行/2026-11-23-BofA Global Research-Banks - China (HA) 2027 Year Ahead How safe is the ‘safe ...-125747971.pdf)
 
 ## 谷歌
 - [2026-04-30-GOOGL.OQ-BofA Global Research-Alphabet AI driving strong growth and margins, and big back...-121718678.undefined.pdf](谷歌/2026-04-30-GOOGL.OQ-BofA Global Research-Alphabet AI driving strong growth and margins, and big back...-121718678.undefined.pdf)
