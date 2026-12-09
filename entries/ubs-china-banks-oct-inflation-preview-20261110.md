@@ -5,7 +5,7 @@ description: 瑞银转述10月CPI同比上涨0.7%、PPI上涨5.7%；C50调查预
 timestamp: 2026-11-10T00:00:00+08:00
 resource: "res/行业研究-银行/2026-11-10-UBS Equities-Greater China Banks Daily _China Oct CPI rose 0.7 YoY, PPI ...-125505123.pdf"
 source_type: pdf
-tags: [china-banks, inflation, credit-growth, 2026-Q4]
+tags: [china-banking, inflation, credit-growth, 2026-Q4]
 ---
 
 # 瑞银大中华银行日报：10月CPI同比增0.7%，新增人民币贷款调查预估转负

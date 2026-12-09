@@ -5,7 +5,7 @@ description: 招商银行2026年二季度营收同比增3.7%、净手续费增7.
 timestamp: 2026-08-28T00:00:00+08:00
 resource: res/招商银行/2026-08-28-600036.SS-UBS Equities-First Read China Merchants Bank _Q226 NPAT growth in line;...-124090584.pdf
 source_type: pdf
-tags: [cmb, china-banking, earnings-review, net-interest-margin, asset-quality, dividends, 2026-Q2]
+tags: [cmb, china-banking, earnings-review, net-interest-margin, asset-quality, dividend, 2026-Q2]
 ---
 
 # 瑞银点评招商银行2026年二季度：核心收入提速，减值抵消部分增量

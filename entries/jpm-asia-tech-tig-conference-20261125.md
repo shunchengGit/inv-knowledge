@@ -5,7 +5,7 @@ description: JPM在TIG会议接待SEMCO、LGE、ISC三家韩厂，市场已计�
 timestamp: 2026-11-25T00:00:00+08:00
 resource: res/行业研究-科技硬件/2026-11-25-JPMorgan-Asia Technology Key Takeaways from the J.P. Morgan TIG confe...-125799057.pdf
 source_type: pdf
-tags: [asia-tech, semiconductors, mlcc, conference-takeaways, 2026-11]
+tags: [asia-tech, semiconductor, mlcc, conference-takeaways, 2026-11]
 ---
 
 # JPM亚洲科技TIG会议要点：AI需求与股价背离，MLCC与ABF基板供需紧张延续至2027

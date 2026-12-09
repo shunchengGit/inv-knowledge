@@ -5,7 +5,7 @@ description: 阿里巴巴截至2026年9月季度营收2715.19亿元同比增10%�
 timestamp: 2026-11-19T00:00:00+08:00
 resource: res/阿里巴巴/2026-11-19-Alibaba-FY2027-Q2-and-H1-official-results.pdf
 source_type: pdf
-tags: [alibaba, official-source, profit-trend, cash-flow, capital-expenditure, 2026-Q3, fy2027-q2]
+tags: [alibaba, official-source, profit-trend, cash-flow, capital-expenditure, 2026-Q3, FY2027-Q2]
 ---
 
 # 阿里巴巴FY2027二季度及中期业绩：云与算力收入增长53%，单季自由现金流流出344.72亿元

@@ -3,7 +3,9 @@ type: Analysis
 title: 福耀玻璃2Q26业绩前瞻与基本面底部复苏判研
 description: 福耀玻璃2Q26毛利率受高附加值产品占比提升支撑维持稳健，汇兑压力拖累表观业绩。UBS下调2026-28E每股收益4-5%及目标价至85元；HSBC下调2026E每股收益16.2%及目标价至83.3元，二者均维持买入评级。
 timestamp: 2026-07-22 00:00:00+08:00
-resource: res/福耀玻璃/2026-07-22-HSBC-Fuyao-Glass-Holdings.pdf
+resource:
+  - "res/福耀玻璃/2026-07-22-600660.SS-HSBC Global Investme-Fuyao Glass Industry (3606 HK600660 CH) BuyBuy Weak auto ...-123311840.pdf"
+  - "res/福耀玻璃/2026-07-02-600660.SS-UBS Equities-快评 福耀玻璃-A _2Q26业绩前瞻：毛利率或表现稳健，汇兑压力延续_ (买入) 闵-122904193.pdf"
 source_type: pdf
 tags:
 - fuyao-glass
@@ -32,5 +34,5 @@ tags:
 - [福耀玻璃JPM 1Q26：管理层看好2Q26订单动能，ASP增长可持续](entries/福耀玻璃JPM-1Q26-管理层看好2Q26订单动能-ASP增长可持续.md) —— 订单前期动能以及高附加值玻璃渗透走势印证。
 
 ## 引用
-- [HSBC - Weak auto beta priced in; recovery ahead](res/福耀玻璃/2026-07-22-HSBC-Fuyao-Glass-Holdings.pdf)
-- [UBS - Fuyao Glass-A 2Q26 Earnings Preview](res/福耀玻璃/2026-07-02-UBS-Fuyao-Glass-2Q26-Preview.pdf)
+- [HSBC - Weak auto beta priced in; recovery ahead](res/福耀玻璃/2026-07-22-600660.SS-HSBC Global Investme-Fuyao Glass Industry (3606 HK600660 CH) BuyBuy Weak auto ...-123311840.pdf)
+- [UBS - Fuyao Glass-A 2Q26 Earnings Preview](res/福耀玻璃/2026-07-02-600660.SS-UBS Equities-快评 福耀玻璃-A _2Q26业绩前瞻：毛利率或表现稳健，汇兑压力延续_ (买入) 闵-122904193.pdf)

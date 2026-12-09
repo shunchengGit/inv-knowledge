@@ -5,7 +5,7 @@ description: 瑞银转述10月末中国外储环比增加49亿美元至3.405万�
 timestamp: 2026-11-09T00:00:00+08:00
 resource: "res/行业研究-银行/2026-11-09-UBS Equities-Greater China Banks Daily _China FX Reserves Stay Above US$3...-125479187.pdf"
 source_type: pdf
-tags: [china-banks, fx-reserves, capital-adequacy, 2026-Q4]
+tags: [china-banking, fx-reserves, capital-adequacy, 2026-Q4]
 ---
 
 # 瑞银大中华银行日报：外储连续七个月高于3.4万亿美元，两家候审银行获批增资

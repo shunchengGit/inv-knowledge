@@ -5,7 +5,7 @@ description: MIR预计2027年工业机器人需求同比增长13%，并将中国
 timestamp: 2026-11-26T00:00:00+08:00
 resource: res/行业研究-人形机器人/2026-11-26-Morgan Stanley-China Industrials Robotics Expert Call Takeaways-125807809.pdf
 source_type: pdf
-tags: [industrial-robots, humanoid-robots, mir, localization, 2026-11]
+tags: [industrial-robot, humanoid-robot, mir, localization, 2026-11]
 ---
 
 # 大摩机器人专家电话会：工业需求分化，人形出货预期下调

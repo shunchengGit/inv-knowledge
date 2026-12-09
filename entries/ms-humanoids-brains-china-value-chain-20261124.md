@@ -5,7 +5,7 @@ description: 大摩指出，Astra 6.2在XDOF机器人基准上的任务成功率
 timestamp: 2026-11-24T00:00:00+08:00
 resource: res/行业研究-人形机器人/2026-11-24-Morgan Stanley-China Industrials – Humanoids Progress on Brains; Update on...-125771182.pdf
 source_type: pdf
-tags: [humanoid-robots, china-value-chain, embodied-ai, 2026-11]
+tags: [humanoid-robot, china-value-chain, embodied-ai, 2026-11]
 ---
 
 # 大摩人形机器人大脑进展：中国供应链先受益于训练投入

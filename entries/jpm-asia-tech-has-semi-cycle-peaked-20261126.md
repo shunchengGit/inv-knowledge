@@ -5,7 +5,7 @@ description: JPM 2026年11月策略报告：SOX已从峰值回撤约40%，但库
 timestamp: 2026-11-26T00:00:00+08:00
 resource: res/行业研究-半导体/2026-11-26-JPMorgan-Asia Tech Strategy Has the Semi cycle peaked-125817282.pdf
 source_type: pdf
-tags: [semiconductors, cycle, asia-tech, ai-demand, 2026-11]
+tags: [semiconductor, cycle, asia-tech, ai-demand, 2026-11]
 ---
 
 # JPMorgan亚洲科技策略：半导体周期尚未见顶，上行周期有望延续至2028年

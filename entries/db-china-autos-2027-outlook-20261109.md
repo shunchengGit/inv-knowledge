@@ -5,7 +5,7 @@ description: 德银预计2027年中国乘用车批发增长4%至2900万辆，海
 timestamp: 2026-11-09T19:43:33+08:00
 resource: "res/行业研究-汽车/2026-11-09-9973.HK-Deutsche Bank-China Autos  Autos Technology 2027 Outlook Pivot to ICE E...-125488853.pdf"
 source_type: pdf
-tags: [china-autos, fuyao-glass, minth, chery, export, margin, 2027-outlook]
+tags: [china-auto, fuyao-glass, minth, chery, export, margin, 2027-outlook]
 ---
 
 # 德银中国汽车2027年展望：量回升不等于利润修复

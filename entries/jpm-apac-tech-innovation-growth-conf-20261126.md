@@ -5,7 +5,7 @@ description: JPM 2026年11月首届APAC Tech/Innovation & Growth会议要点：�
 timestamp: 2026-11-26T00:00:00+08:00
 resource: res/行业研究-科技/2026-11-26-JPMorgan-Key Takeaways APAC Tech, Innovation  Growth Conference-125811784.pdf
 source_type: pdf
-tags: [asia-tech, conference-takeaways, ai, semiconductors, 2026-11]
+tags: [asia-tech, conference-takeaways, ai, semiconductor, 2026-11]
 ---
 
 # JPM首届亚太科技创新增长会议要点：AI基建周期投资者悲观但产业端仍乐观

@@ -33,10 +33,11 @@ tags: [tsmc, semiconductor, monthly-revenue, baseline-data, official-source, 202
 - [美银台积电三季度业绩快评](tsmc-bofa-q326-earnings-take-20261015.md) — 10月15日的后续季报点评，追踪本月报当时尚未披露的利润率与四季度指引，不能回填成10月8日已知事实。
 
 ## 时效与来源复核
-本条保存2026年10月8日月报事件；正文“尚未披露”“仍待法说会”等表述均以当日为时间锚点，不代表当前仍未披露。2026年10月25日维护时通过网页提取重新取得官方新闻正文及官方月报表，确认9月511857百万新台币、8月514806百万新台币及累计3898727百万新台币；普通HTTP检查返回403属于访问受限，不等于来源已失效。此次未重新取得原版PDF，保留该限制。
+本条保存2026年10月8日月报事件；正文“尚未披露”“仍待法说会”等表述均以当日为时间锚点，不代表当前仍未披露。2026年10月25日维护时通过网页提取重新取得官方新闻正文及官方月报表，确认9月511857百万新台币、8月514806百万新台币及累计3898727百万新台币；普通HTTP检查返回403属于访问受限，不等于来源已失效。此次未重新取得原版PDF，保留该限制。 2026年12月9日再次核验：解析服务读取到台积电官方英文公告及其第1页PDF文字，确认9月和累计数字与本条一致；普通HTTP仍返回403，未取得可校验的PDF原文件，因此保留原始官方链接。
 
 ## 引用
 - [TSMC September 2026 Revenue Report，2026-10-08](https://pr.tsmc.com/english/news/3343) — 官方当日公告，9月及累计营收。
+- [官方英文公告PDF（第1页）](https://pr.tsmc.com/system/files/newspdf/attachment/d3441876215790dc60f360229f7fa2416c82f4ea/September%202026%20%28E%29_final_wmn.pdf) — 正文及表格已交叉核对；普通HTTP可能限制访问。
 - [台积电2026年每月营业额报告](https://investor.tsmc.com/schinese/monthly-revenue/2026) — 官方表格，单位百万新台币，提供季度加总基础。
 - [台积电2026Q3营运报告页面](https://investor.tsmc.com/schinese/quarterly-results/2026/q3) — 截至10月8日的法说会时间和既有指引，非完整季报。
 - [TrendForce：TSMC Q3 Revenue Beats Forecasts at Record NT$1.49 Trillion，2026-10-08](https://www.trendforce.com/news/2026/10/08/news-tsmc-q3-revenue-beats-forecasts-at-record-nt1-49-trillion-net-profit-seen-surging-64/) — 媒体预期比较及需求解释，Reuters/LSEG数字为转引。

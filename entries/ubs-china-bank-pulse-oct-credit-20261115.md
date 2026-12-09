@@ -5,7 +5,7 @@ description: 瑞银月报记录10月新增人民币贷款为负1,000亿元，社
 timestamp: 2026-11-15T00:00:00+08:00
 resource: "res/行业研究-金融/2026-11-15-UBS Equities-China Banks _China bank pulse monthly – Oct RMB loansTSF re...-125611682.pdf"
 source_type: pdf
-tags: [china-banks, credit-growth, dividend, 2026-Q4]
+tags: [china-banking, credit-growth, dividend, 2026-Q4]
 ---
 
 # 瑞银中国银行业月报：10月人民币贷款转负，社融低于预期但同比多增
