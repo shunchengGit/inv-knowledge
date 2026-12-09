@@ -9,6 +9,7 @@
 - [大摩微软大会复盘：保留算力配置弹性，非编程用量仍早期](entries/msft-ms-ignite-takeaways-20261119.md) — Analysis
 - [大摩科技硬件月报：应用商店转弱但云资本开支再上修](entries/大摩科技硬件月报-应用商店转弱但云资本开支再上修.md) — Analysis
 - [德银谷歌2Q26点评：聚焦“I”带来买入良机，云业务爆发与TPU外售开启第三增长曲线](entries/google-2q26-db-focus-on-i-buying-opportunity.md) — Analysis
+- [摩根士丹利台积电亚太峰会纪要：2027年2纳米产能目标逾翻倍，美国新厂仍在评估](entries/tsmc-ms-asia-pacific-summit-20261118.md) — Analysis
 - [汇丰微软首财季快评：Azure增速超指引，次季利润指引低于汇丰预期](entries/msft-hsbc-equity-snap-fq127-20261029.md) — Analysis
 - [法巴微软伦敦巡展纪要：企业部署扩大，用量计费仍需控费](entries/msft-bnp-frontier-tour-20261026.md) — Analysis
 - [法巴微软大会首日反馈：办公协作、自研模型和外部数据接入](entries/msft-bnp-ignite-investor-20261118.md) — Analysis

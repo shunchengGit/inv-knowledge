@@ -222,6 +222,7 @@
 - [迈瑞医疗瑞银A股会议反馈：去库存与长期价格压力并存，AI软件收入尚小](entries/mindray-ubs-conference-20260902.md) — Analysis
 - [迈瑞医疗瑞银三季报首读：归母23.87亿元超自家预期，毛利率61.4%](entries/mindray-ubs-q326-first-read-20261029.md) — Analysis
 - [迈瑞医疗瑞银会后上调目标价至225元：IVD与海外增长增强，毛利率仍承压](entries/mindray-ubs-ivd-overseas-pt-20261030.md) — Analysis
+- [野村世界先进三季报点评：八英寸涨价与VSMC爬坡推升盈利预测，目标价反降](entries/vis-nomura-pricing-vsmc-20261106.md) — Analysis
 - [野村世界先进涨价强化二〇二七年盈利](entries/野村世界先进涨价强化二〇二七年盈利.md) — Analysis
 - [野村中国电商9月点评：线上商品销售近乎停滞，渗透率同比下降](entries/nomura-china-ecommerce-september-stagnation-20261019.md) — Analysis
 - [野村腾讯3Q26：云增长35%，高投入压低2027年利润和估值](entries/tencent-nomura-3q26-ai-spending-20261119.md) — Article

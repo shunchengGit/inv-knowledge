@@ -37,6 +37,7 @@
 - [德银检验美国银行下行韧性：历史银行熊市中平均跑输](entries/bac-db-frustrations.md) — Analysis
 - [摩根士丹利中国金融：政府债利息征税仍在咨询，盈利冲击取决于存量豁免与收益率重定价](entries/ms-china-financials-government-bond-tax-20261111.md) — Article
 - [摩根士丹利人形机器人前沿：莫拉维克悖论、数据瓶颈与商业化检验](entries/ms-humanoid-horizons-moravec-paradox-2026-09.md) — Article
+- [摩根士丹利台积电亚太峰会纪要：2027年2纳米产能目标逾翻倍，美国新厂仍在评估](entries/tsmc-ms-asia-pacific-summit-20261118.md) — Analysis
 - [摩根大通中国AI基础设施生态：算力需求高增长与先进代工、HBM双重瓶颈](entries/jpm-china-ai-infra-growth-foundry-hbm-constraints-20260902.md) — Article
 - [摩根大通亚太消费指南：选择性需求下的盈利分化、渠道壁垒与区域配置](entries/jpm-apac-consumer-selective-demand-quality-compass-20260902.md) — Article
 - [摩根大通深圳地产专家会：供给收缩支撑二手房企稳但回款与存量产品承压](entries/jpm-shenzhen-expert-market-stabilization-2026-10-29.md) — Analysis

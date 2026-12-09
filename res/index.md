@@ -115,6 +115,7 @@
 
 ## 世界先进
 - [2026-08-04-5347.TWO-Nomura-Vanguard (5347 TT) (Buy) - Higher pricing to bolster 2027F p...-123609609.pdf](世界先进/2026-08-04-5347.TWO-Nomura-Vanguard (5347 TT) (Buy) - Higher pricing to bolster 2027F p...-123609609.pdf)
+- [2026-11-06-5347.TWO-Nomura-Vanguard (5347 TT) (Buy) - Fundamentals look to be in order-125468007.pdf](世界先进/2026-11-06-5347.TWO-Nomura-Vanguard (5347 TT) (Buy) - Fundamentals look to be in order-125468007.pdf)
 
 ## 东方电气
 - [2026-04-30-600875.SS-Macquarie Research-One‑off support masks order weakness-121717458.pdf](东方电气/2026-04-30-600875.SS-Macquarie Research-One‑off support masks order weakness-121717458.pdf)
@@ -176,6 +177,7 @@
 - [2026-10-15-2330.TW-UBS Equities-Taiwan Semiconductor Manufacturing _Full speed on capacity e...-124969594.pdf](台积电/2026-10-15-2330.TW-UBS Equities-Taiwan Semiconductor Manufacturing _Full speed on capacity e...-124969594.pdf)
 - [2026-11-10-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. Capital budget towar...-125524785.pdf](台积电/2026-11-10-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. Capital budget towar...-125524785.pdf)
 - [2026-11-10-2330.TW-UBS Equities-UBS Fast Take Taiwan Semiconductor Manufacturing _Oct sale...-125509237.pdf](台积电/2026-11-10-2330.TW-UBS Equities-UBS Fast Take Taiwan Semiconductor Manufacturing _Oct sale...-125509237.pdf)
+- [2026-11-18-2330.TW-Morgan Stanley-TSMC Asia Pacific Summit 2026 Feedback-125667223.pdf](台积电/2026-11-18-2330.TW-Morgan Stanley-TSMC Asia Pacific Summit 2026 Feedback-125667223.pdf)
 - [TSMC-2023-Annual-Report-EN.pdf](台积电/TSMC-2023-Annual-Report-EN.pdf)
 - [TSMC-2024-Annual-Report-EN.pdf](台积电/TSMC-2024-Annual-Report-EN.pdf)
 - [TSMC-2024-Audited-Consolidated-Financial-Statements-EN.pdf](台积电/TSMC-2024-Audited-Consolidated-Financial-Statements-EN.pdf)
