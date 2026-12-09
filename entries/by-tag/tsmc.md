@@ -37,6 +37,7 @@
 - [摩根大通：台积电2026年7月营收符合进度，N3需求与N2爬坡支撑三季度指引](entries/台积电2026年7月营收快评-JPMorgan-N3需求与N2爬坡.md) — Analysis
 - [法巴台积电三季度点评：营收支撑扩产，资本开支指引仍为600亿至640亿美元](entries/tsmc-bnp-q326-capex-review-20261015.md) — Analysis
 - [瑞银台积电三季度点评：扩产提速，2027年资本开支预测900亿美元](entries/tsmc-ubs-q326-capacity-expansion-20261015.md) — Analysis
+- [瑞银台积电全球科技大会纪要：云端AI需求超出扩产，得州仍待评估](entries/tsmc-ubs-global-technology-conference-20261201.md) — Analysis
 - [瑞银台积电十月营收快评：月增近一成半，第四季进度符合模型](entries/tsmc-ubs-october-sales-20261110.md) — Analysis
 - [瑞银：台积电2026年7月营收完成三季度预估32%，N3增长与N2加速驱动全年高增](entries/台积电2026年7月营收快评-UBS-N3增长与N2加速.md) — Analysis
 - [美国银行台积电三季度前瞻与盈利现金流模型核对](entries/tsmc-bofa-q326-preview-20261012.md) — Analysis

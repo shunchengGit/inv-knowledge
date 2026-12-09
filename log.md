@@ -90,3 +90,4 @@
 ## 2026-12-09 研报入库
 - [摩根士丹利台积电亚太峰会纪要：2027年2纳米产能目标逾翻倍，美国新厂仍在评估](entries/tsmc-ms-asia-pacific-summit-20261118.md) — Analysis (pdf)
 - [野村世界先进三季报点评：八英寸涨价与VSMC爬坡推升盈利预测，目标价反降](entries/vis-nomura-pricing-vsmc-20261106.md) — Analysis (pdf)
+- [瑞银台积电全球科技大会纪要：云端AI需求超出扩产，得州仍待评估](entries/tsmc-ubs-global-technology-conference-20261201.md) — Analysis (pdf)
