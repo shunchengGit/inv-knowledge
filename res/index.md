@@ -457,6 +457,14 @@
 - [2026-04-23-INTC.OQ-UBS Equities-Intel Corp. _Server Tailwinds and Continued Improvement in M...-121610959.pdf](英特尔/2026-04-23-INTC.OQ-UBS Equities-Intel Corp. _Server Tailwinds and Continued Improvement in M...-121610959.pdf)
 - [20260425-华泰证券-英特尔-INTC.US-重新定价英特尔的AI系统级价值.pdf](英特尔/20260425-华泰证券-英特尔-INTC.US-重新定价英特尔的AI系统级价值.pdf)
 
+## 苹果
+- [2026-10-12-AAPL.OQ-BofA Global Research-Apple Inc. Starlink Mobile Will it matter for Apple-124871973.pdf](苹果/2026-10-12-AAPL.OQ-BofA Global Research-Apple Inc. Starlink Mobile Will it matter for Apple-124871973.pdf)
+- [2026-10-18-AAPL.OQ-JPMorgan-Apple Product Availability Tracker Wk6 Initial Duo Delivery...-125004026.pdf](苹果/2026-10-18-AAPL.OQ-JPMorgan-Apple Product Availability Tracker Wk6 Initial Duo Delivery...-125004026.pdf)
+- [2026-10-19-AAPL.OQ-BofA Global Research-Apple Inc. iPhone Duo lead times extend to next year; Pro a...-125021603.pdf](苹果/2026-10-19-AAPL.OQ-BofA Global Research-Apple Inc. iPhone Duo lead times extend to next year; Pro a...-125021603.pdf)
+- [2026-10-25-AAPL.OQ-JPMorgan-Apple Product Availability Tracker Wk7 Extended Duo Lead Ti...-125144974.pdf](苹果/2026-10-25-AAPL.OQ-JPMorgan-Apple Product Availability Tracker Wk7 Extended Duo Lead Ti...-125144974.pdf)
+- [2026-10-26-AAPL.OQ-BofA Global Research-Apple Inc. Duo lead times still point to 2027; Pro Max hold...-125160722.pdf](苹果/2026-10-26-AAPL.OQ-BofA Global Research-Apple Inc. Duo lead times still point to 2027; Pro Max hold...-125160722.pdf)
+- [2026-11-03-AAPL.OQ-HSBC Global Investme-Apple (AAPL US) Buy solid growth ahead despite constraints-125376085.pdf](苹果/2026-11-03-AAPL.OQ-HSBC Global Investme-Apple (AAPL US) Buy solid growth ahead despite constraints-125376085.pdf)
+
 ## 蓝思科技
 - [2026-09-22-1590.TW-Deutsche Bank-APAC Industrials Lens Technology (not covered) site visit t...-124501376.pdf](蓝思科技/2026-09-22-1590.TW-Deutsche Bank-APAC Industrials Lens Technology (not covered) site visit t...-124501376.pdf)
 

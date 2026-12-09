@@ -125,6 +125,8 @@
 - [腾讯控股AI资本开支拐点已现：2027年FCF转正路径明确](entries/tencent-morningstar-ai-cash-drain-end-date-20260902.md) — Analysis
 - [腾讯控股JPM 1Q26：转向更积极，双P&L披露化解AI稀释担忧](entries/腾讯控股JPM-1Q26-转向更积极-双P-L披露化解AI稀释担忧.md) — Analysis
 - [腾讯控股UBS 1Q26：符合预期，低估值的期权价值](entries/腾讯控股UBS-1Q26-符合预期-低估值的期权价值.md) — Analysis
+- [苹果二〇二六财年四季度业绩：汇丰因成本与产能下调目标价](entries/aapl-hsbc-fy26q4-20261103.md) — Analysis
+- [苹果：美银测算星链移动服务对运营商补贴的冲击](entries/aapl-bofa-starlink-20261012.md) — Analysis
 - [谷歌2Q26五大投行综合研报分析：云积压订单5140亿与资本开支2000亿大论战](entries/google-2q26-5-bank-synthesis-cloud-capex-debate.md) — Synthesis
 - [贵州茅台2026前瞻：飞天提价+渠道改革驱动结构性增长——MS/BofA/Jefferies一致看好](entries/贵州茅台2026前瞻-飞天提价与渠道改革驱动结构性增长.md) — Analysis
 - [迈瑞医疗大摩三季度电话会：IVD以量补价，2027年原料成本增加3至4亿元](entries/mindray-ms-call-takeaways-20261030.md) — Analysis

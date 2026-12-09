@@ -199,6 +199,10 @@
 - [腾讯控股2Q26前瞻：AI加大投入拖累短期利润率，核心业务韧性良好（野村 7/13）](entries/tencent-2q26-nomura-preview.md) — Analysis
 - [腾讯控股JPM 1Q26：转向更积极，双P&L披露化解AI稀释担忧](entries/腾讯控股JPM-1Q26-转向更积极-双P-L披露化解AI稀释担忧.md) — Analysis
 - [腾讯控股UBS 1Q26：符合预期，低估值的期权价值](entries/腾讯控股UBS-1Q26-符合预期-低估值的期权价值.md) — Analysis
+- [苹果第七周交期：摩根大通观察到高端款回到上年同期](entries/aapl-jpm-wk7-20261025.md) — Analysis
+- [苹果第七周交期：美银观察到标准高端款回落而旗舰稳定](entries/aapl-bofa-wk7-20261026.md) — Analysis
+- [苹果第六周交期：摩根大通观察到折叠款首轮平均九十四天](entries/aapl-jpm-wk6-20261018.md) — Analysis
+- [苹果第六周交期：美银发现折叠款在美国运营商渠道更快](entries/aapl-bofa-wk6-20261019.md) — Analysis
 - [蓝思科技调研显示折叠屏单价与机器人扩张机会，德银对工控含义中性](entries/蓝思科技-德银-调研折叠屏机器人与服务器扩张-20260922.md) — Analysis
 - [谷歌Alphabet2023年官方年报：收入307,394百万美元与云业务经营基准](entries/alphabet-2023-annual-official-report.md) — Reference
 - [谷歌Alphabet2024年官方年报：收入350,018百万美元与云业务经营基准](entries/alphabet-2024-annual-official-report.md) — Reference
