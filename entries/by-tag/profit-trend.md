@@ -113,6 +113,7 @@
 - [德银中国电商三季度前瞻：需求承压与外卖减亏并行，拼多多评级上调](entries/db-china-ecommerce-3q26-preview-pdd-upgrade-20261029.md) — Analysis
 - [德银中国银行三季度前瞻：息差企稳支撑利润，拨备与零售风险仍制约修复](entries/db-china-banks-3q26-preview-20261029.md) — Article
 - [德银人形机器人比较：宇树2025毛利率60%，模型投入使高盈利承压](entries/Deutsche-Bank-Humanoid-Robot-Comparing-Unitree-UBTECH-DEEP-Dobot-and-Others.md) — Analysis
+- [德银美国银行业追踪：四季度贷款仍增，投行费偏弱](entries/us-banks-db-4q26.md) — Analysis
 - [德银腾讯2Q26业绩分析：AI战略清晰化与Capex激增176%，游戏与广告基本面强劲](entries/tencent-2q26-db-ai-strategy-and-capex-surge.md) — Analysis
 - [德银腾讯3Q26：AI投入拖累利润率，下调2027年调整后净利预测12%](entries/tencent-deutsche-bank-3q26-margin-dilution-20261119.md) — Article
 - [德银谷歌三季报：查询参与度领先变现，云产能扩张仍受成本约束](entries/googl-db-monetization-20261029.md) — Analysis
@@ -128,6 +129,7 @@
 - [摩根大通腾讯3Q26快评：AI拖累扩大，算力预付款推动净现金转净债务](entries/tencent-jpm-3q26-first-take-20261118.md) — Article
 - [摩根大通腾讯3Q26更新：核心仍能造血，2027年EPS下调10%](entries/tencent-jpm-3q26-ai-core-20261119.md) — Article
 - [毛戈平JPM Global China Summit纪要：2026增长可见性高，管理层承诺6个月内不减持](entries/毛戈平JPM-增长可见性高-管理层承诺不减持.md) — Analysis
+- [汇丰复盘美国银行三季度：拨备较低抵消交易收入偏弱](entries/bac-hsbc-3q26.md) — Analysis
 - [汇丰微软首财季快评：Azure增速超指引，次季利润指引低于汇丰预期](entries/msft-hsbc-equity-snap-fq127-20261029.md) — Analysis
 - [汇丰腾讯2Q26：AI成本担忧或被高估，WorkBuddy开始变现](entries/tencent-hsbc-2q26-better-ai-outlook.md) — Analysis
 - [汇丰腾讯3Q26：云收入增长35%，AI投入与核心业务放缓压低利润预期](entries/tencent-hsbc-3q26-ai-monetization-20261119.md) — Article

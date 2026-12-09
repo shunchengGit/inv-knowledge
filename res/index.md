@@ -396,6 +396,10 @@
 ## 美光
 - [2026-06-08-MU.OQ-UBS Equities-Micron Technology Inc _FQ326 (May) Earnings Preview LTAs +...-122467674.pdf](美光/2026-06-08-MU.OQ-UBS Equities-Micron Technology Inc _FQ326 (May) Earnings Preview LTAs +...-122467674.pdf)
 
+## 美国银行
+- [2026-10-14-BAC.N-HSBC Global Investme-Equity Snap Bank of America Corp (BAC US) Underwelming Q3 2...-124938923.pdf](美国银行/2026-10-14-BAC.N-HSBC Global Investme-Equity Snap Bank of America Corp (BAC US) Underwelming Q3 2...-124938923.pdf)
+- [2026-12-04-BAC.N-Deutsche Bank-Bank of America Five Frustrations, Part 2; Have BAC Shares ...-125933329.pdf](美国银行/2026-12-04-BAC.N-Deutsche Bank-Bank of America Five Frustrations, Part 2; Have BAC Shares ...-125933329.pdf)
+
 ## 美的集团
 - [2026-05-10-000333.SZ-BofA Global Research-Midea Group (HA) Scaling globally  advancing toward 2B-121943610.pdf](美的集团/2026-05-10-000333.SZ-BofA Global Research-Midea Group (HA) Scaling globally  advancing toward 2B-121943610.pdf)
 - [2026-07-20-000333.SZ-BofA Global Research-Midea Group (HA) Improving outlook in 2H26; strong shareho...-123272020.pdf](美的集团/2026-07-20-000333.SZ-BofA Global Research-Midea Group (HA) Improving outlook in 2H26; strong shareho...-123272020.pdf)
@@ -665,12 +669,14 @@
 - [2026-09-04-UBS Equities-Greater China Banks Daily _PBOC Shanghai reports issuance of...-124222075.pdf](行业研究-银行/2026-09-04-UBS Equities-Greater China Banks Daily _PBOC Shanghai reports issuance of...-124222075.pdf)
 - [2026-09-11-UBS Equities-Greater China Banks Daily _PBOC outlines the 15th five-year ...-124320804.pdf](行业研究-银行/2026-09-11-UBS Equities-Greater China Banks Daily _PBOC outlines the 15th five-year ...-124320804.pdf)
 - [2026-10-19-JPMorgan-China Regional Banks 3Q26 preview Core earnings growth to m...-125013191.pdf](行业研究-银行/2026-10-19-JPMorgan-China Regional Banks 3Q26 preview Core earnings growth to m...-125013191.pdf)
+- [2026-10-26-BAC.N-Deutsche Bank-US Large Cap Banks 3Q26 Industry Recap; Incrementally Posit...-125174979.pdf](行业研究-银行/2026-10-26-BAC.N-Deutsche Bank-US Large Cap Banks 3Q26 Industry Recap; Incrementally Posit...-125174979.pdf)
 - [2026-10-26-UBS Equities-Greater China Banks Daily _APAC Focus Stress-testing the un...-125145929.pdf](行业研究-银行/2026-10-26-UBS Equities-Greater China Banks Daily _APAC Focus Stress-testing the un...-125145929.pdf)
 - [2026-10-28-601288.SS-Deutsche Bank-China banks 3Q26 preview stable margins to underpin solid ...-125239204.pdf](行业研究-银行/2026-10-28-601288.SS-Deutsche Bank-China banks 3Q26 preview stable margins to underpin solid ...-125239204.pdf)
 - [2026-11-09-UBS Equities-Greater China Banks Daily _China FX Reserves Stay Above US$3...-125479187.pdf](行业研究-银行/2026-11-09-UBS Equities-Greater China Banks Daily _China FX Reserves Stay Above US$3...-125479187.pdf)
 - [2026-11-10-UBS Equities-Greater China Banks Daily _China Oct CPI rose 0.7 YoY, PPI ...-125505123.pdf](行业研究-银行/2026-11-10-UBS Equities-Greater China Banks Daily _China Oct CPI rose 0.7 YoY, PPI ...-125505123.pdf)
 - [2026-11-11-Morgan Stanley-China Financials Discussion of government bond taxation ma...-125553337.pdf](行业研究-银行/2026-11-11-Morgan Stanley-China Financials Discussion of government bond taxation ma...-125553337.pdf)
 - [2026-11-23-BofA Global Research-Banks - China (HA) 2027 Year Ahead How safe is the ‘safe ...-125747971.pdf](行业研究-银行/2026-11-23-BofA Global Research-Banks - China (HA) 2027 Year Ahead How safe is the ‘safe ...-125747971.pdf)
+- [2026-12-01-BAC.N-Deutsche Bank-Bank Cheat Sheets A Look at 4Q26 Trends Two Months In; What...-125882635.pdf](行业研究-银行/2026-12-01-BAC.N-Deutsche Bank-Bank Cheat Sheets A Look at 4Q26 Trends Two Months In; What...-125882635.pdf)
 
 ## 谷歌
 - [2026-04-30-GOOGL.OQ-BofA Global Research-Alphabet AI driving strong growth and margins, and big back...-121718678.undefined.pdf](谷歌/2026-04-30-GOOGL.OQ-BofA Global Research-Alphabet AI driving strong growth and margins, and big back...-121718678.undefined.pdf)

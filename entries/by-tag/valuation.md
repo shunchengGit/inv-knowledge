@@ -57,6 +57,7 @@
 - [德银中国电商三季度前瞻：需求承压与外卖减亏并行，拼多多评级上调](entries/db-china-ecommerce-3q26-preview-pdd-upgrade-20261029.md) — Analysis
 - [德银中国银行三季度前瞻：息差企稳支撑利润，拨备与零售风险仍制约修复](entries/db-china-banks-3q26-preview-20261029.md) — Article
 - [德银安踏三季度点评：两大核心品牌流水转负，国庆回暖，维持全年指引与85港元目标价](entries/anta-db-3q26-core-brands-declined-20261021.md) — Article
+- [德银检验美国银行下行韧性：历史银行熊市中平均跑输](entries/bac-db-frustrations.md) — Analysis
 - [德银腾讯2Q26业绩分析：AI战略清晰化与Capex激增176%，游戏与广告基本面强劲](entries/tencent-2q26-db-ai-strategy-and-capex-surge.md) — Analysis
 - [德银腾讯3Q26：AI投入拖累利润率，下调2027年调整后净利预测12%](entries/tencent-deutsche-bank-3q26-margin-dilution-20261119.md) — Article
 - [德银谷歌2Q26点评：聚焦“I”带来买入良机，云业务爆发与TPU外售开启第三增长曲线](entries/google-2q26-db-focus-on-i-buying-opportunity.md) — Analysis
