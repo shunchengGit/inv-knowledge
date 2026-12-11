@@ -30,4 +30,5 @@
 - [汇丰美国软件Q2综述：企业AI商业化指标增多，估值仍低于历史常态](entries/msft-hsbc-us-tech-q2-software-20260923.md) — Analysis
 - [法巴微软伦敦巡展纪要：企业部署扩大，用量计费仍需控费](entries/msft-bnp-frontier-tour-20261026.md) — Analysis
 - [法巴微软大会首日反馈：办公协作、自研模型和外部数据接入](entries/msft-bnp-ignite-investor-20261118.md) — Analysis
+- [法巴访谈微软经销商 SoftwareOne：Copilot 使用加深，安全推动 E7 升级](entries/msft-bnp-softwareone-20261130.md) — Analysis
 - [瑞银微软大会纪要：算力回报排序与云客户集中度](entries/msft-ubs-ignite-cfo-20261118.md) — Analysis

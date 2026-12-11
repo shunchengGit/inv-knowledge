@@ -6,3 +6,4 @@
 - [MSFT 跟进分析：Copilot起飞在即，Azure 40%+增长可持续 (BNP Paribas 5/26)](entries/MSFT-跟进分析-Copilot起飞在即-Azure-40-增长可持续-BNP-Paribas-5-26.md) — Analysis
 - [大摩微软大会前瞻：办公智能体、数据平台与算力效率的验证点](entries/msft-ms-ignite-preview-20261112.md) — Analysis
 - [微软4Q/FY26财报前瞻：Azure增长强劲，Capex预期上修，M365商业云加速（UBS 7/26）](entries/msft-4qfy26-azure-capex-m365-ubs-update.md) — Analysis
+- [法巴访谈微软经销商 SoftwareOne：Copilot 使用加深，安全推动 E7 升级](entries/msft-bnp-softwareone-20261130.md) — Analysis

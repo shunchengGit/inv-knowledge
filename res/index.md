@@ -286,6 +286,7 @@
 - [2026-11-18-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Microsoft Ignite  Investor Session Feedback-125667805.pdf](微软/2026-11-18-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Microsoft Ignite  Investor Session Feedback-125667805.pdf)
 - [2026-11-18-MSFT.OQ-UBS Equities-Microsoft Corp. _Key Takes from IgniteCFO Meeting_ (Buy) Ke...-125683807.pdf](微软/2026-11-18-MSFT.OQ-UBS Equities-Microsoft Corp. _Key Takes from IgniteCFO Meeting_ (Buy) Ke...-125683807.pdf)
 - [2026-11-19-MSFT.OQ-Morgan Stanley-Microsoft Ignite Takeaways Building for Broader Enterprise...-125684074.pdf](微软/2026-11-19-MSFT.OQ-Morgan Stanley-Microsoft Ignite Takeaways Building for Broader Enterprise...-125684074.pdf)
+- [2026-11-30-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Company contact Feedback from CEO of Micros...-125865220.pdf](微软/2026-11-30-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Company contact Feedback from CEO of Micros...-125865220.pdf)
 - [microsoft-fy2026-sec-10k.pdf](微软/microsoft-fy2026-sec-10k.pdf)
 
 ## 恒瑞医药
