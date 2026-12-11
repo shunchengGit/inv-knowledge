@@ -94,3 +94,7 @@
 
 ## 2026-12-11 研报入库
 - [法巴访谈微软经销商 SoftwareOne：Copilot 使用加深，安全推动 E7 升级](entries/msft-bnp-softwareone-20261130.md) — Analysis (pdf)，资源编号125865220。
+
+## 2026-12-11 Alphabet 研报入库
+- [瑞银接手覆盖谷歌：云增速下修，TPU外售拉动收入但压利润率](entries/googl-ubs-cloud-coverage-20261116.md) — Analysis (pdf)。
+- [美银谷歌三季报前瞻：云增速预期高于共识，搜索与算力成本仍待验证](entries/googl-bofa-q326-preview-20261019.md) — Analysis (pdf)。
