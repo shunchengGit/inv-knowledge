@@ -707,6 +707,7 @@
 - [2026-11-13-GOOGL.OQ-BofA Global Research-Alphabet AI Wars Google stable, ChatGPT mixed and steady M...-125591732.pdf](谷歌/2026-11-13-GOOGL.OQ-BofA Global Research-Alphabet AI Wars Google stable, ChatGPT mixed and steady M...-125591732.pdf)
 - [2026-11-16-GOOGL.OQ-UBS Equities-Alphabet Inc. _Assume Coverage with a Neutral and a Focus on...-125634615.pdf](谷歌/2026-11-16-GOOGL.OQ-UBS Equities-Alphabet Inc. _Assume Coverage with a Neutral and a Focus on...-125634615.pdf)
 - [2026-11-18-GOOGL.OQ-Morgan Stanley-Alphabet Inc. Geminis Agent Now On _Task_-125664353.pdf](谷歌/2026-11-18-GOOGL.OQ-Morgan Stanley-Alphabet Inc. Geminis Agent Now On _Task_-125664353.pdf)
+- [2026-12-07-GOOGL.OQ-BofA Global Research-Alphabet AI Wars Google stable, ChatGPT growing, and Muse ...-125995910.pdf](谷歌/2026-12-07-GOOGL.OQ-BofA Global Research-Alphabet AI Wars Google stable, ChatGPT growing, and Muse ...-125995910.pdf)
 - [Alphabet-2023-Annual-Report-10K.pdf](谷歌/Alphabet-2023-Annual-Report-10K.pdf)
 - [Alphabet-2024-Annual-Report-10K.pdf](谷歌/Alphabet-2024-Annual-Report-10K.pdf)
 - [Alphabet-2025-Annual-Report-10K.pdf](谷歌/Alphabet-2025-Annual-Report-10K.pdf)

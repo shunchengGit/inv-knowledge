@@ -22,4 +22,5 @@
 - [瑞银微软大会纪要：算力回报排序与云客户集中度](entries/msft-ubs-ignite-cfo-20261118.md) — Analysis
 - [瑞银接手覆盖谷歌：云增速下修，TPU外售拉动收入但压利润率](entries/googl-ubs-cloud-coverage-20261116.md) — Analysis
 - [美银谷歌三季报前瞻：云增速预期高于共识，搜索与算力成本仍待验证](entries/googl-bofa-q326-preview-20261019.md) — Analysis
+- [美银谷歌十一月流量跟踪：网页访问稳定，ChatGPT 移动日活增长，Muse 下载加速](entries/googl-bofa-ai-wars-nov-20261207.md) — Analysis
 - [腾讯发布并开源Hy4 preview：770B MoE与1M上下文进入国产开源第一梯队](entries/腾讯发布并开源Hy4-preview-770B-MoE与1M上下文进入国产开源第一梯队.md) — Reference

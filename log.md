@@ -98,3 +98,6 @@
 ## 2026-12-11 Alphabet 研报入库
 - [瑞银接手覆盖谷歌：云增速下修，TPU外售拉动收入但压利润率](entries/googl-ubs-cloud-coverage-20261116.md) — Analysis (pdf)。
 - [美银谷歌三季报前瞻：云增速预期高于共识，搜索与算力成本仍待验证](entries/googl-bofa-q326-preview-20261019.md) — Analysis (pdf)。
+
+## 2026-12-14 研报入库
+- [美银谷歌十一月流量跟踪：网页访问稳定，ChatGPT 移动日活增长，Muse 下载加速](entries/googl-bofa-ai-wars-nov-20261207.md) — Analysis (pdf)，资源编号125995910。
