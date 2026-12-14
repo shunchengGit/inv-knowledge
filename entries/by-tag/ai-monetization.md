@@ -16,6 +16,7 @@
 - [微软FQ4’26财报后分析：Azure超预期与资本开支上限逐步清晰](entries/微软FQ4-26财报后分析-Azure超预期与资本开支上限-BNP-Paribas.md) — Analysis
 - [微软FQ4’26财报后分析：Azure预测上修与利润率韧性构成制胜公式](entries/微软FQ4-26财报后分析-Azure上修与利润率韧性-UBS.md) — Analysis
 - [汇丰美国软件Q2综述：企业AI商业化指标增多，估值仍低于历史常态](entries/msft-hsbc-us-tech-q2-software-20260923.md) — Analysis
+- [汇丰腾讯三季报快评：海外游戏低于预期，资本开支及预付款挤压现金流](entries/tencent-hsbc-3q26-capex-snap-20261118.md) — Analysis
 - [法巴微软伦敦巡展纪要：企业部署扩大，用量计费仍需控费](entries/msft-bnp-frontier-tour-20261026.md) — Analysis
 - [法巴微软大会首日反馈：办公协作、自研模型和外部数据接入](entries/msft-bnp-ignite-investor-20261118.md) — Analysis
 - [法巴访谈微软经销商 SoftwareOne：Copilot 使用加深，安全推动 E7 升级](entries/msft-bnp-softwareone-20261130.md) — Analysis
