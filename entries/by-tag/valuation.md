@@ -55,6 +55,7 @@
 - [微软4Q/FY26财报前瞻：Azure增长强劲，Capex预期上修，M365商业云加速（UBS 7/26）](entries/msft-4qfy26-azure-capex-m365-ubs-update.md) — Analysis
 - [微软4QFY26业绩前瞻与Copilot商业化NYC NDR反馈](entries/microsoft-4qfy26-preview-and-copilot-nyc-ndr-feedback.md) — Synthesis
 - [德银中国电商三季度前瞻：需求承压与外卖减亏并行，拼多多评级上调](entries/db-china-ecommerce-3q26-preview-pdd-upgrade-20261029.md) — Analysis
+- [德银中国银行2027展望：防御性仍在，大行相对占优](entries/db-china-banks-outlook-2027-20261204.md) — Analysis
 - [德银中国银行三季度前瞻：息差企稳支撑利润，拨备与零售风险仍制约修复](entries/db-china-banks-3q26-preview-20261029.md) — Article
 - [德银安踏三季度点评：两大核心品牌流水转负，国庆回暖，维持全年指引与85港元目标价](entries/anta-db-3q26-core-brands-declined-20261021.md) — Article
 - [德银检验美国银行下行韧性：历史银行熊市中平均跑输](entries/bac-db-frustrations.md) — Analysis

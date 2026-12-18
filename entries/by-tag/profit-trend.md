@@ -111,6 +111,7 @@
 - [微软第一财季云增长加速与资本开支挤压现金流](entries/msft-bnp-fq127-postview-20261029.md) — Analysis
 - [微软第一财季企业智能飞轮与经营杠杆验证](entries/msft-ms-fq127-results-20261029.md) — Analysis
 - [德银中国电商三季度前瞻：需求承压与外卖减亏并行，拼多多评级上调](entries/db-china-ecommerce-3q26-preview-pdd-upgrade-20261029.md) — Analysis
+- [德银中国银行2027展望：防御性仍在，大行相对占优](entries/db-china-banks-outlook-2027-20261204.md) — Analysis
 - [德银中国银行三季度前瞻：息差企稳支撑利润，拨备与零售风险仍制约修复](entries/db-china-banks-3q26-preview-20261029.md) — Article
 - [德银人形机器人比较：宇树2025毛利率60%，模型投入使高盈利承压](entries/Deutsche-Bank-Humanoid-Robot-Comparing-Unitree-UBTECH-DEEP-Dobot-and-Others.md) — Analysis
 - [德银美国银行业追踪：四季度贷款仍增，投行费偏弱](entries/us-banks-db-4q26.md) — Analysis

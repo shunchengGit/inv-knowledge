@@ -531,6 +531,7 @@
 - [2026-11-11-Morgan Stanley-China Internet and Other Services GenAI Marketing Deck-125531602.pdf](行业研究-互联网/2026-11-11-Morgan Stanley-China Internet and Other Services GenAI Marketing Deck-125531602.pdf)
 - [2026-11-17-0700.HK-Nomura-Quick Note - China Internet  New Media - US AI chip curbs ...-125635923.pdf](行业研究-互联网/2026-11-17-0700.HK-Nomura-Quick Note - China Internet  New Media - US AI chip curbs ...-125635923.pdf)
 - [2026-11-30-9898.HK-Nomura-China Internet  New Media - Monthly App Tracker – October 2...-125861072.pdf](行业研究-互联网/2026-11-30-9898.HK-Nomura-China Internet  New Media - Monthly App Tracker – October 2...-125861072.pdf)
+- [2026-12-10-Morgan Stanley-China Internet 2027 Outlook AI Localization, Consumption, ...-126060765.pdf](行业研究-互联网/2026-12-10-Morgan Stanley-China Internet 2027 Outlook AI Localization, Consumption, ...-126060765.pdf)
 - [doc_198c7ad722bc_2026-07-29-9898.HK-Nomura-China Internet  New Media - Monthly App Tracker – June 2026-123465439.pdf](行业研究-互联网/doc_198c7ad722bc_2026-07-29-9898.HK-Nomura-China Internet  New Media - Monthly App Tracker – June 2026-123465439.pdf)
 - [doc_2eda3aa8a7d4_2026-08-03-BofA Global Research-Internet - China AI Watch DeepSeek V4 Flash official launc...-123569115.pdf](行业研究-互联网/doc_2eda3aa8a7d4_2026-08-03-BofA Global Research-Internet - China AI Watch DeepSeek V4 Flash official launc...-123569115.pdf)
 - [doc_5cf819e84703_2026-08-03-Jefferies-AI Series #63 China CSP Focus Areas in Earnings.pdf](行业研究-互联网/doc_5cf819e84703_2026-08-03-Jefferies-AI Series #63 China CSP Focus Areas in Earnings.pdf)
@@ -686,6 +687,7 @@
 - [2026-11-11-Morgan Stanley-China Financials Discussion of government bond taxation ma...-125553337.pdf](行业研究-银行/2026-11-11-Morgan Stanley-China Financials Discussion of government bond taxation ma...-125553337.pdf)
 - [2026-11-23-BofA Global Research-Banks - China (HA) 2027 Year Ahead How safe is the ‘safe ...-125747971.pdf](行业研究-银行/2026-11-23-BofA Global Research-Banks - China (HA) 2027 Year Ahead How safe is the ‘safe ...-125747971.pdf)
 - [2026-12-01-BAC.N-Deutsche Bank-Bank Cheat Sheets A Look at 4Q26 Trends Two Months In; What...-125882635.pdf](行业研究-银行/2026-12-01-BAC.N-Deutsche Bank-Bank Cheat Sheets A Look at 4Q26 Trends Two Months In; What...-125882635.pdf)
+- [2026-12-04-601288.SS-Deutsche Bank-China Banks China Banks 2027 Outlook Defensive appeal endu...-125931849.pdf](行业研究-银行/2026-12-04-601288.SS-Deutsche Bank-China Banks China Banks 2027 Outlook Defensive appeal endu...-125931849.pdf)
 
 ## 谷歌
 - [2026-04-30-GOOGL.OQ-BofA Global Research-Alphabet AI driving strong growth and margins, and big back...-121718678.undefined.pdf](谷歌/2026-04-30-GOOGL.OQ-BofA Global Research-Alphabet AI driving strong growth and margins, and big back...-121718678.undefined.pdf)
