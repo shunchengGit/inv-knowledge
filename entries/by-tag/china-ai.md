@@ -2,6 +2,9 @@
 
 - [BofA中国AI从本土化到变现：价值链微笑曲线与三大投资主题](entries/bofa-china-ai-localization-to-monetization-20260917.md) — Analysis
 - [JPMorgan中国AI应用调研：从模型竞赛到应用落地的转折点](entries/JPMorgan中国AI应用调研-从模型竞赛到应用落地的转折点.md) — Analysis
+- [德银DeepSeek点评：国产算力推理的经济性与限制](entries/db-deepseek-domestic-inference-20261202.md) — Analysis
+- [德银MiniMax M4点评：模型重返国内第一梯队，商业化仍待验证](entries/db-minimax-m4-release-20261206.md) — Analysis
+- [德银中国AI模型11月跟踪：能力差距扩大，DeepSeek调用增长](entries/db-china-ai-november-watch-20261201.md) — Analysis
 - [摩根士丹利Asia Compass：中国AI生态崛起与DRAM芯片竞争格局重塑](entries/ms-asia-compass-china-ai-ecosystem-cxmt.md) — Analysis
 - [摩根士丹利中国AI基础大模型路演报告：前沿模型规格对比、定价趋势与阿里全栈AI](entries/ms-investor-presentation-china-ai-path-llm-20260916.md) — Reference
 - [摩根士丹利中国AI路径：8.5万亿资本开支到3倍算力，2030年IT容量81GW](entries/ms-china-ai-path-rmb8-5tr-capex-3x-compute-20260913.md) — Analysis

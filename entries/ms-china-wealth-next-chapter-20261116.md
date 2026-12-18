@@ -29,3 +29,4 @@ tags: [china-financials, wealth-management, asset-management, household-assets, 
 
 ## 引用
 - [Morgan Stanley《Where China's Wealth Will Go: The Next Chapter》](<res/行业研究-金融/2026-11-16-Morgan Stanley-China Financials Where Chinas Wealth Will Go The Next Cha...-125632435.pdf>) — 2026-11-16 21:00 GMT，87页，编号125632435；页码为PDF物理页。
+- [摩根士丹利《中国财富会流向何处：新篇章》中文节译](<res/行业研究-金融/2026-12-02-Morgan Stanley-中国金融 中国财富会流向何处：新篇章-125886567.pdf>) — 封面2026-12-02 03:25 GMT，16页，编号125886567；另存译本，沿用本条目。引用若有差异，以2026-11-16英文完整版为准。

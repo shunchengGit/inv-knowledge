@@ -103,3 +103,6 @@
 - [美银谷歌十一月流量跟踪：网页访问稳定，ChatGPT 移动日活增长，Muse 下载加速](entries/googl-bofa-ai-wars-nov-20261207.md) — Analysis (pdf)，资源编号125995910。
 - [汇丰腾讯三季报快评：海外游戏低于预期，资本开支及预付款挤压现金流](entries/tencent-hsbc-3q26-capex-snap-20261118.md) — Analysis (pdf)，资源编号125671718。
 - [野村2026年10月应用跟踪：豆包扩大领先，抖省省日活首次环比回落](entries/nomura-china-internet-app-tracker-october-2026.md) — Analysis (pdf)，资源编号125861072。
+
+## 2026-12-19
+- 下载目录归档5份研报：德银中国AI系列3份、摩根大通中国地产1份、摩根士丹利中国财富管理中文节译1份。新增4条，中文节译与既有英文完整版共用条目。

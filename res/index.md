@@ -487,6 +487,9 @@
 - [2026-09-16-Morgan Stanley-Investor Presentation  Chinas AI Path Rmb8.5tr Capex into...-124424111.pdf](行业研究-AI/2026-09-16-Morgan Stanley-Investor Presentation  Chinas AI Path Rmb8.5tr Capex into...-124424111.pdf)
 - [2026-09-16-Morgan Stanley-Investor Presentation Chinas AI Path LLM-124424446.pdf](行业研究-AI/2026-09-16-Morgan Stanley-Investor Presentation Chinas AI Path LLM-124424446.pdf)
 - [2026-09-17-BofA Global Research-Equity Strategy - China China AI from localization to mone...-124436600.pdf](行业研究-AI/2026-09-17-BofA Global Research-Equity Strategy - China China AI from localization to mone...-124436600.pdf)
+- [2026-12-01-0100.HK-Deutsche Bank-China AI Models November Watch Tighter chip curbs, new mod...-125879717.pdf](行业研究-AI/2026-12-01-0100.HK-Deutsche Bank-China AI Models November Watch Tighter chip curbs, new mod...-125879717.pdf)
+- [2026-12-02-0100.HK-Deutsche Bank-China AI Models DeepSeek Paves the Way for Faster Adoption ...-125886918.pdf](行业研究-AI/2026-12-02-0100.HK-Deutsche Bank-China AI Models DeepSeek Paves the Way for Faster Adoption ...-125886918.pdf)
+- [2026-12-06-0100.HK-Deutsche Bank-China AI Models Taking Turns To Be the Frontier - Our Thoug...-125987042.pdf](行业研究-AI/2026-12-06-0100.HK-Deutsche Bank-China AI Models Taking Turns To Be the Frontier - Our Thoug...-125987042.pdf)
 
 ## 行业研究-AI基础设施
 - [2026-09-02-JPMorgan-China AI Infra Ecosystem  Unprecedented growth; lingering co...-124188125.pdf](行业研究-AI基础设施/2026-09-02-JPMorgan-China AI Infra Ecosystem  Unprecedented growth; lingering co...-124188125.pdf)
@@ -591,6 +594,7 @@
 - [2026-08-22-JPMorgan-Mainland ChinaHong Kong Property Talk of the Week Top 3 In...-123986515.pdf](行业研究-房地产/2026-08-22-JPMorgan-Mainland ChinaHong Kong Property Talk of the Week Top 3 In...-123986515.pdf)
 - [2026-08-23-BofA Global Research-China Property Tier 1 cities continued outperforming but li...-124013696.pdf](行业研究-房地产/2026-08-23-BofA Global Research-China Property Tier 1 cities continued outperforming but li...-124013696.pdf)
 - [2026-10-08-JPMorgan-Mainland ChinaHK Property First look at Golden Week-124803537.pdf](行业研究-房地产/2026-10-08-JPMorgan-Mainland ChinaHK Property First look at Golden Week-124803537.pdf)
+- [2026-12-16-JPMorgan-China Property NBS November data still bleak-126148372.pdf](行业研究-房地产/2026-12-16-JPMorgan-China Property NBS November data still bleak-126148372.pdf)
 - [BofA-China-Property-Conference-Call-2026-06-22.pdf](行业研究-房地产/BofA-China-Property-Conference-Call-2026-06-22.pdf)
 
 ## 行业研究-新能源
@@ -661,6 +665,7 @@
 - [2026-10-02-Morgan Stanley-China Financials Tracking industrial risks good control on...-124680282.pdf](行业研究-金融/2026-10-02-Morgan Stanley-China Financials Tracking industrial risks good control on...-124680282.pdf)
 - [2026-11-15-UBS Equities-China Banks _China bank pulse monthly – Oct RMB loansTSF re...-125611682.pdf](行业研究-金融/2026-11-15-UBS Equities-China Banks _China bank pulse monthly – Oct RMB loansTSF re...-125611682.pdf)
 - [2026-11-16-Morgan Stanley-China Financials Where Chinas Wealth Will Go The Next Cha...-125632435.pdf](行业研究-金融/2026-11-16-Morgan Stanley-China Financials Where Chinas Wealth Will Go The Next Cha...-125632435.pdf)
+- [2026-12-02-Morgan Stanley-中国金融 中国财富会流向何处：新篇章-125886567.pdf](行业研究-金融/2026-12-02-Morgan Stanley-中国金融 中国财富会流向何处：新篇章-125886567.pdf)
 - [doc_8148a6e8ca65_2026-07-27-BofA Global Research-Banks - China (HA) 1H26 preview expect continued improvem...-123407564.pdf](行业研究-金融/doc_8148a6e8ca65_2026-07-27-BofA Global Research-Banks - China (HA) 1H26 preview expect continued improvem...-123407564.pdf)
 - [doc_92b69b724f5a_2026-08-07-UBS Equities-First Read Greater China Banks _Marketing feedback interes...-123701855.pdf](行业研究-金融/doc_92b69b724f5a_2026-08-07-UBS Equities-First Read Greater China Banks _Marketing feedback interes...-123701855.pdf)
 - [doc_992f9d782ed9_2026-08-20-UBS Equities-Greater China Banks Daily _BONB  BOJS Q226 result; Loan-fac...-123954534.pdf](行业研究-金融/doc_992f9d782ed9_2026-08-20-UBS Equities-Greater China Banks Daily _BONB  BOJS Q226 result; Loan-fac...-123954534.pdf)
