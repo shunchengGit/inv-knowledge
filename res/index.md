@@ -369,6 +369,7 @@
 - [2026-10-21-600660.SS-JPMorgan-Fuyao Glass 3Q26 a miss; cut estimates by 6-7-125091462.pdf](福耀玻璃/2026-10-21-600660.SS-JPMorgan-Fuyao Glass 3Q26 a miss; cut estimates by 6-7-125091462.pdf)
 - [2026-10-21-600660.SS-Morgan Stanley-Fuyao Glass Industry Group 3Q26 Earnings Call Takeaways-125062149.pdf](福耀玻璃/2026-10-21-600660.SS-Morgan Stanley-Fuyao Glass Industry Group 3Q26 Earnings Call Takeaways-125062149.pdf)
 - [2026-10-21-600660.SS-Morgan Stanley-Fuyao Glass Industry Group Research Tactical Idea-125088078.pdf](福耀玻璃/2026-10-21-600660.SS-Morgan Stanley-Fuyao Glass Industry Group Research Tactical Idea-125088078.pdf)
+- [2026-12-14-UBS-Fuyao-Glass-A-NDR-126099771.pdf](福耀玻璃/2026-12-14-UBS-Fuyao-Glass-A-NDR-126099771.pdf)
 - [600660-2023-annual-report.pdf](福耀玻璃/600660-2023-annual-report.pdf)
 - [600660-2024-annual-report.pdf](福耀玻璃/600660-2024-annual-report.pdf)
 - [600660-2025-annual-report.pdf](福耀玻璃/600660-2025-annual-report.pdf)

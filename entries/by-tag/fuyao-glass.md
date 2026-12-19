@@ -13,6 +13,7 @@
 - [法巴福耀二季报：销量与汇兑压低盈利预测，经营韧性支撑双市场评级](entries/fuyao-bnp-2q26-resilience-20260820.md) — Article
 - [法巴福耀玻璃2026三季报初评：毛利率38%，会前维持A及H股目标价81](entries/法巴福耀玻璃2026三季报初评-毛利率38-会前维持A及H股目标价81.md) — Analysis
 - [瑞银福耀玻璃2026三季报：均价上涨但成本承压，A及H股目标价降至75.20](entries/瑞银福耀玻璃2026三季报-均价上涨但成本承压-A及H股目标价降至75-20.md) — Analysis
+- [瑞银福耀玻璃A股路演纪要：2027年均价预计增长6%–7%，美国二期恢复爬坡](entries/ubs-fuyao-glass-a-2027-outlook-20261214.md) — Analysis
 - [福耀玻璃2023年官方年报：营收增长18.02%，归母净利润增长18.37%](entries/fuyao-glass-2023-annual-official-report.md) — Reference
 - [福耀玻璃2024年官方年报：营收增长18.37%，归母净利润增长33.20%](entries/fuyao-glass-2024-annual-official-report.md) — Reference
 - [福耀玻璃2025年官方年报：营收增长16.65%，归母净利润增长24.20%](entries/fuyao-glass-2025-annual-official-report.md) — Reference

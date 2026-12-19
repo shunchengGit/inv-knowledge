@@ -91,6 +91,7 @@
 - [瑞银台积电三季度点评：扩产提速，2027年资本开支预测900亿美元](entries/tsmc-ubs-q326-capacity-expansion-20261015.md) — Analysis
 - [瑞银台积电全球科技大会纪要：云端AI需求超出扩产，得州仍待评估](entries/tsmc-ubs-global-technology-conference-20261201.md) — Analysis
 - [瑞银福耀玻璃2026三季报：均价上涨但成本承压，A及H股目标价降至75.20](entries/瑞银福耀玻璃2026三季报-均价上涨但成本承压-A及H股目标价降至75-20.md) — Analysis
+- [瑞银福耀玻璃A股路演纪要：2027年均价预计增长6%–7%，美国二期恢复爬坡](entries/ubs-fuyao-glass-a-2027-outlook-20261214.md) — Analysis
 - [瑞银腾讯2Q26：短期盈利受AI投入压制，长期价值需耐心兑现](entries/tencent-ubs-2q26-patience-for-ai-upside.md) — Analysis
 - [瑞银腾讯3Q26勘误版：变现进展领先利润兑现，目标价下调至660港元](entries/tencent-ubs-3q26-ai-erratum-20261119.md) — Article
 - [瑞银：台积电2026年7月营收完成三季度预估32%，N3增长与N2加速驱动全年高增](entries/台积电2026年7月营收快评-UBS-N3增长与N2加速.md) — Analysis
