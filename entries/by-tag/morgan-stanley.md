@@ -20,4 +20,9 @@
 - [工业富联AI服务器持续驱动增长：MS维持OW，1Q26营收增57%](entries/工业富联AI服务器分析.md) — Analysis
 - [摩根士丹利中国工业中报展望：资本支出强劲与机器人商业化起航](entries/ms-china-industrials-mid-year-outlook-2026-07.md) — Reference
 - [摩根士丹利中国房地产周度监测：新房成交同比反弹，去化率显著改善](entries/ms-china-property-weekly-2026-07.md) — Analysis
+- [摩根士丹利快手3Q26点评：宏观与时长份额压力上升，目标价降至HK$28](entries/摩根士丹利快手3Q26点评-宏观与时长份额压力上升-目标价降至HK-28.md) — Analysis
+- [摩根士丹利快手风险回报更新：可灵竞争加剧，目标价HK$28降至HK$24](entries/摩根士丹利快手风险回报更新-可灵竞争加剧-目标价HK-28降至HK-24.md) — Analysis
+- [摩根士丹利智谱China BEST会议反馈：RSI是扩展前沿，算力租金年内约涨3倍](entries/摩根士丹利智谱China-BEST会议反馈-RSI是扩展前沿-算力租金年内约涨3倍.md) — Analysis
+- [摩根士丹利智谱GLM-5.4点评：首个Loop Transformer旗舰，以循环层数换智能](entries/摩根士丹利智谱GLM-5-4点评-首个Loop-Transformer旗舰-以循环层数换智能.md) — Analysis
+- [摩根士丹利智谱回购点评：最多HK$40亿H股回购，1月解禁仍是压制](entries/摩根士丹利智谱回购点评-最多HK-40亿H股回购-1月解禁仍是压制.md) — Analysis
 - [汇川技术综合投行分析：自动化订单强劲但NEV拖累1Q26](entries/汇川技术多投行综合分析.md) — Analysis

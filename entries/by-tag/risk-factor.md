@@ -1,7 +1,11 @@
 # risk-factor
 
+- [Adobe摩根大通FY26Q4前瞻：FY27收入预估下调至286.1亿美元，目标价270美元](entries/adobe-jpmorgan-f4q-preview-20261207.md) — Analysis
 - [Adobe汇丰升级买入：工作流黏性抵御AI替代，12倍预期EPS支撑308美元目标价](entries/adobe-hsbc-buy-irrational-despondence-20260702.md) — Analysis
+- [Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元](entries/adobe-hsbc-downgrade-free-clone-20261013.md) — Analysis
 - [Adobe瑞银研报：AI削弱定价权，有机ARR指引降至8%与225美元目标价](entries/adobe-ubs-ai-pricing-power-20260612.md) — Analysis
+- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — Analysis
+- [Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变](entries/adobe-bofa-max-try-before-buy-20261111.md) — Analysis
 - [Broadcom FY26Q2多投行研报汇总：业绩小幅超预期，AI高预期与后端瓶颈并存](entries/broadcom-AVGO-FY26Q2-multi-bank-analysis.md) — Synthesis
 - [JPMorgan中国地产-预售制逐步退出政策点评-利好贝壳与头部国企开发商](entries/jpm-中国地产-预售制逐步退出-2026-08.md) — Analysis
 - [Meta 1Q26业绩超预期但资本开支上调：三家投行对AI回报与FCF存在分歧](entries/Meta-1Q26-Results-Capex-BofA-DB-JPM-20260430.md) — Synthesis
@@ -113,7 +117,3 @@
 - [鱼跃医疗三季度国内渠道恢复与海外扩张的瑞银交流后更新](entries/鱼跃医疗-瑞银-20261026-国内恢复与海外扩张.md) — Article
 - [鱼跃医疗三季度收入利润略超一致预期但经营现金流转负](entries/鱼跃医疗-瑞银-20261023-三季报快评.md) — Article
 - [鱼跃医疗二季度收入承压与研发投入上升的瑞银中报解读](entries/鱼跃医疗-瑞银-20260823-中报与研发投入.md) — Article
-- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — Analysis
-- [Adobe摩根大通FY26Q4前瞻：FY27收入预估下调至286.1亿美元，目标价270美元](entries/adobe-jpmorgan-f4q-preview-20261207.md) — Analysis
-- [Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变](entries/adobe-bofa-max-try-before-buy-20261111.md) — Analysis
-- [Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元](entries/adobe-hsbc-downgrade-free-clone-20261013.md) — Analysis

@@ -1,7 +1,10 @@
 # competitive-advantage
 
 - [Adobe汇丰升级买入：工作流黏性抵御AI替代，12倍预期EPS支撑308美元目标价](entries/adobe-hsbc-buy-irrational-despondence-20260702.md) — Analysis
+- [Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元](entries/adobe-hsbc-downgrade-free-clone-20261013.md) — Analysis
 - [Adobe瑞银研报：AI削弱定价权，有机ARR指引降至8%与225美元目标价](entries/adobe-ubs-ai-pricing-power-20260612.md) — Analysis
+- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — Analysis
+- [Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变](entries/adobe-bofa-max-try-before-buy-20261111.md) — Analysis
 - [BNP Paribas: SK HYNIX — Enhanced AI memory leadership, less concern on oversupply](entries/BNP-Paribas-SK-HYNIX-Enhanced-AI-memory-leadership-less-concern-on-oversupply.md) — Analysis
 - [BofA：台积电股东大会更新——AI驱动需求与技术执行支撑营收/毛利率展望](entries/台积电BofA-股东大会AI需求与技术执行.md) — Analysis
 - [EssilorLuxottica 2Q26韧性与AI眼镜增长期权分析](entries/essilorluxottica-jefferies-ai-glasses-q2-2026.md) — Analysis
@@ -54,6 +57,3 @@
 - [野村AI办公智能体专家访谈：企业上下文与协同平台成为竞争焦点](entries/nomura-ai-office-agent-enterprise-context-20261001.md) — Analysis
 - [野村中国互联网：WorkBuddy连接企业应用，字节与阿里分别领先整体及大模型服务市场](entries/nomura-workbuddy-cross-product-maas-20261102.md) — Article
 - [野村中国互联网：远程算力限制冲击云供给，国产芯片与大型平台或相对受益](entries/nomura-china-internet-ai-chip-curbs-20261117.md) — Article
-- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — Analysis
-- [Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变](entries/adobe-bofa-max-try-before-buy-20261111.md) — Analysis
-- [Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元](entries/adobe-hsbc-downgrade-free-clone-20261013.md) — Analysis

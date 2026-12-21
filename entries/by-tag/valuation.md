@@ -1,7 +1,11 @@
 # valuation
 
+- [Adobe摩根大通FY26Q4前瞻：FY27收入预估下调至286.1亿美元，目标价270美元](entries/adobe-jpmorgan-f4q-preview-20261207.md) — Analysis
 - [Adobe汇丰升级买入：工作流黏性抵御AI替代，12倍预期EPS支撑308美元目标价](entries/adobe-hsbc-buy-irrational-despondence-20260702.md) — Analysis
+- [Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元](entries/adobe-hsbc-downgrade-free-clone-20261013.md) — Analysis
 - [Adobe瑞银研报：AI削弱定价权，有机ARR指引降至8%与225美元目标价](entries/adobe-ubs-ai-pricing-power-20260612.md) — Analysis
+- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — Analysis
+- [Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变](entries/adobe-bofa-max-try-before-buy-20261111.md) — Analysis
 - [ASML分析：两种孔径的故事](entries/ASML分析-两种孔径的故事.md) — Analysis
 - [BNP Paribas: SK HYNIX — Enhanced AI memory leadership, less concern on oversupply](entries/BNP-Paribas-SK-HYNIX-Enhanced-AI-memory-leadership-less-concern-on-oversupply.md) — Analysis
 - [BofA中国银行1H26前瞻：利润改善但K型分化加剧](entries/BofA中国银行1H26前瞻-利润改善但K型分化加剧.md) — Analysis
@@ -70,6 +74,7 @@
 - [摩根士丹利北美互联网估值跟踪：板块周跌4%，股权激励成本改变折价判断](entries/ms-us-internet-ai-revenue-funding-20261020.md) — Article
 - [摩根士丹利台积电亚太峰会纪要：2027年2纳米产能目标逾翻倍，美国新厂仍在评估](entries/tsmc-ms-asia-pacific-summit-20261118.md) — Analysis
 - [摩根士丹利宁波银行2Q26点评：增长进一步加速，维持首选股](entries/morgan-stanley-bank-of-ningbo-2q26-top-pick.md) — Analysis
+- [摩根士丹利快手风险回报更新：可灵竞争加剧，目标价HK$28降至HK$24](entries/摩根士丹利快手风险回报更新-可灵竞争加剧-目标价HK-28降至HK-24.md) — Analysis
 - [摩根大通2Q26区域性银行复盘：核心营收韧性与资产质量分化加剧首选宁波银行](entries/jpm-china-regional-banks-2q26-bonb-top-pick.md) — Analysis
 - [摩根大通中国AI基础设施生态：算力需求高增长与先进代工、HBM双重瓶颈](entries/jpm-china-ai-infra-growth-foundry-hbm-constraints-20260902.md) — Article
 - [摩根大通中国互联网AI建设成本：阿里股东显性稀释、腾讯组合机会成本、百度子公司权益让渡](entries/jpm-china-internet-who-pays-ai-build-2026-08.md) — Analysis
@@ -132,6 +137,7 @@
 - [腾讯控股UBS 1Q26：符合预期，低估值的期权价值](entries/腾讯控股UBS-1Q26-符合预期-低估值的期权价值.md) — Analysis
 - [苹果二〇二六财年四季度业绩：汇丰因成本与产能下调目标价](entries/aapl-hsbc-fy26q4-20261103.md) — Analysis
 - [苹果：美银测算星链移动服务对运营商补贴的冲击](entries/aapl-bofa-starlink-20261012.md) — Analysis
+- [课程笔记05：收入差异（贫富差距）是如何产生的](entries/课程笔记05-收入差异-贫富差距-是如何产生的.md) — Note
 - [谷歌2Q26五大投行综合研报分析：云积压订单5140亿与资本开支2000亿大论战](entries/google-2q26-5-bank-synthesis-cloud-capex-debate.md) — Synthesis
 - [贵州茅台2026前瞻：飞天提价+渠道改革驱动结构性增长——MS/BofA/Jefferies一致看好](entries/贵州茅台2026前瞻-飞天提价与渠道改革驱动结构性增长.md) — Analysis
 - [迈瑞医疗大摩三季度电话会：IVD以量补价，2027年原料成本增加3至4亿元](entries/mindray-ms-call-takeaways-20261030.md) — Analysis
@@ -148,7 +154,3 @@
 - [鱼跃医疗三季度国内渠道恢复与海外扩张的瑞银交流后更新](entries/鱼跃医疗-瑞银-20261026-国内恢复与海外扩张.md) — Article
 - [鱼跃医疗三季度收入利润略超一致预期但经营现金流转负](entries/鱼跃医疗-瑞银-20261023-三季报快评.md) — Article
 - [鱼跃医疗二季度收入承压与研发投入上升的瑞银中报解读](entries/鱼跃医疗-瑞银-20260823-中报与研发投入.md) — Article
-- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — Analysis
-- [Adobe摩根大通FY26Q4前瞻：FY27收入预估下调至286.1亿美元，目标价270美元](entries/adobe-jpmorgan-f4q-preview-20261207.md) — Analysis
-- [Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变](entries/adobe-bofa-max-try-before-buy-20261111.md) — Analysis
-- [Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元](entries/adobe-hsbc-downgrade-free-clone-20261013.md) — Analysis

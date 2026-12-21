@@ -6,9 +6,11 @@
 - [Hubbell 30亿美元收购NSI Industries：强化电气化与数据中心布局](entries/HubbellNSI收购与电气化分析.md) — Analysis
 - [万国数据AI需求爆发：三年Capex 300-500亿元，订单创纪录](entries/万国数据AI驱动数据中心分析.md) — Analysis
 - [德意志银行亚太工业外资持仓追踪：2Q26恒立与双环逆势流入](entries/deutsche-bank-apac-industrials-foreign-shareholding-2q26.md) — Article
+- [德银中国AI模型专家电话会邀请：头部模型公司资深算法专家（12月11日）](entries/德银中国AI模型专家电话会邀请-头部模型公司资深算法专家-12月11日.md) — Reference
 - [德银中国NEV周度新订单监控（2026年6月第3周）](entries/db-china-nev-weekly-orders-2026-06.md) — Analysis
 - [德银中国NEV周度新订单监控（2026年7月第1周）](entries/db-china-nev-weekly-orders-2026-07.md) — Analysis
 - [德银中国电商三季度前瞻：需求承压与外卖减亏并行，拼多多评级上调](entries/db-china-ecommerce-3q26-preview-pdd-upgrade-20261029.md) — Analysis
+- [德银快手3Q26点评：宏观挑战与AI机会并存，维持买入目标价HK$43](entries/德银快手3Q26点评-宏观挑战与AI机会并存-维持买入目标价HK-43.md) — Analysis
 - [德银腾讯2Q26业绩分析：AI战略清晰化与Capex激增176%，游戏与广告基本面强劲](entries/tencent-2q26-db-ai-strategy-and-capex-surge.md) — Analysis
 - [德银谷歌2Q26点评：聚焦“I”带来买入良机，云业务爆发与TPU外售开启第三增长曲线](entries/google-2q26-db-focus-on-i-buying-opportunity.md) — Analysis
 - [拼多多：电商监管再起与业务稳健发展周期(Deutsche Bank/华泰证券)](entries/PDD-Ecommerce-Regulation-Huatai-DB-202603-04.md) — Synthesis
