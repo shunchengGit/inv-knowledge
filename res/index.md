@@ -333,6 +333,18 @@
 - [2026-11-30-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Company contact Feedback from CEO of Micros...-125865220.pdf](微软/2026-11-30-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Company contact Feedback from CEO of Micros...-125865220.pdf)
 - [microsoft-fy2026-sec-10k.pdf](微软/microsoft-fy2026-sec-10k.pdf)
 
+## 快手
+- [2026-11-19-1024.HK-BofA Global Research-Kuaishou Headwinds for core business; but value near cash l...-125692717.pdf](快手/2026-11-19-1024.HK-BofA Global Research-Kuaishou Headwinds for core business; but value near cash l...-125692717.pdf)
+- [2026-11-19-1024.HK-HSBC Global Investme-Equity Snap Kuaishou Technology (1024 HK) 3Q26 results miss-125687871.pdf](快手/2026-11-19-1024.HK-HSBC Global Investme-Equity Snap Kuaishou Technology (1024 HK) 3Q26 results miss-125687871.pdf)
+- [2026-11-19-1024.HK-Morgan Stanley-Kuaishou Technology 3Q26 Result Rising Macro and Time-spen...-125691912.pdf](快手/2026-11-19-1024.HK-Morgan Stanley-Kuaishou Technology 3Q26 Result Rising Macro and Time-spen...-125691912.pdf)
+- [2026-11-19-1024.HK-Nomura-Quick Note - Kuaishou Technology (1024 HK) (Neutral) - Weak ...-125692656.pdf](快手/2026-11-19-1024.HK-Nomura-Quick Note - Kuaishou Technology (1024 HK) (Neutral) - Weak ...-125692656.pdf)
+- [2026-11-20-1024.HK-HSBC Global Investme-Kuaishou Technology (1024 HK) Downgrade to Hold Earnings do...-125692971.pdf](快手/2026-11-20-1024.HK-HSBC Global Investme-Kuaishou Technology (1024 HK) Downgrade to Hold Earnings do...-125692971.pdf)
+- [2026-11-20-1024.HK-UBS Equities-First Read Kuaishou Technology _3Q26 Core headwinds persis...-125696214.pdf](快手/2026-11-20-1024.HK-UBS Equities-First Read Kuaishou Technology _3Q26 Core headwinds persis...-125696214.pdf)
+- [2026-11-22-1024.HK-Nomura-Kuaishou Technology (1024 HK) (Neutral) - Weakening cash cow...-125733822.pdf](快手/2026-11-22-1024.HK-Nomura-Kuaishou Technology (1024 HK) (Neutral) - Weakening cash cow...-125733822.pdf)
+- [2026-11-23-1024.HK-Deutsche Bank-Kuaishou Macro challenges and AI opportunities-125735322.pdf](快手/2026-11-23-1024.HK-Deutsche Bank-Kuaishou Macro challenges and AI opportunities-125735322.pdf)
+- [2026-11-30-1024.HK-UBS Equities-First Read Kuaishou Technology _Corporate Day takeaways aw...-125854917.pdf](快手/2026-11-30-1024.HK-UBS Equities-First Read Kuaishou Technology _Corporate Day takeaways aw...-125854917.pdf)
+- [2026-12-11-1024.HK-Morgan Stanley-Kuaishou Technology Risk Reward Update-126082057.pdf](快手/2026-12-11-1024.HK-Morgan Stanley-Kuaishou Technology Risk Reward Update-126082057.pdf)
+
 ## 恒瑞医药
 - [2026-05-12-600276.SS-JPMorgan-Hengrui A record-setting US$15.2bn multi-asset global allian...-122004657.pdf](恒瑞医药/2026-05-12-600276.SS-JPMorgan-Hengrui A record-setting US$15.2bn multi-asset global allian...-122004657.pdf)
 
