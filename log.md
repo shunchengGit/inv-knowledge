@@ -113,6 +113,45 @@
 ## 2026-12-19
 - 归档 [瑞银福耀玻璃A股路演纪要](entries/ubs-fuyao-glass-a-2027-outlook-20261214.md)（研报日期 2026-12-14，报告编号 126099771）。
 
+## 2026-12-20
+- 归档 [瑞银大中华银行日报：中央经济工作会议定调与金融业资产](entries/ubs-china-banks-cewc-financial-assets-20261211.md)（2026-12-11，Refinitiv docID 126061705）。
+- 归档 [瑞银大中华银行日报：央行与财政部细化2027年政策安排](entries/ubs-china-banks-pboc-mof-easing-20261214.md)（2026-12-14，Refinitiv docID 126099048）。
+
+## 2026-12-20 P1 中国宏观及市场策略研报（本地归档）
+- [德银中国宏观：11月内需压力加深，四季度GDP增速预测降至4.4%](entries/db-china-macro-domestic-headwinds-20261215.md)（封面 2026-12-15；Refinitiv docID 126136583）。
+- [德银中央经济工作会议六要点：就业优先、投资止跌与服务消费](entries/db-china-macro-cewc-messages-20261211.md)（封面 2026-12-11；Refinitiv docID 126065802）。
+- [德银中国宏观：美国AI立法、关键矿产与釜山休战续期风险](entries/db-china-macro-ai-legislation-busan-20261211.md)（封面 2026-12-11；Refinitiv docID 126066367）。
+- [摩根士丹利中国股市：稳市政策夯实周期底，盈利仍制约持续反弹](entries/ms-china-market-wise-policy-backstop-20261211.md)（封面 2026-12-11；Refinitiv docID 126083109）。
+- [汇丰中央经济工作会议解读：从政策支持到内需修复](entries/hsbc-china-cewc-domestic-demand-20261210.md)（封面 2026-12-10；Refinitiv docID 126058750）。
+- [美银中央经济工作会议解读：宽松延续，财政与信贷更重定向支持](entries/bofa-china-watch-cewc-targeted-support-20261211.md)（封面 2026-12-11；Refinitiv docID 126060881）。
+- [美银中国观察：迈阿密会晤前瞻，贸易休战续期仍有不确定性](entries/bofa-china-watch-miami-trade-truce-20261211.md)（封面 2026-12-11；Refinitiv docID 126060898）。
+- 共归档 7 份 PDF 并新增 7 个 Analysis 条目；两篇美银研报同时保留封面日期和美东分发时间。
+
+## 2026-12-20 P2 中国宏观及市场策略研报（本地归档）
+- [摩根大通中国股市策略：中央经济工作会议延续既有方向，内需和就业优先](entries/jpm-china-equity-cewc-demand-employment-20261211.md)（原文 2026-12-11；Refinitiv docID 126060269）。
+- [法巴中国策略：佛州G20前瞻，关注联合宣言与釜山休战续期](entries/bnp-china-strategy-florida-busan-truce-20261209.md)（原文 2026-12-09；Refinitiv docID 126030497）。
+- [美银中国观察：11月CPI同比0.6%、PPI同比5.3%，内需仍弱](entries/bofa-china-watch-nov-cpi-ppi-20261209.md)（原文 2026-12-09；Refinitiv docID 126031721）。
+- [美银中国观察：11月出口同比增30.2%，集成电路和自动数据处理设备领跑](entries/bofa-china-watch-nov-trade-tech-20261208.md)（原文 2026-12-08；Refinitiv docID 126014213）。
+- [美银中国观察：消费税五类试点征收后移，地方分成未落地](entries/bofa-china-watch-consumption-tax-20261214.md)（原文 2026-12-14；Refinitiv docID 126125303）。
+- [摩根士丹利A股情绪跟踪：MSASI回落至13%，缩量制约短期反弹](entries/ms-china-equity-ashare-sentiment-20261210.md)（原文 2026-12-10；Refinitiv docID 126060936）。
+- [杰富瑞与CSIS电话会邀请：中美及全球产业政策支出竞争](entries/jefferies-csis-industrial-policy-invite-20261210.md)（原文 2026-12-10；Refinitiv docID 126060457）。
+- 共归档 7 份 PDF 并新增 7 个 Analysis 条目；其中杰富瑞原件为电话会邀请，非会后纪要。
+
+## 2026-12-20 P3 中国宏观、股市策略及金属研报（本地归档）
+- [美银中国股市周报：政策鲜有意外，南向流入放缓，防御消费领涨](entries/bofa-china-equity-weekly-policy-flows-20261214.md)（原文 2026-12-14；Refinitiv docID 126098847）。
+- [美银全球金属周报：中国钢需靠机械托底，铜铝更依赖电网投资](entries/bofa-global-metals-china-demand-20261214.md)（原文 2026-12-14；Refinitiv docID 126129692）。
+- [汇丰中国通胀：11月CPI降至0.6%，PPI降至5.3%，再通胀仍由成本驱动](entries/hsbc-china-inflation-nov-20261209.md)（原文 2026-12-09；Refinitiv docID 126028678）。
+- [汇丰中国贸易：11月出口增速回落至30.2%，进口小幅加快至41.8%](entries/hsbc-china-trade-nov-20261208.md)（原文 2026-12-08；Refinitiv docID 126009896）。
+- [摩根大通中港晨报：科达利首次覆盖低配，11月消费与地产偏弱](entries/jpm-chinahk-first-to-market-20261216.md)（原文 2026-12-16；Refinitiv docID 126151186）。
+- 共归档 5 份 PDF 并新增 5 个 Analysis 条目；封面与下载文件名日期不同时，以封面为准。仅本地更新。
+
+## 2026-12-20 台积电研报及台湾晨报（本地归档）
+- [瑞银台积电十一月营收快评：同比增63.5%，第四季进度符合模型](entries/tsmc-ubs-november-sales-20261210.md)（封面 2026-12-10；Refinitiv docID 126051880；原件 `res/台积电/2026-12-10-2330.TW-UBS Equities-UBS Fast Take Taiwan Semiconductor Manufacturing _Nov sale...-126051880.pdf`）。
+- [美银台积电亚利桑那Fab 5：已动工，量产节点和时间未定](entries/tsmc-bofa-arizona-fab5-groundbreaking-20261207.md)（封面 2026-12-07；Refinitiv docID 125987748；原件 `res/台积电/2026-12-06-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. Arizona Fab 5 ground...-125987748.pdf`）。
+- [美银台积电美国前段扩产：得州申请披露226亿美元备选方案](entries/tsmc-bofa-texas-front-end-capacity-20261126.md)（封面 2026-11-26；Refinitiv docID 125807386；原件 `res/台积电/2026-11-26-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. US front-end capacit...-125807386.pdf`）。
+- [摩根大通台湾晨报：台积电BIS限制的营收敞口不等于盈利下修](entries/tsmc-jpm-taiwan-ftm-bis-exposure-20261130.md)（封面 2026-11-30；Refinitiv docID 125853547；原件 `res/市场策略/2026-11-29-JPMorgan-J.P. Morgan Taiwan FTM 30 Nov 26 Greater China Data Watch; T...-125853547.pdf`）。
+- 新增 4 份原始 PDF 及 4 篇 Analysis；摩根大通原件为跨行业晨报，不是台积电专题全文。仅本地更新。
+
 - 2026-12-20：归档海尔智家官方中文财报 12 份（2023–2025 年报、2024–2026 一季报/半年报/三季报），并建立 12 条 Reference，逐份校验 PDF SHA-256。
 
 - 2026-12-20：归档宁德时代官方中文财报 12 份（2023–2025 年报、2024–2026 一季报/半年报/三季报），并建立 12 条 Reference，逐份校验 PDF SHA-256。

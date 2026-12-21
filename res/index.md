@@ -178,7 +178,10 @@
 - [2026-11-10-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. Capital budget towar...-125524785.pdf](台积电/2026-11-10-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. Capital budget towar...-125524785.pdf)
 - [2026-11-10-2330.TW-UBS Equities-UBS Fast Take Taiwan Semiconductor Manufacturing _Oct sale...-125509237.pdf](台积电/2026-11-10-2330.TW-UBS Equities-UBS Fast Take Taiwan Semiconductor Manufacturing _Oct sale...-125509237.pdf)
 - [2026-11-18-2330.TW-Morgan Stanley-TSMC Asia Pacific Summit 2026 Feedback-125667223.pdf](台积电/2026-11-18-2330.TW-Morgan Stanley-TSMC Asia Pacific Summit 2026 Feedback-125667223.pdf)
+- [2026-11-26-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. US front-end capacit...-125807386.pdf](台积电/2026-11-26-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. US front-end capacit...-125807386.pdf)
 - [2026-12-01-2330.TW-UBS Equities-First Read Taiwan Semiconductor Manufacturing _Takeaways fr...-125871007.pdf](台积电/2026-12-01-2330.TW-UBS Equities-First Read Taiwan Semiconductor Manufacturing _Takeaways fr...-125871007.pdf)
+- [2026-12-06-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. Arizona Fab 5 ground...-125987748.pdf](台积电/2026-12-06-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. Arizona Fab 5 ground...-125987748.pdf)
+- [2026-12-10-2330.TW-UBS Equities-UBS Fast Take Taiwan Semiconductor Manufacturing _Nov sale...-126051880.pdf](台积电/2026-12-10-2330.TW-UBS Equities-UBS Fast Take Taiwan Semiconductor Manufacturing _Nov sale...-126051880.pdf)
 - [TSMC-2023-Annual-Report-EN.pdf](台积电/TSMC-2023-Annual-Report-EN.pdf)
 - [TSMC-2024-Annual-Report-EN.pdf](台积电/TSMC-2024-Annual-Report-EN.pdf)
 - [TSMC-2024-Audited-Consolidated-Financial-Statements-EN.pdf](台积电/TSMC-2024-Audited-Consolidated-Financial-Statements-EN.pdf)
@@ -198,6 +201,20 @@
 
 ## 基本半导体
 - [2026062900050_c.pdf](基本半导体/2026062900050_c.pdf)
+
+## 宁德时代
+- [2024-03-16-300750-宁德时代2023年年度报告.pdf](宁德时代/2024-03-16-300750-宁德时代2023年年度报告.pdf)
+- [2024-04-16-300750-宁德时代2024年第一季度报告.pdf](宁德时代/2024-04-16-300750-宁德时代2024年第一季度报告.pdf)
+- [2024-07-27-300750-宁德时代2024年半年度报告.pdf](宁德时代/2024-07-27-300750-宁德时代2024年半年度报告.pdf)
+- [2024-10-19-300750-宁德时代2024年第三季度报告.pdf](宁德时代/2024-10-19-300750-宁德时代2024年第三季度报告.pdf)
+- [2025-03-15-300750-宁德时代2024年年度报告.pdf](宁德时代/2025-03-15-300750-宁德时代2024年年度报告.pdf)
+- [2025-04-15-300750-宁德时代2025年第一季度报告.pdf](宁德时代/2025-04-15-300750-宁德时代2025年第一季度报告.pdf)
+- [2025-07-31-300750-宁德时代2025年半年度报告.pdf](宁德时代/2025-07-31-300750-宁德时代2025年半年度报告.pdf)
+- [2025-10-21-300750-宁德时代2025年第三季度报告.pdf](宁德时代/2025-10-21-300750-宁德时代2025年第三季度报告.pdf)
+- [2026-03-10-300750-宁德时代2025年年度报告.pdf](宁德时代/2026-03-10-300750-宁德时代2025年年度报告.pdf)
+- [2026-04-16-300750-宁德时代2026年第一季度报告.pdf](宁德时代/2026-04-16-300750-宁德时代2026年第一季度报告.pdf)
+- [2026-07-25-300750-宁德时代2026年半年度报告.pdf](宁德时代/2026-07-25-300750-宁德时代2026年半年度报告.pdf)
+- [2026-10-21-300750-宁德时代2026年第三季度报告.pdf](宁德时代/2026-10-21-300750-宁德时代2026年第三季度报告.pdf)
 
 ## 宁波银行
 - [002142-2023-annual-report.pdf](宁波银行/002142-2023-annual-report.pdf)
@@ -240,6 +257,12 @@
 ## 市场策略
 - [2026-10-05-BofA Global Research-China Investment Compass - Quarterly 4Q26 from AI euphoria...-124736041.pdf](市场策略/2026-10-05-BofA Global Research-China Investment Compass - Quarterly 4Q26 from AI euphoria...-124736041.pdf)
 - [2026-10-06-BofA Global Research-Equity Strategy - China In 24 hours China 4Q26 outlook fr...-124756811.pdf](市场策略/2026-10-06-BofA Global Research-Equity Strategy - China In 24 hours China 4Q26 outlook fr...-124756811.pdf)
+- [2026-11-29-JPMorgan-J.P. Morgan Taiwan FTM 30 Nov 26 Greater China Data Watch; T...-125853547.pdf](市场策略/2026-11-29-JPMorgan-J.P. Morgan Taiwan FTM 30 Nov 26 Greater China Data Watch; T...-125853547.pdf)
+- [2026-12-10-JPMorgan-China Equity Strategy CEWC Staying the course, with domesti...-126060269.pdf](市场策略/2026-12-10-JPMorgan-China Equity Strategy CEWC Staying the course, with domesti...-126060269.pdf)
+- [2026-12-10-Morgan Stanley-China Equity Strategy A-Share Sentiment Retreats After a Br...-126060936.pdf](市场策略/2026-12-10-Morgan Stanley-China Equity Strategy A-Share Sentiment Retreats After a Br...-126060936.pdf)
+- [2026-12-11-Morgan Stanley-China Market-Wise Cycle Trough Reinforced by Policy Backsto...-126083109.pdf](市场策略/2026-12-11-Morgan Stanley-China Market-Wise Cycle Trough Reinforced by Policy Backsto...-126083109.pdf)
+- [2026-12-13-BofA Global Research-China An Equity Strategist’s Diary Weekly wrap (7-11 Dec)...-126098847.pdf](市场策略/2026-12-13-BofA Global Research-China An Equity Strategist’s Diary Weekly wrap (7-11 Dec)...-126098847.pdf)
+- [2026-12-15-JPMorgan-J.P. Morgan ChinaHK FTM 16 Dec 26 Kedali - A; China Consume...-126151186.pdf](市场策略/2026-12-15-JPMorgan-J.P. Morgan ChinaHK FTM 16 Dec 26 Kedali - A; China Consume...-126151186.pdf)
 
 ## 希音
 - [2026-08-24-SHEIN-希音国际-港股招股书.pdf](希音/2026-08-24-SHEIN-希音国际-港股招股书.pdf)
@@ -307,6 +330,11 @@
 ## 日月光投控
 - [2026-05-05-5347.TWO-Nomura-Vanguard (5347 TT) (Buy) - Interposer is a better business t...-121841392.pdf](日月光投控/2026-05-05-5347.TWO-Nomura-Vanguard (5347 TT) (Buy) - Interposer is a better business t...-121841392.pdf)
 
+## 智谱
+- [2026-09-20-2513.HK-Morgan Stanley-Z.AI CO., LTD. China BEST Conference 2026 Feedback-124454735.pdf](智谱/2026-09-20-2513.HK-Morgan Stanley-Z.AI CO., LTD. China BEST Conference 2026 Feedback-124454735.pdf)
+- [2026-11-10-2513.HK-Morgan Stanley-Z.AI CO., LTD. Share Buyback Scheme Announced-125520536.pdf](智谱/2026-11-10-2513.HK-Morgan Stanley-Z.AI CO., LTD. Share Buyback Scheme Announced-125520536.pdf)
+- [2026-11-24-2513.HK-Morgan Stanley-Z.AI CO., LTD. GLM-5.4 Released A New Architecture-125751630.pdf](智谱/2026-11-24-2513.HK-Morgan Stanley-Z.AI CO., LTD. GLM-5.4 Released A New Architecture-125751630.pdf)
+
 ## 梅卡曼德机器人
 - [2026-08-梅卡曼德机器人-港股招股书.pdf](梅卡曼德机器人/2026-08-梅卡曼德机器人-港股招股书.pdf)
 
@@ -333,6 +361,20 @@
 - [2026-04-14-9992.HK-Deutsche Bank-Pop Mart Mar-26 Performance Intense Product Launches  Hom...-121378873.pdf](泡泡玛特/2026-04-14-9992.HK-Deutsche Bank-Pop Mart Mar-26 Performance Intense Product Launches  Hom...-121378873.pdf)
 - [2026-04-27-9992.HK-HSBC Global Investme-Pop Mart (9992 HK) Buy Earnings reset ongoing, but limited ...-121647050.pdf](泡泡玛特/2026-04-27-9992.HK-HSBC Global Investme-Pop Mart (9992 HK) Buy Earnings reset ongoing, but limited ...-121647050.pdf)
 - [20260420-国信证券-泡泡玛特-9992.HK-4月将推出小家电，有望持续推动IP势能提升.pdf](泡泡玛特/20260420-国信证券-泡泡玛特-9992.HK-4月将推出小家电，有望持续推动IP势能提升.pdf)
+
+## 海尔智家
+- [2024-03-28-600690-海尔智家2023年年度报告.pdf](海尔智家/2024-03-28-600690-海尔智家2023年年度报告.pdf)
+- [2024-04-30-600690-海尔智家2024年第一季度报告.pdf](海尔智家/2024-04-30-600690-海尔智家2024年第一季度报告.pdf)
+- [2024-08-28-600690-海尔智家2024年半年度报告.pdf](海尔智家/2024-08-28-600690-海尔智家2024年半年度报告.pdf)
+- [2024-10-30-600690-海尔智家2024年第三季度报告.pdf](海尔智家/2024-10-30-600690-海尔智家2024年第三季度报告.pdf)
+- [2025-03-28-600690-海尔智家2024年年度报告.pdf](海尔智家/2025-03-28-600690-海尔智家2024年年度报告.pdf)
+- [2025-04-30-600690-海尔智家2025年第一季度报告.pdf](海尔智家/2025-04-30-600690-海尔智家2025年第一季度报告.pdf)
+- [2025-08-29-600690-海尔智家2025年半年度报告.pdf](海尔智家/2025-08-29-600690-海尔智家2025年半年度报告.pdf)
+- [2025-10-31-600690-海尔智家2025年第三季度报告.pdf](海尔智家/2025-10-31-600690-海尔智家2025年第三季度报告.pdf)
+- [2026-03-27-600690-海尔智家2025年年度报告.pdf](海尔智家/2026-03-27-600690-海尔智家2025年年度报告.pdf)
+- [2026-04-28-600690-海尔智家2026年第一季度报告.pdf](海尔智家/2026-04-28-600690-海尔智家2026年第一季度报告.pdf)
+- [2026-08-28-600690-海尔智家2026年半年度报告.pdf](海尔智家/2026-08-28-600690-海尔智家2026年半年度报告.pdf)
+- [2026-10-30-600690-海尔智家2026年第三季度报告.pdf](海尔智家/2026-10-30-600690-海尔智家2026年第三季度报告.pdf)
 
 ## 澜起科技
 - [2026-04-28-688008.SS-UBS Equities-First Read Montage Technology - H _GM delivers a strong bea...-121656926.pdf](澜起科技/2026-04-28-688008.SS-UBS Equities-First Read Montage Technology - H _GM delivers a strong bea...-121656926.pdf)
@@ -384,6 +426,19 @@
 - [2026-07-06-BofA Global Research-China Investment Compass - Quarterly 3Q26 navigating a K-s...-122984836.undefined.pdf](策略研究/2026-07-06-BofA Global Research-China Investment Compass - Quarterly 3Q26 navigating a K-s...-122984836.undefined.pdf)
 - [2026-08-29-JPMorgan-China Property  Banks Phasing out the pre-sales system - go...-124092715.pdf](策略研究/2026-08-29-JPMorgan-China Property  Banks Phasing out the pre-sales system - go...-124092715.pdf)
 - [2026-10-02-Morgan Stanley-Asia Compass Where the Cycle Is Shifting-124680689.pdf](策略研究/2026-10-02-Morgan Stanley-Asia Compass Where the Cycle Is Shifting-124680689.pdf)
+- [2026-12-08-BofA Global Research-China Watch Nov Trade Tech remains the main engine of expo...-126014213.pdf](策略研究/2026-12-08-BofA Global Research-China Watch Nov Trade Tech remains the main engine of expo...-126014213.pdf)
+- [2026-12-08-HSBC Global Investme-China trade Export growth slows, import growth edges up-126009896.pdf](策略研究/2026-12-08-HSBC Global Investme-China trade Export growth slows, import growth edges up-126009896.pdf)
+- [2026-12-09-BNP Paribas-CHINA STRATEGY  Xi in Florida Busan trade truce in focus-126030497.pdf](策略研究/2026-12-09-BNP Paribas-CHINA STRATEGY  Xi in Florida Busan trade truce in focus-126030497.pdf)
+- [2026-12-09-BofA Global Research-China Watch Nov CPI and PPI inflation moderated amid easing...-126031721.pdf](策略研究/2026-12-09-BofA Global Research-China Watch Nov CPI and PPI inflation moderated amid easing...-126031721.pdf)
+- [2026-12-09-HSBC Global Investme-China inflation No big surprises-126028678.pdf](策略研究/2026-12-09-HSBC Global Investme-China inflation No big surprises-126028678.pdf)
+- [2026-12-10-BofA Global Research-China Watch (Not so) Grand Trade Agreement Xi and Trump ta...-126060898.pdf](策略研究/2026-12-10-BofA Global Research-China Watch (Not so) Grand Trade Agreement Xi and Trump ta...-126060898.pdf)
+- [2026-12-10-BofA Global Research-China Watch CEWC signals policy easing to continue with mor...-126060881.pdf](策略研究/2026-12-10-BofA Global Research-China Watch CEWC signals policy easing to continue with mor...-126060881.pdf)
+- [2026-12-10-HSBC Global Investme-China CEWC 2026 Turning policy support into domestic demand-126058750.pdf](策略研究/2026-12-10-HSBC Global Investme-China CEWC 2026 Turning policy support into domestic demand-126058750.pdf)
+- [2026-12-10-Jefferies-INVITE China, the U.S. and the Global Industrial Policy Arm...-126060457.pdf](策略研究/2026-12-10-Jefferies-INVITE China, the U.S. and the Global Industrial Policy Arm...-126060457.pdf)
+- [2026-12-11-Deutsche Bank-China Macro AI legislation, critical minerals, and the Busa...-126066367.pdf](策略研究/2026-12-11-Deutsche Bank-China Macro AI legislation, critical minerals, and the Busa...-126066367.pdf)
+- [2026-12-11-Deutsche Bank-China Macro Main Messages from the CEWC-126065802.pdf](策略研究/2026-12-11-Deutsche Bank-China Macro Main Messages from the CEWC-126065802.pdf)
+- [2026-12-14-BofA Global Research-China Watch China consumption tax reform took a baby step t...-126125303.pdf](策略研究/2026-12-14-BofA Global Research-China Watch China consumption tax reform took a baby step t...-126125303.pdf)
+- [2026-12-15-Deutsche Bank-China Macro Domestic headwinds intensify-126136583.pdf](策略研究/2026-12-15-Deutsche Bank-China Macro Domestic headwinds intensify-126136583.pdf)
 - [20260429-华泰证券-资产配置月报：AI链行情进入新阶段.pdf](策略研究/20260429-华泰证券-资产配置月报：AI链行情进入新阶段.pdf)
 
 ## 网易
@@ -575,6 +630,7 @@
 - [2026-09-18-Morgan Stanley-Asia Compass China’s Industrial Reinvention-124437913.pdf](行业研究-工业/2026-09-18-Morgan Stanley-Asia Compass China’s Industrial Reinvention-124437913.pdf)
 - [2026-10-19-BofA Global Research-Greater China Industrials Sep automation industrial activi...-125025405.pdf](行业研究-工业/2026-10-19-BofA Global Research-Greater China Industrials Sep automation industrial activi...-125025405.pdf)
 - [2026-10-19-Morgan Stanley-China Industrials CIIF Trip Takeaways AI Demand Intact-125028327.pdf](行业研究-工业/2026-10-19-Morgan Stanley-China Industrials CIIF Trip Takeaways AI Demand Intact-125028327.pdf)
+- [2026-12-14-BofA Global Research-Global Metals Weekly China’s options to grow metals demand ...-126129692.pdf](行业研究-工业/2026-12-14-BofA Global Research-Global Metals Weekly China’s options to grow metals demand ...-126129692.pdf)
 
 ## 行业研究-工业自动化
 - [2026-06-01-Morgan Stanley-人形机器人 人形机器人前沿：人形机器人即将登陆彭博终端-122326109.undefined.pdf](行业研究-工业自动化/2026-06-01-Morgan Stanley-人形机器人 人形机器人前沿：人形机器人即将登陆彭博终端-122326109.undefined.pdf)
@@ -689,6 +745,8 @@
 - [2026-11-23-BofA Global Research-Banks - China (HA) 2027 Year Ahead How safe is the ‘safe ...-125747971.pdf](行业研究-银行/2026-11-23-BofA Global Research-Banks - China (HA) 2027 Year Ahead How safe is the ‘safe ...-125747971.pdf)
 - [2026-12-01-BAC.N-Deutsche Bank-Bank Cheat Sheets A Look at 4Q26 Trends Two Months In; What...-125882635.pdf](行业研究-银行/2026-12-01-BAC.N-Deutsche Bank-Bank Cheat Sheets A Look at 4Q26 Trends Two Months In; What...-125882635.pdf)
 - [2026-12-04-601288.SS-Deutsche Bank-China Banks China Banks 2027 Outlook Defensive appeal endu...-125931849.pdf](行业研究-银行/2026-12-04-601288.SS-Deutsche Bank-China Banks China Banks 2027 Outlook Defensive appeal endu...-125931849.pdf)
+- [2026-12-11-UBS Equities-Greater China Banks Daily _China sets 2027 fiscal and moneta...-126061705.pdf](行业研究-银行/2026-12-11-UBS Equities-Greater China Banks Daily _China sets 2027 fiscal and moneta...-126061705.pdf)
+- [2026-12-14-UBS Equities-Greater China Banks Daily _PBOC pledges monetary easing and ...-126099048.pdf](行业研究-银行/2026-12-14-UBS Equities-Greater China Banks Daily _PBOC pledges monetary easing and ...-126099048.pdf)
 
 ## 谷歌
 - [2026-04-30-GOOGL.OQ-BofA Global Research-Alphabet AI driving strong growth and margins, and big back...-121718678.undefined.pdf](谷歌/2026-04-30-GOOGL.OQ-BofA Global Research-Alphabet AI driving strong growth and margins, and big back...-121718678.undefined.pdf)
@@ -765,31 +823,3 @@
 - [2026-10-23-002223.SZ-UBS Equities-UBS Fast Take Yuyue Medical _Q326 salesNP beat VA consens...-125126608.pdf](鱼跃医疗/2026-10-23-002223.SZ-UBS Equities-UBS Fast Take Yuyue Medical _Q326 salesNP beat VA consens...-125126608.pdf)
 - [2026-10-24-鱼跃医疗-2026Q3-完整报告.pdf](鱼跃医疗/2026-10-24-鱼跃医疗-2026Q3-完整报告.pdf)
 - [2026-10-26-002223.SZ-UBS Equities-First Read Yuyue Medical _Q326 beat with China recoveryove...-125148026.pdf](鱼跃医疗/2026-10-26-002223.SZ-UBS Equities-First Read Yuyue Medical _Q326 beat with China recoveryove...-125148026.pdf)
-
-## 海尔智家
-- [2024-03-28-600690-海尔智家2023年年度报告.pdf](海尔智家/2024-03-28-600690-海尔智家2023年年度报告.pdf)
-- [2024-04-30-600690-海尔智家2024年第一季度报告.pdf](海尔智家/2024-04-30-600690-海尔智家2024年第一季度报告.pdf)
-- [2024-08-28-600690-海尔智家2024年半年度报告.pdf](海尔智家/2024-08-28-600690-海尔智家2024年半年度报告.pdf)
-- [2024-10-30-600690-海尔智家2024年第三季度报告.pdf](海尔智家/2024-10-30-600690-海尔智家2024年第三季度报告.pdf)
-- [2025-03-28-600690-海尔智家2024年年度报告.pdf](海尔智家/2025-03-28-600690-海尔智家2024年年度报告.pdf)
-- [2025-04-30-600690-海尔智家2025年第一季度报告.pdf](海尔智家/2025-04-30-600690-海尔智家2025年第一季度报告.pdf)
-- [2025-08-29-600690-海尔智家2025年半年度报告.pdf](海尔智家/2025-08-29-600690-海尔智家2025年半年度报告.pdf)
-- [2025-10-31-600690-海尔智家2025年第三季度报告.pdf](海尔智家/2025-10-31-600690-海尔智家2025年第三季度报告.pdf)
-- [2026-03-27-600690-海尔智家2025年年度报告.pdf](海尔智家/2026-03-27-600690-海尔智家2025年年度报告.pdf)
-- [2026-04-28-600690-海尔智家2026年第一季度报告.pdf](海尔智家/2026-04-28-600690-海尔智家2026年第一季度报告.pdf)
-- [2026-08-28-600690-海尔智家2026年半年度报告.pdf](海尔智家/2026-08-28-600690-海尔智家2026年半年度报告.pdf)
-- [2026-10-30-600690-海尔智家2026年第三季度报告.pdf](海尔智家/2026-10-30-600690-海尔智家2026年第三季度报告.pdf)
-
-## 宁德时代
-- [2024-03-16-300750-宁德时代2023年年度报告.pdf](宁德时代/2024-03-16-300750-宁德时代2023年年度报告.pdf)
-- [2024-04-16-300750-宁德时代2024年第一季度报告.pdf](宁德时代/2024-04-16-300750-宁德时代2024年第一季度报告.pdf)
-- [2024-07-27-300750-宁德时代2024年半年度报告.pdf](宁德时代/2024-07-27-300750-宁德时代2024年半年度报告.pdf)
-- [2024-10-19-300750-宁德时代2024年第三季度报告.pdf](宁德时代/2024-10-19-300750-宁德时代2024年第三季度报告.pdf)
-- [2025-03-15-300750-宁德时代2024年年度报告.pdf](宁德时代/2025-03-15-300750-宁德时代2024年年度报告.pdf)
-- [2025-04-15-300750-宁德时代2025年第一季度报告.pdf](宁德时代/2025-04-15-300750-宁德时代2025年第一季度报告.pdf)
-- [2025-07-31-300750-宁德时代2025年半年度报告.pdf](宁德时代/2025-07-31-300750-宁德时代2025年半年度报告.pdf)
-- [2025-10-21-300750-宁德时代2025年第三季度报告.pdf](宁德时代/2025-10-21-300750-宁德时代2025年第三季度报告.pdf)
-- [2026-03-10-300750-宁德时代2025年年度报告.pdf](宁德时代/2026-03-10-300750-宁德时代2025年年度报告.pdf)
-- [2026-04-16-300750-宁德时代2026年第一季度报告.pdf](宁德时代/2026-04-16-300750-宁德时代2026年第一季度报告.pdf)
-- [2026-07-25-300750-宁德时代2026年半年度报告.pdf](宁德时代/2026-07-25-300750-宁德时代2026年半年度报告.pdf)
-- [2026-10-21-300750-宁德时代2026年第三季度报告.pdf](宁德时代/2026-10-21-300750-宁德时代2026年第三季度报告.pdf)

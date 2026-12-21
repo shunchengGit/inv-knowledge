@@ -1,3 +1,5 @@
 # consumption-tax
 
+- [摩根大通中港晨报：科达利首次覆盖低配，11月消费与地产偏弱](entries/jpm-chinahk-first-to-market-20261216.md) — Analysis
 - [美银中国税收观察第4期电话会邀请：出口增值税退税与消费税议题预告](entries/bofa-china-tax-watch-teach-in-20261124.md) — Article
+- [美银中国观察：消费税五类试点征收后移，地方分成未落地](entries/bofa-china-watch-consumption-tax-20261214.md) — Analysis

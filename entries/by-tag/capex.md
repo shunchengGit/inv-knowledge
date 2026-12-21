@@ -29,6 +29,7 @@
 - [美国银行台积电三季度前瞻与盈利现金流模型核对](entries/tsmc-bofa-q326-preview-20261012.md) — Analysis
 - [美国银行台积电资本拨款加速与美国厂盈利改善](entries/美国银行台积电资本拨款加速与美国厂盈利改善.md) — Analysis
 - [美银台积电三季度快评：毛利率66.4%，扩产支持人工智能需求但指引低于原模型](entries/tsmc-bofa-q326-earnings-take-20261015.md) — Analysis
+- [美银台积电美国前段扩产：得州申请披露226亿美元备选方案](entries/tsmc-bofa-texas-front-end-capacity-20261126.md) — Analysis
 - [美银台积电需求与产能长篇：资本开支830亿及900亿美元，盈利下修而先进制程扩张](entries/tsmc-bofa-ai-capacity-outlook-20261015.md) — Analysis
 - [美银谷歌三季报前瞻：云增速预期高于共识，搜索与算力成本仍待验证](entries/googl-bofa-q326-preview-20261019.md) — Analysis
 - [腾讯控股2Q26 NDR call关键要点：AI战略、资本开支与变现路径](entries/tencent-hsbc-2q26-ndr-call-key-takeaways.md) — Analysis

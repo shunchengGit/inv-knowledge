@@ -6,3 +6,4 @@
 - [摩根士丹利Asia Compass：中国工业再造——从"世界工厂"到"工业操作系统"](entries/ms-asia-compass-china-industrial-reinvention-20260918.md) — Analysis
 - [摩根士丹利中国工业中报展望：资本支出强劲与机器人商业化起航](entries/ms-china-industrials-mid-year-outlook-2026-07.md) — Reference
 - [美银九月自动化跟踪：工业活动分化，机器人产量增速放缓](entries/bofa-september-automation-divergence-20261019.md) — Article
+- [美银全球金属周报：中国钢需靠机械托底，铜铝更依赖电网投资](entries/bofa-global-metals-china-demand-20261214.md) — Analysis
