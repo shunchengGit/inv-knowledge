@@ -165,4 +165,5 @@
 - [课程笔记06：价差、利差和汇差——入门的套利思维](entries/课程笔记06-价差-利差和汇差-入门的套利思维.md) — Note (pdf)
 - [金山办公2025年年度报告](entries/金山办公2025年年度报告.md) — Reference (pdf)
 - [金山办公2024年年度报告](entries/金山办公2024年年度报告.md) — Reference (pdf)
+- [金山办公2023年年度报告](entries/金山办公2023年年度报告.md) — Reference (pdf)
 
