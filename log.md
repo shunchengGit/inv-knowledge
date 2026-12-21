@@ -160,4 +160,5 @@
 - [摩根士丹利智谱China BEST会议反馈：RSI是扩展前沿，算力租金年内约涨3倍](entries/摩根士丹利智谱China-BEST会议反馈-RSI是扩展前沿-算力租金年内约涨3倍.md) — Analysis (pdf)
 - [摩根士丹利智谱回购点评：最多HK$40亿H股回购，1月解禁仍是压制](entries/摩根士丹利智谱回购点评-最多HK-40亿H股回购-1月解禁仍是压制.md) — Analysis (pdf)
 - [摩根士丹利智谱GLM-5.4点评：首个Loop Transformer旗舰，以循环层数换智能](entries/摩根士丹利智谱GLM-5-4点评-首个Loop-Transformer旗舰-以循环层数换智能.md) — Analysis (pdf)
+- [德银中国AI模型专家电话会邀请：头部模型公司资深算法专家（12月11日）](entries/德银中国AI模型专家电话会邀请-头部模型公司资深算法专家-12月11日.md) — Reference (pdf)
 
