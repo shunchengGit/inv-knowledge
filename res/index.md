@@ -807,6 +807,12 @@
 - [2026-10-30-300760.SZ-UBS Equities-First Read Mindray Bio-Med _Lift PT on upward revision to I...-125284947.pdf](迈瑞医疗/2026-10-30-300760.SZ-UBS Equities-First Read Mindray Bio-Med _Lift PT on upward revision to I...-125284947.pdf)
 - [2026-11-01-300760.SZ-Jefferies-3Q26 Back to Share Gains; Overseas Growth Remains Intact-125319756.pdf](迈瑞医疗/2026-11-01-300760.SZ-Jefferies-3Q26 Back to Share Gains; Overseas Growth Remains Intact-125319756.pdf)
 
+## 金山办公
+- [2024-03-21-688111-金山办公2023年年度报告.pdf](金山办公/2024-03-21-688111-金山办公2023年年度报告.pdf)
+- [2025-03-20-688111-金山办公2024年年度报告.pdf](金山办公/2025-03-20-688111-金山办公2024年年度报告.pdf)
+- [2026-03-26-688111-金山办公2025年年度报告.pdf](金山办公/2026-03-26-688111-金山办公2025年年度报告.pdf)
+- [2026-10-28-688111-金山办公2026年第三季度报告.pdf](金山办公/2026-10-28-688111-金山办公2026年第三季度报告.pdf)
+
 ## 阿里巴巴
 - [2026-04-08-9988.HK-JPMorgan-Alibaba Group (BABA US  9988 HK) CY1Q26 Preview Change the...-121227574.pdf](阿里巴巴/2026-04-08-9988.HK-JPMorgan-Alibaba Group (BABA US  9988 HK) CY1Q26 Preview Change the...-121227574.pdf)
 - [2026-04-08-9988.HK-UBS Equities-First Read Alibaba Group _4QFY26 preview; higher AI investm...-121225497.pdf](阿里巴巴/2026-04-08-9988.HK-UBS Equities-First Read Alibaba Group _4QFY26 preview; higher AI investm...-121225497.pdf)
