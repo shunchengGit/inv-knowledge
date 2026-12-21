@@ -10,6 +10,10 @@
 ## Adobe
 - [2026-06-12-UBS-Adobe-AI-Hits-Pricing-Power.pdf](Adobe/2026-06-12-UBS-Adobe-AI-Hits-Pricing-Power.pdf)
 - [2026-07-02-HSBC-Adobe-Irrational-Despondence.pdf](Adobe/2026-07-02-HSBC-Adobe-Irrational-Despondence.pdf)
+- [2026-10-13-ADBE.OQ-HSBC Global Investme-Adobe Inc (ADBE US) Downgrade to Hold Free knockoff creates...-124901433.pdf](Adobe/2026-10-13-ADBE.OQ-HSBC Global Investme-Adobe Inc (ADBE US) Downgrade to Hold Free knockoff creates...-124901433.pdf)
+- [2026-11-11-ADBE.OQ-BofA Global Research-Adobe Adobe MAX 2026 Try before you buy strategy implies g...-125545680.pdf](Adobe/2026-11-11-ADBE.OQ-BofA Global Research-Adobe Adobe MAX 2026 Try before you buy strategy implies g...-125545680.pdf)
+- [2026-12-07-ADBE.OQ-JPMorgan-Adobe Inc F4Q Preview New CEO Comments and Freemium Monetiz...-125998716.pdf](Adobe/2026-12-07-ADBE.OQ-JPMorgan-Adobe Inc F4Q Preview New CEO Comments and Freemium Monetiz...-125998716.pdf)
+- [2026-12-10-ADBE.OQ-UBS Equities-Adobe Systems Inc _Here We Go…the AI Impact Tips_ (Neutral) ...-126049048.pdf](Adobe/2026-12-10-ADBE.OQ-UBS Equities-Adobe Systems Inc _Here We Go…the AI Impact Tips_ (Neutral) ...-126049048.pdf)
 
 ## DKE控股
 - [2026062900102_c.pdf](DKE控股/2026062900102_c.pdf)

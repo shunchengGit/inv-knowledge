@@ -54,3 +54,6 @@
 - [野村AI办公智能体专家访谈：企业上下文与协同平台成为竞争焦点](entries/nomura-ai-office-agent-enterprise-context-20261001.md) — Analysis
 - [野村中国互联网：WorkBuddy连接企业应用，字节与阿里分别领先整体及大模型服务市场](entries/nomura-workbuddy-cross-product-maas-20261102.md) — Article
 - [野村中国互联网：远程算力限制冲击云供给，国产芯片与大型平台或相对受益](entries/nomura-china-internet-ai-chip-curbs-20261117.md) — Article
+- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — Analysis
+- [Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变](entries/adobe-bofa-max-try-before-buy-20261111.md) — Analysis
+- [Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元](entries/adobe-hsbc-downgrade-free-clone-20261013.md) — Analysis

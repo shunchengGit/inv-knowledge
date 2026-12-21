@@ -1,4 +1,8 @@
 ## Analysis
+- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — UBS在Adobe FY26财报后维持Neutral并将目标价由255降至220美元，公司预计FY27调整后收入和ARR增速均由10%降至3%，核心Creative订阅预计零增长。
+- [Adobe摩根大通FY26Q4前瞻：FY27收入预估下调至286.1亿美元，目标价270美元](entries/adobe-jpmorgan-f4q-preview-20261207.md) — JPMorgan重申Overweight但将Adobe目标价由315降至270美元，FY27收入预估由289.7下调至286.1亿美元、增速由8.9%降至7.5%，关注1亿freemium MAU能否转化为付费ARR。
+- [Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变](entries/adobe-bofa-max-try-before-buy-20261111.md) — BofA在Adobe MAX 2026后维持Underperform和220美元目标价，依据8倍CY27E FCF；FY27收入预估289.58亿美元、增速8.9%，认为先试后买缺少明确转化时间表。
+- [Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元](entries/adobe-hsbc-downgrade-free-clone-20261013.md) — HSBC将Adobe由Buy下调至Hold、目标价由310降至267美元，采用10.5倍NTM非GAAP EPS 25.47美元；2027—2030财年收入和非GAAP EPS预测分别下调1.2%和1.6%。
 - [Adobe汇丰升级买入：工作流黏性抵御AI替代，12倍预期EPS支撑308美元目标价](entries/adobe-hsbc-buy-irrational-despondence-20260702.md) — HSBC将Adobe由Hold升至Buy，目标价282升至308美元，采用12倍未来12个月非GAAP EPS 25.68美元；FY26—28 EPS预测上调3.6%—8.3%，认为8.5倍CY26E PE过度反映AI替代风险。
 - [Adobe瑞银研报：AI削弱定价权，有机ARR指引降至8%与225美元目标价](entries/adobe-ubs-ai-pricing-power-20260612.md) — UBS指出Adobe年末有机ARR增速指引由约10%降至8%，将目标价由260降至225美元并维持Neutral；估值采用8倍CY27E FCF，低PE仍需防范免费化侵蚀定价权。
 - [ASML伦敦TMT会议要点](entries/ASML伦敦TMT会议要点.md) — JPMorgan伦敦TMT大会ASML CFO炉边对话：EUV产能2027年≥80台，DRAM未来占比将超50%，High-NA产品数月内面世

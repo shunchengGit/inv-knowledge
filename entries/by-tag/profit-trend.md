@@ -241,3 +241,5 @@
 - [鱼跃医疗三季度国内渠道恢复与海外扩张的瑞银交流后更新](entries/鱼跃医疗-瑞银-20261026-国内恢复与海外扩张.md) — Article
 - [鱼跃医疗三季度收入利润略超一致预期但经营现金流转负](entries/鱼跃医疗-瑞银-20261023-三季报快评.md) — Article
 - [鱼跃医疗二季度收入承压与研发投入上升的瑞银中报解读](entries/鱼跃医疗-瑞银-20260823-中报与研发投入.md) — Article
+- [Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元](entries/adobe-ubs-ai-impact-fy27-outlook-20261210.md) — Analysis
+- [Adobe摩根大通FY26Q4前瞻：FY27收入预估下调至286.1亿美元，目标价270美元](entries/adobe-jpmorgan-f4q-preview-20261207.md) — Analysis
