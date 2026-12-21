@@ -195,6 +195,12 @@
 - [tsmc-2026-q2-presentation.pdf](台积电/tsmc-2026-q2-presentation.pdf)
 - [tsmc-2026-q3-earnings-release.pdf](台积电/tsmc-2026-q3-earnings-release.pdf)
 
+## 同花顺
+- [2024-02-27-300033-同花顺2023年年度报告.pdf](同花顺/2024-02-27-300033-同花顺2023年年度报告.pdf)
+- [2025-02-25-300033-同花顺2024年年度报告.pdf](同花顺/2025-02-25-300033-同花顺2024年年度报告.pdf)
+- [2026-03-10-300033-同花顺2025年年度报告.pdf](同花顺/2026-03-10-300033-同花顺2025年年度报告.pdf)
+- [2026-10-23-300033-同花顺2026年第三季度报告.pdf](同花顺/2026-10-23-300033-同花顺2026年第三季度报告.pdf)
+
 ## 地平线机器人
 - [2026-04-22-9660.HK-Morgan Stanley-Horizon Robotics A Starry Debut - Integrated Smart Cockpit-...-121572319.pdf](地平线机器人/2026-04-22-9660.HK-Morgan Stanley-Horizon Robotics A Starry Debut - Integrated Smart Cockpit-...-121572319.pdf)
 - [2026-04-23-9660.HK-UBS Equities-First Read Horizon Robotics _2026 product launch transitio...-121575696.pdf](地平线机器人/2026-04-23-9660.HK-UBS Equities-First Read Horizon Robotics _2026 product launch transitio...-121575696.pdf)
