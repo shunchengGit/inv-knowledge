@@ -545,6 +545,7 @@
 - [2026-09-17-BofA Global Research-Equity Strategy - China China AI from localization to mone...-124436600.pdf](行业研究-AI/2026-09-17-BofA Global Research-Equity Strategy - China China AI from localization to mone...-124436600.pdf)
 - [2026-12-01-0100.HK-Deutsche Bank-China AI Models November Watch Tighter chip curbs, new mod...-125879717.pdf](行业研究-AI/2026-12-01-0100.HK-Deutsche Bank-China AI Models November Watch Tighter chip curbs, new mod...-125879717.pdf)
 - [2026-12-02-0100.HK-Deutsche Bank-China AI Models DeepSeek Paves the Way for Faster Adoption ...-125886918.pdf](行业研究-AI/2026-12-02-0100.HK-Deutsche Bank-China AI Models DeepSeek Paves the Way for Faster Adoption ...-125886918.pdf)
+- [2026-12-04-0100.HK-Deutsche Bank-China AI Models Call invitation Expert call with a senior ...-125927819.pdf](行业研究-AI/2026-12-04-0100.HK-Deutsche Bank-China AI Models Call invitation Expert call with a senior ...-125927819.pdf)
 - [2026-12-06-0100.HK-Deutsche Bank-China AI Models Taking Turns To Be the Frontier - Our Thoug...-125987042.pdf](行业研究-AI/2026-12-06-0100.HK-Deutsche Bank-China AI Models Taking Turns To Be the Frontier - Our Thoug...-125987042.pdf)
 
 ## 行业研究-AI基础设施
