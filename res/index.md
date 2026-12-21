@@ -334,6 +334,12 @@
 - [microsoft-fy2026-sec-10k.pdf](微软/microsoft-fy2026-sec-10k.pdf)
 
 ## 快手
+- [2024-04-22-01024-快手2023年年度报告.pdf](快手/2024-04-22-01024-快手2023年年度报告.pdf)
+- [2024-08-29-01024-快手2024年中期报告.pdf](快手/2024-08-29-01024-快手2024年中期报告.pdf)
+- [2025-04-25-01024-快手2024年年度报告.pdf](快手/2025-04-25-01024-快手2024年年度报告.pdf)
+- [2025-09-04-01024-快手2025年中期报告.pdf](快手/2025-09-04-01024-快手2025年中期报告.pdf)
+- [2026-04-24-01024-快手2025年年度报告.pdf](快手/2026-04-24-01024-快手2025年年度报告.pdf)
+- [2026-09-03-01024-快手2026年中期报告.pdf](快手/2026-09-03-01024-快手2026年中期报告.pdf)
 - [2026-11-19-1024.HK-BofA Global Research-Kuaishou Headwinds for core business; but value near cash l...-125692717.pdf](快手/2026-11-19-1024.HK-BofA Global Research-Kuaishou Headwinds for core business; but value near cash l...-125692717.pdf)
 - [2026-11-19-1024.HK-HSBC Global Investme-Equity Snap Kuaishou Technology (1024 HK) 3Q26 results miss-125687871.pdf](快手/2026-11-19-1024.HK-HSBC Global Investme-Equity Snap Kuaishou Technology (1024 HK) 3Q26 results miss-125687871.pdf)
 - [2026-11-19-1024.HK-Morgan Stanley-Kuaishou Technology 3Q26 Result Rising Macro and Time-spen...-125691912.pdf](快手/2026-11-19-1024.HK-Morgan Stanley-Kuaishou Technology 3Q26 Result Rising Macro and Time-spen...-125691912.pdf)
