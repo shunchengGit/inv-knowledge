@@ -347,7 +347,10 @@
 - [2026-05-05-5347.TWO-Nomura-Vanguard (5347 TT) (Buy) - Interposer is a better business t...-121841392.pdf](日月光投控/2026-05-05-5347.TWO-Nomura-Vanguard (5347 TT) (Buy) - Interposer is a better business t...-121841392.pdf)
 
 ## 智谱
+- [2025-12-30-02513-智谱全球发售招股书.pdf](智谱/2025-12-30-02513-智谱全球发售招股书.pdf)
+- [2026-04-19-02513-智谱2025年年度报告.pdf](智谱/2026-04-19-02513-智谱2025年年度报告.pdf)
 - [2026-09-20-2513.HK-Morgan Stanley-Z.AI CO., LTD. China BEST Conference 2026 Feedback-124454735.pdf](智谱/2026-09-20-2513.HK-Morgan Stanley-Z.AI CO., LTD. China BEST Conference 2026 Feedback-124454735.pdf)
+- [2026-09-24-02513-智谱2026年中期报告.pdf](智谱/2026-09-24-02513-智谱2026年中期报告.pdf)
 - [2026-11-10-2513.HK-Morgan Stanley-Z.AI CO., LTD. Share Buyback Scheme Announced-125520536.pdf](智谱/2026-11-10-2513.HK-Morgan Stanley-Z.AI CO., LTD. Share Buyback Scheme Announced-125520536.pdf)
 - [2026-11-24-2513.HK-Morgan Stanley-Z.AI CO., LTD. GLM-5.4 Released A New Architecture-125751630.pdf](智谱/2026-11-24-2513.HK-Morgan Stanley-Z.AI CO., LTD. GLM-5.4 Released A New Architecture-125751630.pdf)
 
