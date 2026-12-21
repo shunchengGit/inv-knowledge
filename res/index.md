@@ -102,6 +102,12 @@
 - [2026-10-29-NOW.N-Macquarie Research-Deceleration becomes more apparent-125264728.pdf](ServiceNow/2026-10-29-NOW.N-Macquarie Research-Deceleration becomes more apparent-125264728.pdf)
 - [2026-10-29-NOW.N-Morgan Stanley-ServiceNow Inc 3Q26 Results – Improving AI Traction Not Yet...-125244947.pdf](ServiceNow/2026-10-29-NOW.N-Morgan Stanley-ServiceNow Inc 3Q26 Results – Improving AI Traction Not Yet...-125244947.pdf)
 
+## 万兴科技
+- [2024-04-27-300624-万兴科技2023年年度报告.pdf](万兴科技/2024-04-27-300624-万兴科技2023年年度报告.pdf)
+- [2025-04-28-300624-万兴科技2024年年度报告.pdf](万兴科技/2025-04-28-300624-万兴科技2024年年度报告.pdf)
+- [2026-04-28-300624-万兴科技2025年年度报告.pdf](万兴科技/2026-04-28-300624-万兴科技2025年年度报告.pdf)
+- [2026-10-28-300624-万兴科技2026年第三季度报告.pdf](万兴科技/2026-10-28-300624-万兴科技2026年第三季度报告.pdf)
+
 ## 万国数据
 - [2026-05-21-9698.HK-Deutsche Bank-GDS Holdings Ltd Running with the bulls-122151620.pdf](万国数据/2026-05-21-9698.HK-Deutsche Bank-GDS Holdings Ltd Running with the bulls-122151620.pdf)
 - [2026-05-21-9698.HK-JPMorgan-GDS Holdings Strong 3-year bookings target; revenue expected...-122152324.pdf](万国数据/2026-05-21-9698.HK-JPMorgan-GDS Holdings Strong 3-year bookings target; revenue expected...-122152324.pdf)
