@@ -89,6 +89,9 @@
 - [2026-09-10-CRM.N-UBS Equities-Salesforce Inc _Initial Thoughts on the New AI Story_ (Neutr...-124319725.pdf](Salesforce/2026-09-10-CRM.N-UBS Equities-Salesforce Inc _Initial Thoughts on the New AI Story_ (Neutr...-124319725.pdf)
 - [2026-09-17-CRM.N-UBS Equities-Salesforce Inc _Dreamforce, AI and the Growth Potential_ (Ne...-124434981.pdf](Salesforce/2026-09-17-CRM.N-UBS Equities-Salesforce Inc _Dreamforce, AI and the Growth Potential_ (Ne...-124434981.pdf)
 - [2026-10-20-CRM.N-UBS Equities-Salesforce Inc _Initial Take on Braze Acquisition_ (Neutral)...-125057028.pdf](Salesforce/2026-10-20-CRM.N-UBS Equities-Salesforce Inc _Initial Take on Braze Acquisition_ (Neutral)...-125057028.pdf)
+- [2026-12-03-CRM.N-HSBC Global Investme-Equity Snap Salesforce Inc (CRM US) 3QFY27 results ahead of...-125915899.pdf](Salesforce/2026-12-03-CRM.N-HSBC Global Investme-Equity Snap Salesforce Inc (CRM US) 3QFY27 results ahead of...-125915899.pdf)
+- [2026-12-03-CRM.N-UBS Equities-Salesforce Inc _2H Revs Acceleration is Muted_ (Neutral) Kei...-125910625.pdf](Salesforce/2026-12-03-CRM.N-UBS Equities-Salesforce Inc _2H Revs Acceleration is Muted_ (Neutral) Kei...-125910625.pdf)
+- [2026-12-04-CRM.N-HSBC Global Investme-Salesforce Inc (CRM US) Buy Strong 3QFY27 results, disappoi...-125928753.pdf](Salesforce/2026-12-04-CRM.N-HSBC Global Investme-Salesforce Inc (CRM US) Buy Strong 3QFY27 results, disappoi...-125928753.pdf)
 
 ## ServiceNow
 - [2023-04-27-ServiceNow-FY2023-Q1-10-Q-official.pdf](ServiceNow/2023-04-27-ServiceNow-FY2023-Q1-10-Q-official.pdf)
