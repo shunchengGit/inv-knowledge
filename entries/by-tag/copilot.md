@@ -1,5 +1,6 @@
 # copilot
 
+- [Evercore ISI微软点评：M365故障下FY27Q2预测调整](entries/Evercore-ISI微软点评-M365故障下FY27Q2预测调整.md) — Analysis
 - [Jefferies微软调研：E7套餐采用强劲与Azure新增产能回报改善](entries/Jefferies微软调研-E7套餐采用强劲与Azure新增产能回报改善.md) — Analysis
 - [MSFT FQ3'26 财报速览：Azure加速 + Copilot起飞 (BNP Paribas/HSBC/UBS综合)](entries/MSFT-FQ3-26-财报速览-Azure加速-Copilot起飞-BNP-Paribas-HSBC-UBS综合.md) — Synthesis
 - [MSFT NDR前瞻10问：Copilot进展、GPU定价权与AI基础设施融资 (BNP Paribas 6/9)](entries/MSFT-NDR前瞻10问-Copilot进展-GPU定价权与AI基础设施融资-BNP-Paribas-6-9.md) — Analysis

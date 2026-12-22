@@ -32,6 +32,7 @@
 - [Broadcom/JPMorgan：TPU v9 2nm ASIC按计划CY28量产——无延迟，锁定后续4代TPU](entries/AVGO-JPM-TPUv9-2nm-ASIC-CY28.md) — JPMorgan Harlan Sur确认Broadcom TPU v9 2nm ASIC按计划CY28量产（无延迟），Google五年协议锁定v8-v11四代TPU及逐年递增收入，目标价$580
 - [DB半导体季度终端市场监控：数据中心+84%YoY再加速，工业连续8季改善，汽车连续4季回暖](entries/ADI-DB-US-Semi-季度终端市场监控.md) — Deutsche Bank 1Q26美国半导体终端市场监测：数据中心收入$102.5b/+84%YoY连续3季加速，工业+25%YoY连续8季改善，汽车+11%YoY连续4季回暖
 - [EssilorLuxottica 2Q26韧性与AI眼镜增长期权分析](entries/essilorluxottica-jefferies-ai-glasses-q2-2026.md) — EssilorLuxottica 2Q26有机增速8.7%，AI眼镜贡献约3个百分点且销量近翻倍；Jefferies预计2026年售出约1000万副并维持€250目标价，判断短期增速降温不改平台化重估逻辑。
+- [Evercore ISI微软点评：M365故障下FY27Q2预测调整](entries/Evercore-ISI微软点评-M365故障下FY27Q2预测调整.md) — Evercore ISI 下调微软 FY27Q2 M365 商业云增速预测至16.5%，收入减约4.56亿美元、EPS降至4.78美元，维持Azure与长期预测及635美元目标价不变，视故障为单季一次性影响。
 - [Google AI Wars流量跟踪：Gemini与Claude高速增长，Google搜索份额稳定(BofA)](entries/Google-AI-Wars-Traffic-BofA-202605-06.md) — BofA持续跟踪AI产品流量趋势。截至2026年5月，Gemini全球日活达1.1亿(月+10%/+321% y/y)，Claude DAU 1,700万(月+22%/+1,349% y/y)，ChatGPT DAU 4.38亿(月+2%/+68% y/y)，Meta AI DAU 1,000万。Google搜索份额稳定在90%。Gemini和Claude增长最快，但ChatGPT仍占绝对规模优势。
 - [HSBC: SK Hynix — Another surprise in DRAM prices, raise TP to KRW 2.9M](entries/HSBC-SK-Hynix-Another-surprise-in-DRAM-prices-raise-TP.md) — HSBC维持Buy评级，TP从KRW 1,800,000上调至2,900,000。DRAM服务器和移动端价格均超预期，2Q26 OP预测上调14%至KRW 65tn。通用服务器需求爆发（AI:非AI比例从4-8:1趋近1:1），CSP Capex大幅增长。
 - [HSBC人形机器人具身智能：大脑（Brain）是下一个前沿](entries/hsbc-embodied-intelligence-brain-next-frontier-20260911.md) — HSBC 2026-09-11世界机器人大会调研：人形机器人已现初步商业化迹象，但硬件价格战加剧，HSBC对硬件偏好下降；大脑能力突破（数据+世界模型）与Optimus 3商业化是关键催化剂。产业链共识龙头：硬件-宇树，软件-自变量/智元，灵巧手-Sharpa/无界，商业化-宇树/优必选/智元。
@@ -177,6 +178,7 @@
 - [小摩中港地产三问：香港楼价年涨12.5%但内地宽松仅属边际利好](entries/jpm-mainland-hk-property-top-3-questions-2026-08.md) — 香港住宅价格2026年至今上涨12.5%、叡璟首轮获4.6万票及超额认购256倍，但小摩预计下半年楼价横盘，并判断上海最高8万元补贴与公积金扩围均非内地楼市转折政策。
 - [工业富联AI服务器持续驱动增长：MS维持OW，1Q26营收增57%](entries/工业富联AI服务器分析.md) — 工业富联1Q26营收2510亿元(+57% YoY)，AI GPU机架出货+3.8x，AI ASIC服务器+3.2x，毛利率提升至7.9%，营业利润率6.2%超预期
 - [巴克莱微软点评：Copilot付费席位增长符合季节性预期](entries/巴克莱微软点评-Copilot付费席位增长符合季节性预期.md) — 巴克莱微软点评：Copilot付费席位增长符合季节性预期。巴克莱于2026年12月17日发布点评，维持微软增持评级及610美元目标价，相对于当时439.20美元股价有38.9%上行空间。针对The Information报道9月底Microsoft 365 Copilot付费席位约3800万、环比增速放缓，巴克莱认为单季新增最多约800万席位高于FY2026Q3约500万的净增，且财年Q1通常受企业预算节奏影响而低于Q4，需求并未明显减速。另据Bloomberg转述，Copilot商业版周活跃用户超过8000万、同比增长一倍以上，但该口径同时包含付费与免费用户。巴克莱认为管理层关于用户留存与回答质量改善的表态支持长期商业化逻辑。
+- [巴克莱微软点评：量子安全PQC转型提前至2027年底](entries/巴克莱微软点评-量子安全PQC转型提前至2027年底.md) — 巴克莱维持微软 Overweight 与610美元目标价，认为PQC量子安全时间表提前两年至2027年底或前置研发支出、短中期压利润率，但强化长期安全战略。
 - [建银国际燃气轮机行业深度与东方电气、应流股份覆盖（2026年6月）](entries/ccbi-advanced-manufacturing-gas-turbines-upcycle-202606.md) — 建银国际发布77页高端制造燃气轮机行业报告，指出AI用电、能源转型及供应短缺驱动十年燃机上行周期，DC用电量2025-2030F以14-20% CAGR增长，新增设备TAM达920-1140亿美元。
 - [微软4Q/FY26财报前瞻：Azure增长强劲，Capex预期上修，M365商业云加速（UBS 7/26）](entries/msft-4qfy26-azure-capex-m365-ubs-update.md) — UBS将微软FY27 Capex预测由$234b上调至$261b以反映内存涨价及中短期AI算力需求，上修FY27 M365商业云增速70bps至16.2%；估值具备吸引力（CY27E Non-GAAP PE 17x），目标价由$510微调至$480，维持买入评级。
 - [微软FQ4 2026全栈AI变现提速与资本纪律重建](entries/MSFT-FQ4-26-BNP-全栈AI变现与资本纪律.md) — 微软FQ4 2026营收900.07亿美元，Azure按固定汇率增长43%，付费Copilot席位突破3000万；BNP预计FY27 Azure增长约44%，并将FY27资本开支预测降至约2200亿美元，结论是软件与基础设施双线变现已足以支撑AI投资回报改善。
@@ -612,5 +614,3 @@
 - [腾讯控股2Q26业绩前瞻与微信AI Agent商业化进程](entries/tencent-2q26-preview-and-weixin-ai-agent-milestones.md) — 腾讯2Q26预期营收增速+9%，Non-IFRS净利润+4%至660亿元。核心看点为Weixin AI Agent在6月开启Beta测试，有望开辟微信端领跑、半商城以及顶层流量分发的三层AI电商变现空间（2030年增量收入空间达690亿至4260亿元）。因AI资本支出大幅提升（预测2026年Capex升至1700亿元），多投行下调盈利预测，HSBC将目标价从720港元降至655港元。
 - [谷歌2Q26五大投行综合研报分析：云积压订单5140亿与资本开支2000亿大论战](entries/google-2q26-5-bank-synthesis-cloud-capex-debate.md) — 谷歌2Q26营收1200亿美元，Google Cloud暴增82%至248亿且OPM达35.6%，Backlog飙升至5140亿美元；德银、美银、大摩、汇丰力挺多引擎变现与高ROIC并予买入评级（目标价$400-$430），瑞银因Capex指引上调至2050亿与FCF承压维持中性（目标价$379）。
 - [阿里巴巴CY1Q26(4QFY26)预览：AI投资加大，电商CMR增长承压(JPMorgan/UBS)](entries/Alibaba-CY1Q26-Preview-AI-Investment-20260408.md) — 2026年4月8日前瞻：JPM与UBS均预计CMR约增1%、All Others亏损约200亿元；UBS即时零售亏损预计150亿元，非快消品，ADS目标降至170美元，JPM降至200美元。
-- [Evercore ISI微软点评：M365故障下FY27Q2预测调整](entries/Evercore-ISI微软点评-M365故障下FY27Q2预测调整.md) — Evercore ISI 下调微软 FY27Q2 M365 商业云增速预测至16.5%，收入减约4.56亿美元、EPS降至4.78美元，维持Azure与长期预测及635美元目标价不变，视故障为单季一次性影响。
-- [巴克莱微软点评：量子安全PQC转型提前至2027年底](entries/巴克莱微软点评-量子安全PQC转型提前至2027年底.md) — 巴克莱维持微软 Overweight 与610美元目标价，认为PQC量子安全时间表提前两年至2027年底或前置研发支出、短中期压利润率，但强化长期安全战略。

@@ -1,5 +1,6 @@
 # microsoft
 
+- [Evercore ISI微软点评：M365故障下FY27Q2预测调整](entries/Evercore-ISI微软点评-M365故障下FY27Q2预测调整.md) — Analysis
 - [Jefferies微软调研：E7套餐采用强劲与Azure新增产能回报改善](entries/Jefferies微软调研-E7套餐采用强劲与Azure新增产能回报改善.md) — Analysis
 - [MSFT AI基础设施深度系列：OpenAI与Anthropic效应——Token优化周期来临 (BNP Paribas 6/2)](entries/MSFT-AI基础设施深度系列-OpenAI与Anthropic效应-Token优化周期来临-BNP-Paribas-6-2.md) — Analysis
 - [MSFT AI基础设施货币化：仍处AI周期早期阶段 (Morgan Stanley 5/27)](entries/MSFT-AI基础设施货币化-仍处AI周期早期阶段-Morgan-Stanley-5-27.md) — Analysis
@@ -16,6 +17,7 @@
 - [太空探索技术公司扩产揭示二〇二七年图形处理器短缺与新云机会](entries/太空探索技术公司扩产揭示二〇二七年图形处理器短缺与新云机会.md) — Analysis
 - [富国银行2026 TMT峰会微软交流纪要：AI安全与厂商整合机会](entries/富国银行2026-TMT峰会微软交流纪要-AI安全与厂商整合机会.md) — Analysis
 - [巴克莱微软点评：Copilot付费席位增长符合季节性预期](entries/巴克莱微软点评-Copilot付费席位增长符合季节性预期.md) — Analysis
+- [巴克莱微软点评：量子安全PQC转型提前至2027年底](entries/巴克莱微软点评-量子安全PQC转型提前至2027年底.md) — Analysis
 - [微软4Q/FY26财报前瞻：Azure增长强劲，Capex预期上修，M365商业云加速（UBS 7/26）](entries/msft-4qfy26-azure-capex-m365-ubs-update.md) — Analysis
 - [微软4QFY26业绩前瞻与Copilot商业化NYC NDR反馈](entries/microsoft-4qfy26-preview-and-copilot-nyc-ndr-feedback.md) — Synthesis
 - [微软FQ4 2026全栈AI变现提速与资本纪律重建](entries/MSFT-FQ4-26-BNP-全栈AI变现与资本纪律.md) — Analysis
