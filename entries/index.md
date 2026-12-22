@@ -613,3 +613,4 @@
 - [谷歌2Q26五大投行综合研报分析：云积压订单5140亿与资本开支2000亿大论战](entries/google-2q26-5-bank-synthesis-cloud-capex-debate.md) — 谷歌2Q26营收1200亿美元，Google Cloud暴增82%至248亿且OPM达35.6%，Backlog飙升至5140亿美元；德银、美银、大摩、汇丰力挺多引擎变现与高ROIC并予买入评级（目标价$400-$430），瑞银因Capex指引上调至2050亿与FCF承压维持中性（目标价$379）。
 - [阿里巴巴CY1Q26(4QFY26)预览：AI投资加大，电商CMR增长承压(JPMorgan/UBS)](entries/Alibaba-CY1Q26-Preview-AI-Investment-20260408.md) — 2026年4月8日前瞻：JPM与UBS均预计CMR约增1%、All Others亏损约200亿元；UBS即时零售亏损预计150亿元，非快消品，ADS目标降至170美元，JPM降至200美元。
 - [Evercore ISI微软点评：M365故障下FY27Q2预测调整](entries/Evercore-ISI微软点评-M365故障下FY27Q2预测调整.md) — Evercore ISI 下调微软 FY27Q2 M365 商业云增速预测至16.5%，收入减约4.56亿美元、EPS降至4.78美元，维持Azure与长期预测及635美元目标价不变，视故障为单季一次性影响。
+- [巴克莱微软点评：量子安全PQC转型提前至2027年底](entries/巴克莱微软点评-量子安全PQC转型提前至2027年底.md) — 巴克莱维持微软 Overweight 与610美元目标价，认为PQC量子安全时间表提前两年至2027年底或前置研发支出、短中期压利润率，但强化长期安全战略。

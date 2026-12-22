@@ -205,4 +205,5 @@
 
 ## 2026-12-22
 - [Evercore ISI微软点评：M365故障下FY27Q2预测调整](entries/Evercore-ISI微软点评-M365故障下FY27Q2预测调整.md) — Analysis (pdf)
+- [巴克莱微软点评：量子安全PQC转型提前至2027年底](entries/巴克莱微软点评-量子安全PQC转型提前至2027年底.md) — Analysis (pdf)
 
