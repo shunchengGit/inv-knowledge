@@ -338,9 +338,11 @@
 - [2026-11-18-MSFT.OQ-UBS Equities-Microsoft Corp. _Key Takes from IgniteCFO Meeting_ (Buy) Ke...-125683807.pdf](微软/2026-11-18-MSFT.OQ-UBS Equities-Microsoft Corp. _Key Takes from IgniteCFO Meeting_ (Buy) Ke...-125683807.pdf)
 - [2026-11-19-MSFT.OQ-Morgan Stanley-Microsoft Ignite Takeaways Building for Broader Enterprise...-125684074.pdf](微软/2026-11-19-MSFT.OQ-Morgan Stanley-Microsoft Ignite Takeaways Building for Broader Enterprise...-125684074.pdf)
 - [2026-11-30-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Company contact Feedback from CEO of Micros...-125865220.pdf](微软/2026-11-30-MSFT.OQ-BNP Paribas-MICROSOFT (+)  Company contact Feedback from CEO of Micros...-125865220.pdf)
+- [2026-12-02-MSFT.OQ-EVERCORE ISI-Small Bump In The AI Road Adjusting F2Q Estimates For M365 ...-125896686.pdf](微软/2026-12-02-MSFT.OQ-EVERCORE ISI-Small Bump In The AI Road Adjusting F2Q Estimates For M365 ...-125896686.pdf)
 - [2026-12-08-MSFT.OQ-Wells Fargo Securiti-MSFT 2026 Wells Fargo TMT Summit—Key Takeaways-126028144.pdf](微软/2026-12-08-MSFT.OQ-Wells Fargo Securiti-MSFT 2026 Wells Fargo TMT Summit—Key Takeaways-126028144.pdf)
 - [2026-12-14-MSFT.OQ-Proactive Research-Microsoft sees strong E7 adoption and improving Azure return...-126129134.pdf](微软/2026-12-14-MSFT.OQ-Proactive Research-Microsoft sees strong E7 adoption and improving Azure return...-126129134.pdf)
 - [2026-12-17-MSFT.OQ-Barclays-Microsoft Corp. Copilot Seat Growth Still on Track-126180754.pdf](微软/2026-12-17-MSFT.OQ-Barclays-Microsoft Corp. Copilot Seat Growth Still on Track-126180754.pdf)
+- [2026-12-18-MSFT.OQ-Barclays-Microsoft Corp. Accelerating Quantum-Safe Transition Suppor...-126193202.pdf](微软/2026-12-18-MSFT.OQ-Barclays-Microsoft Corp. Accelerating Quantum-Safe Transition Suppor...-126193202.pdf)
 - [microsoft-fy2026-sec-10k.pdf](微软/microsoft-fy2026-sec-10k.pdf)
 
 ## 快手
