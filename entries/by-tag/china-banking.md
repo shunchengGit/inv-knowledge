@@ -18,6 +18,7 @@
 - [瑞银中国银行业月报：10月人民币贷款转负，社融低于预期但同比多增](entries/ubs-china-bank-pulse-oct-credit-20261115.md) — Analysis
 - [瑞银大中华银行日报：10月CPI同比增0.7%，新增人民币贷款调查预估转负](entries/ubs-china-banks-oct-inflation-preview-20261110.md) — Analysis
 - [瑞银大中华银行日报：中央经济工作会议定调2027年政策，金融业资产同比增6.7%](entries/ubs-china-banks-cewc-financial-assets-20261211.md) — Analysis
+- [瑞银大中华银行日报：人民币中间价较市场预期强157点](entries/ubs-china-banks-rmb-fixing-20261218.md) — Analysis
 - [瑞银大中华银行日报：外储连续七个月高于3.4万亿美元，两家候审银行获批增资](entries/ubs-china-banks-fx-reserves-20261109.md) — Analysis
 - [瑞银大中华银行日报：央行与财政部细化2027年宽松及财政支持安排](entries/ubs-china-banks-pboc-mof-easing-20261214.md) — Analysis
 - [瑞银大中华银行日报：无抵押消费信贷多年拨备压力与地方债提前额度](entries/ubs-greater-china-banks-daily-unsecured-npl-20261026.md) — Article

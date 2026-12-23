@@ -207,3 +207,6 @@
 - [Evercore ISI微软点评：M365故障下FY27Q2预测调整](entries/Evercore-ISI微软点评-M365故障下FY27Q2预测调整.md) — Analysis (pdf)
 - [巴克莱微软点评：量子安全PQC转型提前至2027年底](entries/巴克莱微软点评-量子安全PQC转型提前至2027年底.md) — Analysis (pdf)
 
+## 2026-12-24
+- [汇丰亚洲经济季报：投资偏弱，中国2027年增速预测下修至4.4%](entries/hsbc-asia-economics-quarterly-q1-2027.md) — Analysis (pdf)，Refinitiv 126186231
+- [瑞银大中华银行日报：人民币中间价较市场预期强157点](entries/ubs-china-banks-rmb-fixing-20261218.md) — Analysis (pdf)，Refinitiv 126181190

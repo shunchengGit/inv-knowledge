@@ -499,6 +499,8 @@
 - [2026-12-11-Deutsche Bank-China Macro Main Messages from the CEWC-126065802.pdf](策略研究/2026-12-11-Deutsche Bank-China Macro Main Messages from the CEWC-126065802.pdf)
 - [2026-12-14-BofA Global Research-China Watch China consumption tax reform took a baby step t...-126125303.pdf](策略研究/2026-12-14-BofA Global Research-China Watch China consumption tax reform took a baby step t...-126125303.pdf)
 - [2026-12-15-Deutsche Bank-China Macro Domestic headwinds intensify-126136583.pdf](策略研究/2026-12-15-Deutsche Bank-China Macro Domestic headwinds intensify-126136583.pdf)
+- [2026-12-18-HSBC Global Investme-Asian Economics Quarterly Steady and unfazed-126186231.pdf](策略研究/2026-12-18-HSBC Global Investme-Asian Economics Quarterly Steady and unfazed-126186231.pdf)
+- [2026-12-18-UBS Equities-Greater China Banks Daily _PBOC signals RMB support with fir...-126181190.pdf](策略研究/2026-12-18-UBS Equities-Greater China Banks Daily _PBOC signals RMB support with fir...-126181190.pdf)
 - [20260429-华泰证券-资产配置月报：AI链行情进入新阶段.pdf](策略研究/20260429-华泰证券-资产配置月报：AI链行情进入新阶段.pdf)
 
 ## 网易

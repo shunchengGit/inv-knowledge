@@ -6,6 +6,7 @@
 - [摩根士丹利中国金融：政府债利息征税仍在咨询，盈利冲击取决于存量豁免与收益率重定价](entries/ms-china-financials-government-bond-tax-20261111.md) — Article
 - [摩根大通中国股市策略：中央经济工作会议延续既有方向，内需和就业优先](entries/jpm-china-equity-cewc-demand-employment-20261211.md) — Analysis
 - [汇丰中央经济工作会议解读：从政策支持到内需修复](entries/hsbc-china-cewc-domestic-demand-20261210.md) — Analysis
+- [汇丰亚洲经济季报：投资偏弱，中国2027年增速预测下修至4.4%](entries/hsbc-asia-economics-quarterly-q1-2027.md) — Analysis
 - [瑞银大中华银行日报：中央经济工作会议定调2027年政策，金融业资产同比增6.7%](entries/ubs-china-banks-cewc-financial-assets-20261211.md) — Analysis
 - [瑞银大中华银行日报：央行与财政部细化2027年宽松及财政支持安排](entries/ubs-china-banks-pboc-mof-easing-20261214.md) — Analysis
 - [瑞银大中华银行日报：无抵押消费信贷多年拨备压力与地方债提前额度](entries/ubs-greater-china-banks-daily-unsecured-npl-20261026.md) — Article
