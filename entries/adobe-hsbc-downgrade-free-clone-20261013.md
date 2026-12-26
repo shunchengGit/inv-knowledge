@@ -5,7 +5,7 @@ description: HSBC将Adobe由Buy下调至Hold、目标价由310降至267美元，
 timestamp: 2026-10-13T00:00:00+08:00
 resource: res/Adobe/2026-10-13-ADBE.OQ-HSBC Global Investme-Adobe Inc (ADBE US) Downgrade to Hold Free knockoff creates...-124901433.pdf
 source_type: pdf
-tags: [adobe, adbe, valuation, competitive-advantage, risk-factor, business-model, 2026-10]
+tags: [adobe, valuation, competitive-advantage, risk-factor, business-model, 2026-10]
 ---
 
 # Adobe汇丰降级Hold：免费开源替代品带来标题风险，目标价降至267美元

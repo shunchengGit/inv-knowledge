@@ -6,7 +6,7 @@ timestamp: '2026-12-04T00:00:00Z'
 resource: res/行业研究-银行/2026-12-04-601288.SS-Deutsche Bank-China Banks China Banks 2027 Outlook Defensive appeal endu...-125931849.pdf
 source_type: pdf
 tags:
-- china-banks
+- china-banking
 - profit-trend
 - valuation
 - 2026-Q4

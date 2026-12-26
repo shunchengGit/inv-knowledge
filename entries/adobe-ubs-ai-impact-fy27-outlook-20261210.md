@@ -5,7 +5,7 @@ description: UBS在Adobe FY26财报后维持Neutral并将目标价由255降至22
 timestamp: 2026-12-10T00:00:00+08:00
 resource: res/Adobe/2026-12-10-ADBE.OQ-UBS Equities-Adobe Systems Inc _Here We Go…the AI Impact Tips_ (Neutral) ...-126049048.pdf
 source_type: pdf
-tags: [adobe, adbe, valuation, competitive-advantage, profit-trend, risk-factor, 2026-12]
+tags: [adobe, valuation, competitive-advantage, profit-trend, risk-factor, 2026-12]
 ---
 
 # Adobe瑞银财报后点评：FY27调整后收入与ARR增速降至3%，目标价降至220美元

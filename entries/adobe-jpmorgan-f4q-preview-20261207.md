@@ -5,7 +5,7 @@ description: JPMorgan重申Overweight但将Adobe目标价由315降至270美元�
 timestamp: 2026-12-07T00:00:00+08:00
 resource: res/Adobe/2026-12-07-ADBE.OQ-JPMorgan-Adobe Inc F4Q Preview New CEO Comments and Freemium Monetiz...-125998716.pdf
 source_type: pdf
-tags: [adobe, adbe, valuation, business-model, profit-trend, risk-factor, 2026-12, 2026-Q4]
+tags: [adobe, valuation, business-model, profit-trend, risk-factor, 2026-12, 2026-Q4]
 ---
 
 # Adobe摩根大通FY26Q4前瞻：FY27收入预估下调至286.1亿美元，目标价270美元

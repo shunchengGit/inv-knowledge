@@ -5,7 +5,7 @@ description: BofA在Adobe MAX 2026后维持Underperform和220美元目标价，�
 timestamp: 2026-11-11T00:00:00+08:00
 resource: res/Adobe/2026-11-11-ADBE.OQ-BofA Global Research-Adobe Adobe MAX 2026 Try before you buy strategy implies g...-125545680.pdf
 source_type: pdf
-tags: [adobe, adbe, valuation, competitive-advantage, business-model, risk-factor, 2026-11]
+tags: [adobe, valuation, competitive-advantage, business-model, risk-factor, 2026-11]
 ---
 
 # Adobe美银MAX 2026点评：先试后买拉长AI变现，跑输大盘与220美元目标价维持不变

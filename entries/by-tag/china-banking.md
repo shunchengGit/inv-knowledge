@@ -12,6 +12,7 @@
 - [UBS大中华银行日报2026-08-24：财政贴息扩围托底信贷，长债收益率下行引发久期监管](entries/UBS大中华银行日报2026-08-24-财政贴息与长债监管.md) — Analysis
 - [UBS大中华银行日报：央行明确"十五五"金融改革方向，1-7月科技贷款同比+17.9%](entries/ubs-greater-china-banks-daily-pboc-15th-five-year-20260911.md) — Article
 - [UBS大中华银行路演反馈：投资兴趣回升与高股息防御配置](entries/UBS大中华银行路演反馈-投资兴趣回升与高股息防御配置.md) — Analysis
+- [德银中国银行2027展望：防御性仍在，大行相对占优](entries/db-china-banks-outlook-2027-20261204.md) — Analysis
 - [德银中国银行三季度前瞻：息差企稳支撑利润，拨备与零售风险仍制约修复](entries/db-china-banks-3q26-preview-20261029.md) — Article
 - [摩根士丹利中国金融：政府债利息征税仍在咨询，盈利冲击取决于存量豁免与收益率重定价](entries/ms-china-financials-government-bond-tax-20261111.md) — Article
 - [汇丰中国会议纪要：招商银行零售贷款放缓，息差企稳取决于贷款利率与需求](entries/cmb-124225320-hsbc-china-conference.md) — Analysis
