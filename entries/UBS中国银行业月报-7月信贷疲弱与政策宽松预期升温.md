@@ -5,7 +5,7 @@ description: 2026年7月人民币贷款净减少3400亿元，弱于市场预期�
 timestamp: 2026-08-18T00:00:00+08:00
 resource: res/行业研究-金融/2026-08-18-UBS Equities-China Banks _China bank pulse monthly – weak July RMB loans ...-123900410.pdf
 source_type: pdf
-tags: [banking-sector, credit-data, macro-economy, 2026-08]
+tags: [banking-sector, credit-growth, macro-economy, 2026-08]
 ---
 
 # UBS中国银行业月报：7月信贷疲弱与政策宽松预期升温

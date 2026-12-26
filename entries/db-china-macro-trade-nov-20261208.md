@@ -5,7 +5,7 @@ description: "11月出口同比增速放缓5个百分点至30.2%，主要因基�
 timestamp: 2026-12-08T00:00:00+08:00
 resource: "res/策略研究/2026-12-08-Deutsche Bank-China Macro Trade momentum holds in November-126013109.pdf"
 source_type: pdf
-tags: [china-macro, trade, export, ai-semiconductor, 2026-12]
+tags: [china-macro, trade, export, semiconductor, 2026-12]
 ---
 
 # 德银中国宏观：11月贸易动能延续，出口同比增30.2%、进口同比增41.8%

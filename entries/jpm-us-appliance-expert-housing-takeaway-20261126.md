@@ -5,7 +5,7 @@ description: 科罗拉多经销商11月迄今销售额同比增7%，主要来自
 timestamp: 2026-11-26T00:00:00+08:00
 resource: res/行业研究-消费/2026-11-26-JPMorgan-China Home Appliances US Appliance Expert Takeaway Housing ...-125815921.pdf
 source_type: pdf
-tags: [home-appliances, us-housing, china-exports, 2026-11]
+tags: [home-appliances, us-housing, export, 2026-11]
 ---
 
 # 摩根大通美国家电专家访谈：住房拖累需求，渠道执行决定份额

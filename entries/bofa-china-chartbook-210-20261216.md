@@ -5,7 +5,7 @@ description: "美银高频图表显示，12月首周汽车销量同比降9%（11
 timestamp: 2026-12-16T00:00:00+08:00
 resource: "res/策略研究/2026-12-16-BofA Global Research-China Watch Chart book series #210 USDCNY stable, 10y CGB ...-126160265.pdf"
 source_type: pdf
-tags: [china-macro, fx, bond-yield, consumption, property-market, 2026-12]
+tags: [china-macro, fx, bond-yield, consumption, china-property, 2026-12]
 ---
 
 # 美银中国图表集#210：美元兑人民币稳在6.7附近，10年期国债收益率跌破1.5%创新低

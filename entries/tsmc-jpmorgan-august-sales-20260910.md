@@ -5,7 +5,7 @@ description: JPMorgan 9月10日快评：TSMC 8月营收NT$514.8bn同比+53%环�
 timestamp: 2026-09-10T00:00:00+08:00
 resource: res/台积电/2026-09-10-2330.TW-JPMorgan-TSMC August sales on track; 3Q likely to reach mid-high end ...-124315727.pdf
 source_type: pdf
-tags: [tsmc, monthly-revenue, n3, cowos, nvidia, ai-demand, jpmorgan, 2026-09]
+tags: [tsmc, monthly-revenue, N3, CoWoS, nvidia, ai-demand, jpmorgan, 2026-09]
 ---
 
 ## 摘要

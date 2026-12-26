@@ -5,7 +5,7 @@ description: "1–11月社零累计同比仅增1.0%，剔除汽车后11月社零
 timestamp: 2026-12-15T00:00:00+08:00
 resource: "res/策略研究/2026-12-15-BNP Paribas-CHINA STRATEGY  Nov. macro data the same persistent themes-126135347.pdf"
 source_type: pdf
-tags: [china-macro, consumption, china-equity-strategy, macro-slowdown, 2026-12]
+tags: [china-macro, consumption, china-equity, macro-slowdown, 2026-12]
 ---
 
 # 法巴中国策略：11月宏观印证内需疲弱，社零累计仅增1.0%，消费板块不宜转多，偏好科技与银行

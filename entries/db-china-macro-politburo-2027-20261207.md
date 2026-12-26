@@ -5,7 +5,7 @@ description: "德银解读12月政治局会议：宏观政策保持总体稳定�
 timestamp: 2026-12-07T00:00:00+08:00
 resource: "res/策略研究/2026-12-07-Deutsche Bank-China Macro Politburos main messages for 2027-125996042.pdf"
 source_type: pdf
-tags: [china-macro, fiscal-policy, property-policy, capital-market, 2027]
+tags: [china-macro, fiscal-policy, property-policy, china-equity, 2027]
 ---
 
 # 德银中国宏观：政治局定调2027年政策延续，预计增长目标4.5%–5%、赤字率4%不变

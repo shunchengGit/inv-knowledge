@@ -5,7 +5,7 @@ description: "11月新增人民币贷款2200亿元、新增社融1.6万亿元（
 timestamp: 2026-12-14T00:00:00+08:00
 resource: "res/策略研究/2026-12-14-BofA Global Research-China Watch November credit stayed soft, but policy tool li...-126112852.pdf"
 source_type: pdf
-tags: [china-macro, credit, monetary-policy, investment, 2026-12]
+tags: [china-macro, credit-growth, monetary-policy, investment, 2026-12]
 ---
 
 # 美银中国观察：11月信贷偏软，新增社融1.6万亿元低于预期，企业中长期贷款增4600亿元

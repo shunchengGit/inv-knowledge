@@ -5,7 +5,7 @@ description: BofA 8月31日SEMICON Taiwan纪要：TSMC预计数据中心电力�
 timestamp: 2026-08-31T00:00:00+08:00
 resource: res/台积电/2026-08-31-2330.TW-BofA Global Research-Taiwan Semiconductor Manufacturing Co. SEMICON Taiwan prol...-124110232.pdf
 source_type: pdf
-tags: [tsmc, semicon-taiwan, ai-infrastructure, silicon-photonics, cowos, bofa, 2026-08]
+tags: [tsmc, semicon-taiwan, ai-infrastructure, silicon-photonics, CoWoS, bofa, 2026-08]
 ---
 
 ## 摘要

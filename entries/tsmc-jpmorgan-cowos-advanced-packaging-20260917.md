@@ -5,7 +5,7 @@ description: JPMorgan 9月17日深度：上调2027/28年CoWoS行业产能预期4
 timestamp: 2026-09-17T00:00:00+08:00
 resource: res/台积电/2026-09-17-2330.TW-JPMorgan-TSMC CoWoS and Advanced Packaging Updates-124435562.pdf
 source_type: pdf
-tags: [tsmc, cowos, soic, advanced-packaging, nvidia, ai-accelerator, jpmorgan, 2026-09]
+tags: [tsmc, CoWoS, soic, advanced-packaging, nvidia, ai-accelerator, jpmorgan, 2026-09]
 ---
 
 ## 摘要

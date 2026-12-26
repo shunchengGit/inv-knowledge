@@ -10,7 +10,7 @@ tags:
 - google
 - ubs
 - wwdc
-- apple
+- Apple
 - siri
 - Gemini
 - ai

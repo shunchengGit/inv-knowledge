@@ -5,7 +5,7 @@ description: "美银第26期中国消费者调查显示，42%受访者过去两�
 timestamp: 2026-12-21T00:00:00+08:00
 resource: "res/策略研究/2026-12-21-BofA Global Research-China Watch Dec Consumer Survey A spending lift with servi...-126246005.pdf"
 source_type: pdf
-tags: [china-macro, consumption, consumer-survey, property-expectations, 2026-12]
+tags: [china-macro, consumption, consumer-survey, china-property, 2026-12]
 ---
 
 # 美银中国消费者调查12月：42%受访者外出及消费增加，服务业成补贴首选

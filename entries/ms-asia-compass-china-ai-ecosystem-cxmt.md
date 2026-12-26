@@ -5,7 +5,7 @@ description: 摩根士丹利Asia Compass分析中国AI生态迈入2.0工业领�
 timestamp: 2026-09-04T00:00:00+08:00
 resource: res/行业研究-AI/2026-09-04-Morgan Stanley-Asia Compass The Rise of China’s AI Ecosystem-124223802.pdf
 source_type: pdf
-tags: [ai-infrastructure, cxmt, dram, hbm, china-ai, competitive-advantage]
+tags: [ai-infrastructure, cxmt, DRAM, HBM, china-ai, competitive-advantage]
 ---
 
 # 摩根士丹利Asia Compass：中国AI生态崛起与DRAM芯片竞争格局重塑

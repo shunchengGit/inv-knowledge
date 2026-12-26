@@ -10,6 +10,7 @@
 - [UBS台积电Q326前瞻：上调2027-28年资本开支以应对AI需求](entries/tsmc-ubs-q326-preview-capex-20260928.md) — Analysis
 - [台积电2026年9月官方营收：同比增长54.6%，第三季度收入略超预期](entries/tsmc-2026-september-official-revenue-20261008.md) — Reference
 - [大摩SEMICON台湾纪要：AI扩产压力与ABF载板材料瓶颈](entries/ms-semicon-taiwan-takeaways-20260902.md) — Article
+- [德银中国宏观：11月贸易动能延续，出口同比增30.2%、进口同比增41.8%](entries/db-china-macro-trade-nov-20261208.md) — Analysis
 - [摩根大通台湾晨报：台积电BIS限制的营收敞口不等于盈利下修](entries/tsmc-jpm-taiwan-ftm-bis-exposure-20261130.md) — Analysis
 - [杰富瑞与CSIS电话会邀请：中美及全球产业政策支出竞争](entries/jefferies-csis-industrial-policy-invite-20261210.md) — Analysis
 - [汇丰中国贸易：11月出口增速回落至30.2%，进口小幅加快至41.8%](entries/hsbc-china-trade-nov-20261208.md) — Analysis
