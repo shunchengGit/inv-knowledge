@@ -4,6 +4,7 @@
 - [德银中国宏观：11月内需压力加深，四季度GDP增速预测降至4.4%](entries/db-china-macro-domestic-headwinds-20261215.md) — Analysis
 - [德银中国宏观：政治局定调2027年政策延续，预计增长目标4.5%–5%、赤字率4%不变](entries/db-china-macro-politburo-2027-20261207.md) — Analysis
 - [德银中央经济工作会议六要点：就业优先、投资止跌与服务消费](entries/db-china-macro-cewc-messages-20261211.md) — Analysis
+- [德银香港2027展望：GDP增速由4.9%放缓至3.2%，投资接棒成为最大增长动力](entries/db-hong-kong-2027-outlook-20261208.md) — Analysis
 - [摩根士丹利中国金融：政府债利息征税仍在咨询，盈利冲击取决于存量豁免与收益率重定价](entries/ms-china-financials-government-bond-tax-20261111.md) — Article
 - [摩根大通中国股市策略：中央经济工作会议延续既有方向，内需和就业优先](entries/jpm-china-equity-cewc-demand-employment-20261211.md) — Analysis
 - [汇丰中国活动数据：11月三大指标均不及预期，单月固定资产投资同比降17.5%，焦点转向2027年](entries/hsbc-china-activity-nov-20261215.md) — Analysis

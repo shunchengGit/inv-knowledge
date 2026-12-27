@@ -15,6 +15,7 @@
 - [德银中国银行2027展望：防御性仍在，大行相对占优](entries/db-china-banks-outlook-2027-20261204.md) — Analysis
 - [德银中国银行三季度前瞻：息差企稳支撑利润，拨备与零售风险仍制约修复](entries/db-china-banks-3q26-preview-20261029.md) — Article
 - [摩根士丹利中国金融：政府债利息征税仍在咨询，盈利冲击取决于存量豁免与收益率重定价](entries/ms-china-financials-government-bond-tax-20261111.md) — Article
+- [摩根大通中国银行业：中央经济工作会议无意外，H股0.5倍市净率、5.3%股息率提供支撑，偏好工行、建行、中信H和招行A](entries/jpm-china-banks-cewc-quality-yield-20261211.md) — Analysis
 - [汇丰中国会议纪要：招商银行零售贷款放缓，息差企稳取决于贷款利率与需求](entries/cmb-124225320-hsbc-china-conference.md) — Analysis
 - [瑞银中国银行业月报：10月人民币贷款转负，社融低于预期但同比多增](entries/ubs-china-bank-pulse-oct-credit-20261115.md) — Analysis
 - [瑞银大中华银行日报：10月CPI同比增0.7%，新增人民币贷款调查预估转负](entries/ubs-china-banks-oct-inflation-preview-20261110.md) — Analysis

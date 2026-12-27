@@ -16,6 +16,7 @@
 - [摩根大通中港晨报：科达利首次覆盖低配，11月消费与地产偏弱](entries/jpm-chinahk-first-to-market-20261216.md) — Analysis
 - [摩根大通地产监测：内地领先指标转弱，香港新盘去化取决于定价](entries/jpm-property-data-monitor-leading-indicators-2026-10-28.md) — Analysis
 - [摩根大通深圳地产专家会：供给收缩支撑二手房企稳但回款与存量产品承压](entries/jpm-shenzhen-expert-market-stabilization-2026-10-29.md) — Analysis
+- [美银中国图表集#209：11月央行结构性工具净投放5847亿元、PSL暂停9个月后重启](entries/bofa-china-chartbook-209-20261203.md) — Analysis
 - [美银中国图表集#210：美元兑人民币稳在6.7附近，10年期国债收益率跌破1.5%创新低](entries/bofa-china-chartbook-210-20261216.md) — Analysis
 - [美银中国楼市8月高频：一线新房增长17%但全国仍降12%](entries/bofa-china-property-tier1-outperformance-2026-08.md) — Analysis
 - [美银中国消费者调查12月：42%受访者外出及消费增加，服务业成补贴首选](entries/bofa-china-watch-dec-consumer-survey-20261221.md) — Analysis
