@@ -78,6 +78,7 @@
 - [摩根大通2Q26区域性银行复盘：核心营收韧性与资产质量分化加剧首选宁波银行](entries/jpm-china-regional-banks-2q26-bonb-top-pick.md) — Analysis
 - [摩根大通中国AI基础设施生态：算力需求高增长与先进代工、HBM双重瓶颈](entries/jpm-china-ai-infra-growth-foundry-hbm-constraints-20260902.md) — Article
 - [摩根大通中国互联网AI建设成本：阿里股东显性稀释、腾讯组合机会成本、百度子公司权益让渡](entries/jpm-china-internet-who-pays-ai-build-2026-08.md) — Analysis
+- [摩根大通中国股市策略：政治局会议政策支持从资本市场扩展到实体经济，落地是下一道考验](entries/jpm-china-equity-politburo-broadening-support-20261207.md) — Analysis
 - [摩根大通亚太消费指南：选择性需求下的盈利分化、渠道壁垒与区域配置](entries/jpm-apac-consumer-selective-demand-quality-compass-20260902.md) — Article
 - [摩根大通区域银行三季度前瞻：核心增长放缓与拨备分化，宁波预期领先](entries/jpm-china-regional-banks-3q26-preview-20261019.md) — Article
 - [摩根大通福耀三季报点评：显著不及预期，下调2026/27年净利7%/6%，A/H目标价降至50元/50港元](entries/fuyao-jpm-3q26-miss-cut-estimates-20261022.md) — Article

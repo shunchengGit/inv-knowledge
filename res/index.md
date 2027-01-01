@@ -488,8 +488,11 @@
 - [2026-10-02-Morgan Stanley-Asia Compass Where the Cycle Is Shifting-124680689.pdf](策略研究/2026-10-02-Morgan Stanley-Asia Compass Where the Cycle Is Shifting-124680689.pdf)
 - [2026-11-22-BofA Global Research-China Viewpoint 2027 Year Ahead Domestic demand still wait...-125734280.pdf](策略研究/2026-11-22-BofA Global Research-China Viewpoint 2027 Year Ahead Domestic demand still wait...-125734280.pdf)
 - [2026-12-03-BofA Global Research-China Watch Chart book series #209 PSL injection resumed; ...-125910534.pdf](策略研究/2026-12-03-BofA Global Research-China Watch Chart book series #209 PSL injection resumed; ...-125910534.pdf)
+- [2026-12-03-HSBC Global Investme-Global Emerging Markets The core concern-125915787.pdf](策略研究/2026-12-03-HSBC Global Investme-Global Emerging Markets The core concern-125915787.pdf)
 - [2026-12-07-BofA Global Research-China Watch Dec Politburo signals steady policy in 2027 ahe...-125995505.pdf](策略研究/2026-12-07-BofA Global Research-China Watch Dec Politburo signals steady policy in 2027 ahe...-125995505.pdf)
 - [2026-12-07-Deutsche Bank-China Macro Politburos main messages for 2027-125996042.pdf](策略研究/2026-12-07-Deutsche Bank-China Macro Politburos main messages for 2027-125996042.pdf)
+- [2026-12-07-HSBC Global Investme-Domestic demand at the centre China December Politburo-125996952.pdf](策略研究/2026-12-07-HSBC Global Investme-Domestic demand at the centre China December Politburo-125996952.pdf)
+- [2026-12-07-JPMorgan-China Equity Strategy Politburo meeting from capital market...-126002985.pdf](策略研究/2026-12-07-JPMorgan-China Equity Strategy Politburo meeting from capital market...-126002985.pdf)
 - [2026-12-08-BofA Global Research-China Watch Nov Trade Tech remains the main engine of expo...-126014213.pdf](策略研究/2026-12-08-BofA Global Research-China Watch Nov Trade Tech remains the main engine of expo...-126014213.pdf)
 - [2026-12-08-Deutsche Bank-Asia Economic Notes Hong Kong 2027 outlook Beating headwin...-126010212.pdf](策略研究/2026-12-08-Deutsche Bank-Asia Economic Notes Hong Kong 2027 outlook Beating headwin...-126010212.pdf)
 - [2026-12-08-Deutsche Bank-China Macro Trade momentum holds in November-126013109.pdf](策略研究/2026-12-08-Deutsche Bank-China Macro Trade momentum holds in November-126013109.pdf)
@@ -513,9 +516,11 @@
 - [2026-12-15-HSBC Global Investme-China activity Another weak print, but focus shifts to 2027-126136264.pdf](策略研究/2026-12-15-HSBC Global Investme-China activity Another weak print, but focus shifts to 2027-126136264.pdf)
 - [2026-12-16-000333.SZ-HSBC Global Investme-China Consumer Tracker Modest retail growth meets consumptio...-126161995.pdf](策略研究/2026-12-16-000333.SZ-HSBC Global Investme-China Consumer Tracker Modest retail growth meets consumptio...-126161995.pdf)
 - [2026-12-16-BofA Global Research-China Watch Chart book series #210 USDCNY stable, 10y CGB ...-126160265.pdf](策略研究/2026-12-16-BofA Global Research-China Watch Chart book series #210 USDCNY stable, 10y CGB ...-126160265.pdf)
+- [2026-12-16-HSBC Global Investme-Powering growth into 2027 China Macro Tracker-126150333.pdf](策略研究/2026-12-16-HSBC Global Investme-Powering growth into 2027 China Macro Tracker-126150333.pdf)
 - [2026-12-18-HSBC Global Investme-Asian Economics Quarterly Steady and unfazed-126186231.pdf](策略研究/2026-12-18-HSBC Global Investme-Asian Economics Quarterly Steady and unfazed-126186231.pdf)
 - [2026-12-18-UBS Equities-Greater China Banks Daily _PBOC signals RMB support with fir...-126181190.pdf](策略研究/2026-12-18-UBS Equities-Greater China Banks Daily _PBOC signals RMB support with fir...-126181190.pdf)
 - [2026-12-21-BofA Global Research-China Watch Dec Consumer Survey A spending lift with servi...-126246005.pdf](策略研究/2026-12-21-BofA Global Research-China Watch Dec Consumer Survey A spending lift with servi...-126246005.pdf)
+- [2026-12-23-BofA Global Research-BofA China Activity Coincident Tracker November BofA China ...-126279205.pdf](策略研究/2026-12-23-BofA Global Research-BofA China Activity Coincident Tracker November BofA China ...-126279205.pdf)
 - [20260429-华泰证券-资产配置月报：AI链行情进入新阶段.pdf](策略研究/20260429-华泰证券-资产配置月报：AI链行情进入新阶段.pdf)
 
 ## 网易

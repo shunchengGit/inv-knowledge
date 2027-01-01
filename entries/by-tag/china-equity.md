@@ -4,6 +4,7 @@
 - [摩根士丹利A股情绪跟踪：MSASI回落至13%，缩量制约短期反弹](entries/ms-china-equity-ashare-sentiment-20261210.md) — Analysis
 - [摩根士丹利中国股市：稳市政策夯实周期底，盈利仍制约持续反弹](entries/ms-china-market-wise-policy-backstop-20261211.md) — Analysis
 - [摩根大通中国股市策略：中央经济工作会议延续既有方向，内需和就业优先](entries/jpm-china-equity-cewc-demand-employment-20261211.md) — Analysis
+- [摩根大通中国股市策略：政治局会议政策支持从资本市场扩展到实体经济，落地是下一道考验](entries/jpm-china-equity-politburo-broadening-support-20261207.md) — Analysis
 - [摩根大通中港晨报：科达利首次覆盖低配，11月消费与地产偏弱](entries/jpm-chinahk-first-to-market-20261216.md) — Analysis
 - [法巴中国策略：11月宏观印证内需疲弱，社零累计仅增1.0%，消费板块不宜转多，偏好科技与银行](entries/bnp-china-strategy-nov-macro-20261215.md) — Analysis
 - [美银中国四季度展望会议邀请：从人工智能热潮到宏观现实，非策略正文](entries/bofa-china-4q26-outlook-event-invitation-20261006.md) — Reference
