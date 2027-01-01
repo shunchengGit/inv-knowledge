@@ -35,5 +35,7 @@
 - [汇丰美国软件Q2综述：企业AI商业化指标增多，估值仍低于历史常态](entries/msft-hsbc-us-tech-q2-software-20260923.md) — Analysis
 - [法巴微软伦敦巡展纪要：企业部署扩大，用量计费仍需控费](entries/msft-bnp-frontier-tour-20261026.md) — Analysis
 - [法巴微软大会首日反馈：办公协作、自研模型和外部数据接入](entries/msft-bnp-ignite-investor-20261118.md) — Analysis
+- [法巴微软首财季前瞻：测算OpenAI收入分成与Copilot按量计费的增量，目标价升至604美元](entries/msft-bnp-openai-consumption-tailwinds-20261006.md) — Analysis
 - [法巴访谈微软经销商 SoftwareOne：Copilot 使用加深，安全推动 E7 升级](entries/msft-bnp-softwareone-20261130.md) — Analysis
 - [瑞银微软大会纪要：算力回报排序与云客户集中度](entries/msft-ubs-ignite-cfo-20261118.md) — Analysis
+- [瑞银微软首财季前瞻：Azure与M365市场预期上移，OpenAI收入分成与GPU涨价支撑，目标价升至675美元](entries/msft-ubs-fq127-preview-bogeys-20261014.md) — Analysis

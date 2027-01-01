@@ -22,3 +22,4 @@
 - [智谱2026年中期报告：收入9.54亿元同比约4倍，API占比升至86.5%](entries/智谱2026年中期报告-收入9-54亿元同比约4倍-API占比升至86-5.md) — Analysis
 - [智谱全球发售招股书：2022–1H25财务概要，本地化部署为主、研发投入数倍于收入](entries/智谱全球发售招股书-2022-1H25财务概要-本地化部署为主-研发投入数倍于收入.md) — Analysis
 - [美银中国互联网与人工智能月度电话会提醒：三季度业绩及板块回调议题](entries/bofa-china-internet-ai-pulse-call-invitation-20261026.md) — Article
+- [野村字节跳动AI云大会要点：基础模型年化收入超500亿元，Seedance 2.6不及预期，办公智能体腾讯暂领先](entries/nomura-bytedance-ai-cloud-conference-20261216.md) — Analysis

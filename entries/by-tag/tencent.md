@@ -44,9 +44,11 @@
 - [腾讯控股UBS 1Q26：符合预期，低估值的期权价值](entries/腾讯控股UBS-1Q26-符合预期-低估值的期权价值.md) — Analysis
 - [野村2026年10月应用跟踪：豆包扩大领先，抖省省日活首次环比回落](entries/nomura-china-internet-app-tracker-october-2026.md) — Analysis
 - [野村2026年8月应用跟踪：字节时长份额扩大，流量规模与使用深度分化](entries/nomura-china-internet-app-tracker-august-2026.md) — Analysis
+- [野村2026年9月应用跟踪：微信时长份额重回第一，WorkBuddy领跑办公智能体，字节海外短剧提速](entries/nomura-china-internet-app-tracker-september-2026.md) — Analysis
 - [野村AI办公智能体专家访谈：企业上下文与协同平台成为竞争焦点](entries/nomura-ai-office-agent-enterprise-context-20261001.md) — Analysis
 - [野村中国互联网：WorkBuddy连接企业应用，字节与阿里分别领先整体及大模型服务市场](entries/nomura-workbuddy-cross-product-maas-20261102.md) — Article
 - [野村中国互联网：远程算力限制冲击云供给，国产芯片与大型平台或相对受益](entries/nomura-china-internet-ai-chip-curbs-20261117.md) — Article
+- [野村字节跳动AI云大会要点：基础模型年化收入超500亿元，Seedance 2.6不及预期，办公智能体腾讯暂领先](entries/nomura-bytedance-ai-cloud-conference-20261216.md) — Analysis
 - [野村腾讯3Q26：云增长35%，高投入压低2027年利润和估值](entries/tencent-nomura-3q26-ai-spending-20261119.md) — Article
 - [野村腾讯三季度前瞻：AI投入压低经营利润，目标价降至659港元](entries/tencent-nomura-q326-preview-20261018.md) — Analysis
 - [野村证券中国互联网2026年5月月度流量与App跟踪报告](entries/野村证券中国互联网2026年5月月度流量与App跟踪报告.md) — Article
