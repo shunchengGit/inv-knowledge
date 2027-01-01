@@ -12,6 +12,7 @@
 - [大摩Alphabet TPU商业化上修：2027至2028年一方销售收入合计近2000亿美元](entries/google-tpu-200bn-revenue-ms-2026-08.md) — Analysis
 - [大摩北美互联网估值周报：AI动能积聚下的估值折价，SBC现金化对EV/EBITDA真实倍数重估](entries/ms-north-america-internet-valuation-update-2026-08.md) — Analysis
 - [大摩谷歌 Gemini Tasks：分发与算力效率占优，商业增量仍待验证](entries/大摩谷歌-Gemini-Tasks-分发与算力效率占优-商业增量仍待验证.md) — Analysis
+- [大摩谷歌Waymo专题：上半年里程低于预期属阶段性问题，2032年收入约200亿美元，是Gemini智能体的线下差异化资产](entries/googl-ms-waymo-agentic-differentiator-20261007.md) — Analysis
 - [大摩谷歌增长再审视：搜索创新比芯片外售更决定估值](entries/googl-ms-searching-growth-20261029.md) — Analysis
 - [德银谷歌2Q26点评：聚焦“I”带来买入良机，云业务爆发与TPU外售开启第三增长曲线](entries/google-2q26-db-focus-on-i-buying-opportunity.md) — Analysis
 - [德银谷歌三季报：查询参与度领先变现，云产能扩张仍受成本约束](entries/googl-db-monetization-20261029.md) — Analysis
@@ -22,6 +23,7 @@
 - [美银谷歌三季报：搜索转型压低变现，云增长与人工智能投入并行](entries/googl-bofa-search-ai-20261029.md) — Analysis
 - [美银谷歌十一月流量跟踪：网页访问稳定，ChatGPT 移动日活增长，Muse 下载加速](entries/googl-bofa-ai-wars-nov-20261207.md) — Analysis
 - [美银谷歌十月流量跟踪：搜索份额回升，变现仍待验证](entries/googl-bofa-ai-wars-oct-20261113.md) — Analysis
+- [美银谷歌：Gemini个人智能体上线，生态数据与支付闭环是差异化优势，维持买入、目标价380美元](entries/googl-bofa-gemini-personal-agent-20261215.md) — Analysis
 - [谷歌2Q26五大投行综合研报分析：云积压订单5140亿与资本开支2000亿大论战](entries/google-2q26-5-bank-synthesis-cloud-capex-debate.md) — Synthesis
 - [谷歌Alphabet2023年官方年报：收入307,394百万美元与云业务经营基准](entries/alphabet-2023-annual-official-report.md) — Reference
 - [谷歌Alphabet2024年官方年报：收入350,018百万美元与云业务经营基准](entries/alphabet-2024-annual-official-report.md) — Reference

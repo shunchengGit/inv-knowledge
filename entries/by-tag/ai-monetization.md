@@ -26,4 +26,5 @@
 - [瑞银接手覆盖谷歌：云增速下修，TPU外售拉动收入但压利润率](entries/googl-ubs-cloud-coverage-20261116.md) — Analysis
 - [美银谷歌三季报前瞻：云增速预期高于共识，搜索与算力成本仍待验证](entries/googl-bofa-q326-preview-20261019.md) — Analysis
 - [美银谷歌十一月流量跟踪：网页访问稳定，ChatGPT 移动日活增长，Muse 下载加速](entries/googl-bofa-ai-wars-nov-20261207.md) — Analysis
+- [美银谷歌：Gemini个人智能体上线，生态数据与支付闭环是差异化优势，维持买入、目标价380美元](entries/googl-bofa-gemini-personal-agent-20261215.md) — Analysis
 - [腾讯发布并开源Hy4 preview：770B MoE与1M上下文进入国产开源第一梯队](entries/腾讯发布并开源Hy4-preview-770B-MoE与1M上下文进入国产开源第一梯队.md) — Reference
